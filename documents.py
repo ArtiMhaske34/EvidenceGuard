@@ -1,0 +1,88 @@
+"""In-memory extractors. References map editable text lines to source locations."""
+import io
+import re
+import zipfile
+
+from docx import Document
+from docx.table import Table
+from pypdf import PdfReader
+
+
+MAX_FILE = 4 * 1024 * 1024
+MAX_TEXT = 32_000
+
+
+def pdf_rows(data, warnings):
+    document = PdfReader(io.BytesIO(data))
+    if document.is_encrypted or len(document.pages) > 20:
+        raise ValueError("Use an unlocked PDF of at most 20 pages.")
+    page_rows = []
+    original_pages = []
+    for number, page in enumerate(document.pages, 1):
+        content = page.get_contents()
+        if content is not None and len(content.get_data()) > 4 * MAX_FILE:
+            raise ValueError("A PDF page has too much decoded content.")
+        original_page = page.extract_text(extraction_mode="layout", layout_mode_space_vertically=False)
+        original_pages.append(original_page)
+        lines = original_page.splitlines()
+        rows = [(i, re.split(r" {8,}", line.strip(), maxsplit=1))
+                for i, line in enumerate(lines, 1) if line.strip()]
+        aligned = sum(len(parts) == 2 for _, parts in rows)
+        if aligned >= 2:
+            warnings.append(f"Page {number} may contain columns or a table. Verify the reading order.")
+            left = [(parts[0], dict(page=number, layout_line=i, column=1), True) for i, parts in rows]
+            right = [(parts[1], dict(page=number, layout_line=i, column=2), True)
+                     for i, parts in rows if len(parts) == 2]
+            page_rows.extend(left + right)
+        else:
+            page_rows.extend((line, dict(page=number, layout_line=i), True)
+                             for i, line in enumerate(lines, 1) if line.strip())
+        if not rows:
+            warnings.append(f"Page {number} has no extractable text. OCR is unavailable.")
+    return page_rows, "\n\f\n".join(original_pages)
+
+
+def docx_rows(data, warnings):
+    with zipfile.ZipFile(io.BytesIO(data)) as package:
+        entries = package.infolist()
+        if (len(entries) > 500 or sum(entry.file_size for entry in entries) > 24 * 1024 * 1024
+                or "word/document.xml" not in package.namelist()):
+            raise ValueError("The DOCX package is invalid or too large.")
+    document = Document(io.BytesIO(data))
+    rows = []
+    for block_number, block in enumerate(document.iter_inner_content(), 1):
+        if isinstance(block, Table):
+            warnings.append(f"Table {block_number} was read row by row. Verify its context.")
+            seen = []
+            for row_number, row in enumerate(block.rows, 1):
+                for cell_number, cell in enumerate(row.cells, 1):
+                    if cell._tc in seen:
+                        continue
+                    seen.append(cell._tc)
+                    rows.extend((line, dict(block=block_number, row=row_number, cell=cell_number), True)
+                                for line in cell.text.splitlines())
+        else:
+            rows.extend((line, dict(paragraph=block_number, style=block.style.name), True)
+                        for line in block.text.splitlines())
+    return rows
+
+
+def extract(filename, data):
+    suffix = filename.rsplit(".", 1)[-1].casefold() if "." in filename else ""
+    if not data or len(data) > MAX_FILE:
+        raise ValueError("Upload a nonempty file of at most 4 MB.")
+    warnings = []
+    if suffix == "pdf" and data.startswith(b"%PDF-"):
+        rows, original = pdf_rows(data, warnings)
+    elif suffix == "docx" and data.startswith(b"PK\x03\x04"):
+        rows = docx_rows(data, warnings)
+        original = "\n".join(line for line, _, _ in rows)
+    else:
+        raise ValueError("Upload a valid PDF or DOCX.")
+    editable = [(line, ref) for line, ref, use in rows if use and line.strip()]
+    if not editable:
+        raise ValueError("No readable text was found. Paste resume text or upload a text-based document.")
+    if len(original) > MAX_TEXT:
+        raise ValueError("The extracted document exceeds 32,000 characters.")
+    return dict(text="\n".join(line for line, _ in editable), original=original,
+                references={str(i): ref for i, (_, ref) in enumerate(editable, 1)}, warnings=warnings)

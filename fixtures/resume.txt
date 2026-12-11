@@ -1,0 +1,6 @@
+Education
+BEng, graduated 2026
+Projects
+Built a retrieval-augmented generation assistant using Python and FAISS.
+Technical Skills
+Python, PostgreSQL

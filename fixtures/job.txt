@@ -1,0 +1,7 @@
+Required:
+Python
+Playwright
+Graduated in 2026
+Preferred:
+RAG
+PostgreSQL

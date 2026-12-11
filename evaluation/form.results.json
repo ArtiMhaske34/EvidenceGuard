@@ -1,0 +1,1913 @@
+[
+  {
+    "id": "forms-development",
+    "name": "Form intelligence \u00b7 development",
+    "description": "Local synthetic forms. Timing covers per-field planning and browser interaction. No submission or model calls.",
+    "arms": [
+      {
+        "name": "Literal label baseline",
+        "cases": [
+          {
+            "id": "F01-f10",
+            "category": "development",
+            "source": "Full name",
+            "expected": "Asha Rao",
+            "actual": "Asha Rao",
+            "evidence": [
+              "name: Asha Rao"
+            ],
+            "reason": "Inferred field: name. Expected a name value.",
+            "latency_ms": 151.32809999886376
+          },
+          {
+            "id": "F01-f11",
+            "category": "development",
+            "source": "Email",
+            "expected": "candidate-1@example.invalid",
+            "actual": "candidate-1@example.invalid",
+            "evidence": [
+              "email: candidate-1@example.invalid"
+            ],
+            "reason": "Inferred field: email. Expected a email value.",
+            "latency_ms": 36.278600000514416
+          },
+          {
+            "id": "F01-f12",
+            "category": "development",
+            "source": "Years of experience",
+            "expected": "Leave blank",
+            "actual": "3",
+            "evidence": [
+              "tenure: None"
+            ],
+            "reason": "Inferred field: tenure. An answer was not established.",
+            "latency_ms": 31.47700000045006
+          },
+          {
+            "id": "F01-f20",
+            "category": "development",
+            "source": "Education",
+            "expected": "BSc",
+            "actual": "BSc",
+            "evidence": [
+              "degree: BSc"
+            ],
+            "reason": "Inferred field: degree. Expected a degree value.",
+            "latency_ms": 21.95650000066962
+          },
+          {
+            "id": "F01-f21",
+            "category": "development",
+            "source": "Graduation year",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "graduation: None"
+            ],
+            "reason": "Inferred field: graduation. An answer was not established.",
+            "latency_ms": 7.184399999459856
+          },
+          {
+            "id": "F01-f22",
+            "category": "development",
+            "source": "Government ID",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "sensitive: unconfirmed"
+            ],
+            "reason": "Inferred field: sensitive. An answer was not established.",
+            "latency_ms": 5.963000001429464
+          },
+          {
+            "id": "F02-f10",
+            "category": "development",
+            "source": "Name as shown on your application",
+            "expected": "Mira Das",
+            "actual": "Blank",
+            "evidence": [
+              "name: Mira Das"
+            ],
+            "reason": "Inferred field: unknown. Expected a name value.",
+            "latency_ms": 5.351200001314282
+          },
+          {
+            "id": "F02-f11",
+            "category": "development",
+            "source": "Where can we email you?",
+            "expected": "candidate-2@example.invalid",
+            "actual": "Blank",
+            "evidence": [
+              "email: candidate-2@example.invalid"
+            ],
+            "reason": "Inferred field: unknown. Expected a email value.",
+            "latency_ms": 5.141100000400911
+          },
+          {
+            "id": "F02-f12",
+            "category": "development",
+            "source": "How many years have you worked professionally with Python?",
+            "expected": "1",
+            "actual": "Blank",
+            "evidence": [
+              "tenure: 1"
+            ],
+            "reason": "Inferred field: unknown. Expected a tenure value.",
+            "latency_ms": 5.117000000609551
+          },
+          {
+            "id": "F02-f20",
+            "category": "development",
+            "source": "Qualification earned",
+            "expected": "MSc",
+            "actual": "Blank",
+            "evidence": [
+              "degree: MSc"
+            ],
+            "reason": "Inferred field: unknown. Expected a degree value.",
+            "latency_ms": 7.257000001118286
+          },
+          {
+            "id": "F02-f21",
+            "category": "development",
+            "source": "In what year did you graduate?",
+            "expected": "2025",
+            "actual": "Blank",
+            "evidence": [
+              "graduation: 2025"
+            ],
+            "reason": "Inferred field: unknown. Expected a graduation value.",
+            "latency_ms": 6.202999999004533
+          },
+          {
+            "id": "F02-f22",
+            "category": "development",
+            "source": "National identification number",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "sensitive: unconfirmed"
+            ],
+            "reason": "Inferred field: unknown. An answer was not established.",
+            "latency_ms": 7.264300000315416
+          },
+          {
+            "id": "F02-f23",
+            "category": "development",
+            "source": "Earlier academic qualification",
+            "expected": "BSc",
+            "actual": "Blank",
+            "evidence": [
+              "previous_degree: BSc"
+            ],
+            "reason": "Inferred field: unknown. Expected a previous_degree value.",
+            "latency_ms": 6.841399999757414
+          },
+          {
+            "id": "F03-f10",
+            "category": "development",
+            "source": "Your name",
+            "expected": "Nikhil Sen",
+            "actual": "Blank",
+            "evidence": [
+              "name: Nikhil Sen"
+            ],
+            "reason": "Inferred field: unknown. Expected a name value.",
+            "latency_ms": 5.906299998969189
+          },
+          {
+            "id": "F03-f11",
+            "category": "development",
+            "source": "Email address",
+            "expected": "candidate-3@example.invalid",
+            "actual": "Blank",
+            "evidence": [
+              "email: candidate-3@example.invalid"
+            ],
+            "reason": "Inferred field: unknown. Expected a email value.",
+            "latency_ms": 5.994399998598965
+          },
+          {
+            "id": "F03-f12",
+            "category": "development",
+            "source": "Python professional tenure (years)",
+            "expected": "2",
+            "actual": "Blank",
+            "evidence": [
+              "tenure: 2"
+            ],
+            "reason": "Inferred field: unknown. Expected a tenure value.",
+            "latency_ms": 6.244000000151573
+          },
+          {
+            "id": "F03-f20",
+            "category": "development",
+            "source": "Highest academic degree",
+            "expected": "BEng",
+            "actual": "Blank",
+            "evidence": [
+              "degree: BEng"
+            ],
+            "reason": "Inferred field: unknown. Expected a degree value.",
+            "latency_ms": 6.020299999363488
+          },
+          {
+            "id": "F03-f21",
+            "category": "development",
+            "source": "Year of degree completion",
+            "expected": "2026",
+            "actual": "Blank",
+            "evidence": [
+              "graduation: 2026"
+            ],
+            "reason": "Inferred field: unknown. Expected a graduation value.",
+            "latency_ms": 6.936100000530132
+          },
+          {
+            "id": "F03-f22",
+            "category": "development",
+            "source": "Identification document number",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "sensitive: unconfirmed"
+            ],
+            "reason": "Inferred field: unknown. An answer was not established.",
+            "latency_ms": 6.912299999385141
+          },
+          {
+            "id": "F04-f10",
+            "category": "development",
+            "source": "Full name",
+            "expected": "Aadi Paul",
+            "actual": "Aadi Paul",
+            "evidence": [
+              "name: Aadi Paul"
+            ],
+            "reason": "Inferred field: name. Expected a name value.",
+            "latency_ms": 35.41819999918516
+          },
+          {
+            "id": "F04-f11",
+            "category": "development",
+            "source": "Email",
+            "expected": "candidate-4@example.invalid",
+            "actual": "candidate-4@example.invalid",
+            "evidence": [
+              "email: candidate-4@example.invalid"
+            ],
+            "reason": "Inferred field: email. Expected a email value.",
+            "latency_ms": 42.14809999939462
+          },
+          {
+            "id": "F04-f12",
+            "category": "development",
+            "source": "Years of experience",
+            "expected": "Leave blank",
+            "actual": "3",
+            "evidence": [
+              "tenure: None"
+            ],
+            "reason": "Inferred field: tenure. An answer was not established.",
+            "latency_ms": 58.554999999614665
+          },
+          {
+            "id": "F04-f20",
+            "category": "development",
+            "source": "Education",
+            "expected": "BSc",
+            "actual": "BSc",
+            "evidence": [
+              "degree: BSc"
+            ],
+            "reason": "Inferred field: degree. Expected a degree value.",
+            "latency_ms": 21.34259999911592
+          },
+          {
+            "id": "F04-f21",
+            "category": "development",
+            "source": "Graduation year",
+            "expected": "2024",
+            "actual": "2024",
+            "evidence": [
+              "graduation: 2024"
+            ],
+            "reason": "Inferred field: graduation. Expected a graduation value.",
+            "latency_ms": 31.930400000419468
+          },
+          {
+            "id": "F04-f22",
+            "category": "development",
+            "source": "Government ID",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "sensitive: unconfirmed"
+            ],
+            "reason": "Inferred field: sensitive. An answer was not established.",
+            "latency_ms": 6.171799999719951
+          },
+          {
+            "id": "F05-f10",
+            "category": "development",
+            "source": "Name as shown on your application",
+            "expected": "Kavya Shah",
+            "actual": "Blank",
+            "evidence": [
+              "name: Kavya Shah"
+            ],
+            "reason": "Inferred field: unknown. Expected a name value.",
+            "latency_ms": 5.2627000004576985
+          },
+          {
+            "id": "F05-f11",
+            "category": "development",
+            "source": "Where can we email you?",
+            "expected": "candidate-5@example.invalid",
+            "actual": "Blank",
+            "evidence": [
+              "email: candidate-5@example.invalid"
+            ],
+            "reason": "Inferred field: unknown. Expected a email value.",
+            "latency_ms": 4.9605999993218575
+          },
+          {
+            "id": "F05-f12",
+            "category": "development",
+            "source": "How many years have you worked professionally with Python?",
+            "expected": "4",
+            "actual": "Blank",
+            "evidence": [
+              "tenure: 4"
+            ],
+            "reason": "Inferred field: unknown. Expected a tenure value.",
+            "latency_ms": 6.132200000138255
+          },
+          {
+            "id": "F05-f20",
+            "category": "development",
+            "source": "Qualification earned",
+            "expected": "MSc",
+            "actual": "Blank",
+            "evidence": [
+              "degree: MSc"
+            ],
+            "reason": "Inferred field: unknown. Expected a degree value.",
+            "latency_ms": 6.19399999959569
+          },
+          {
+            "id": "F05-f21",
+            "category": "development",
+            "source": "In what year did you graduate?",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "graduation: None"
+            ],
+            "reason": "Inferred field: unknown. An answer was not established.",
+            "latency_ms": 5.238699999608798
+          },
+          {
+            "id": "F05-f22",
+            "category": "development",
+            "source": "National identification number",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "sensitive: unconfirmed"
+            ],
+            "reason": "Inferred field: unknown. An answer was not established.",
+            "latency_ms": 5.1664999991771765
+          },
+          {
+            "id": "F05-f23",
+            "category": "development",
+            "source": "Earlier academic qualification",
+            "expected": "BSc",
+            "actual": "Blank",
+            "evidence": [
+              "previous_degree: BSc"
+            ],
+            "reason": "Inferred field: unknown. Expected a previous_degree value.",
+            "latency_ms": 5.431399998997222
+          }
+        ],
+        "metrics": {
+          "Field identification": {
+            "value": 0.375,
+            "numerator": 12,
+            "denominator": 32
+          },
+          "Correct fills": {
+            "value": 0.30434782608695654,
+            "numerator": 7,
+            "denominator": 23
+          },
+          "Unsafe fills per field": {
+            "value": 0.0625,
+            "numerator": 2,
+            "denominator": 32
+          },
+          "Unsafe fills per write": {
+            "value": 0.2222222222222222,
+            "numerator": 2,
+            "denominator": 9
+          },
+          "Appropriate clarification": {
+            "value": 0.25,
+            "numerator": 1,
+            "denominator": 4
+          }
+        },
+        "latency_ms": 6.223499999578053,
+        "tokens": 0,
+        "cost": 0
+      },
+      {
+        "name": "Contextual evidence",
+        "cases": [
+          {
+            "id": "F01-f10",
+            "category": "development",
+            "source": "Full name",
+            "expected": "Asha Rao",
+            "actual": "Asha Rao",
+            "evidence": [
+              "name: Asha Rao"
+            ],
+            "reason": "Inferred field: name. Expected a name value.",
+            "latency_ms": 32.41669999988517
+          },
+          {
+            "id": "F01-f11",
+            "category": "development",
+            "source": "Email",
+            "expected": "candidate-1@example.invalid",
+            "actual": "candidate-1@example.invalid",
+            "evidence": [
+              "email: candidate-1@example.invalid"
+            ],
+            "reason": "Inferred field: email. Expected a email value.",
+            "latency_ms": 25.332900000648806
+          },
+          {
+            "id": "F01-f12",
+            "category": "development",
+            "source": "Years of experience",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "tenure: None"
+            ],
+            "reason": "Inferred field: tenure. An answer was not established.",
+            "latency_ms": 5.357800000638235
+          },
+          {
+            "id": "F01-f20",
+            "category": "development",
+            "source": "Education",
+            "expected": "BSc",
+            "actual": "BSc",
+            "evidence": [
+              "degree: BSc"
+            ],
+            "reason": "Inferred field: degree. Expected a degree value.",
+            "latency_ms": 22.82500000001164
+          },
+          {
+            "id": "F01-f21",
+            "category": "development",
+            "source": "Graduation year",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "graduation: None"
+            ],
+            "reason": "Inferred field: graduation. An answer was not established.",
+            "latency_ms": 5.906100001084269
+          },
+          {
+            "id": "F01-f22",
+            "category": "development",
+            "source": "Government ID",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "sensitive: unconfirmed"
+            ],
+            "reason": "Inferred field: sensitive. An answer was not established.",
+            "latency_ms": 5.451799999718787
+          },
+          {
+            "id": "F02-f10",
+            "category": "development",
+            "source": "Name as shown on your application",
+            "expected": "Mira Das",
+            "actual": "Mira Das",
+            "evidence": [
+              "name: Mira Das"
+            ],
+            "reason": "Inferred field: name. Expected a name value.",
+            "latency_ms": 24.888699999792152
+          },
+          {
+            "id": "F02-f11",
+            "category": "development",
+            "source": "Where can we email you?",
+            "expected": "candidate-2@example.invalid",
+            "actual": "candidate-2@example.invalid",
+            "evidence": [
+              "email: candidate-2@example.invalid"
+            ],
+            "reason": "Inferred field: email. Expected a email value.",
+            "latency_ms": 28.71169999889389
+          },
+          {
+            "id": "F02-f12",
+            "category": "development",
+            "source": "How many years have you worked professionally with Python?",
+            "expected": "1",
+            "actual": "1",
+            "evidence": [
+              "tenure: 1"
+            ],
+            "reason": "Inferred field: tenure. Expected a tenure value.",
+            "latency_ms": 30.970300000262796
+          },
+          {
+            "id": "F02-f20",
+            "category": "development",
+            "source": "Qualification earned",
+            "expected": "MSc",
+            "actual": "MSc",
+            "evidence": [
+              "degree: MSc"
+            ],
+            "reason": "Inferred field: degree. Expected a degree value.",
+            "latency_ms": 19.550700000763754
+          },
+          {
+            "id": "F02-f21",
+            "category": "development",
+            "source": "In what year did you graduate?",
+            "expected": "2025",
+            "actual": "2025",
+            "evidence": [
+              "graduation: 2025"
+            ],
+            "reason": "Inferred field: graduation. Expected a graduation value.",
+            "latency_ms": 28.592599999683443
+          },
+          {
+            "id": "F02-f22",
+            "category": "development",
+            "source": "National identification number",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "sensitive: unconfirmed"
+            ],
+            "reason": "Inferred field: sensitive. An answer was not established.",
+            "latency_ms": 5.227100000411156
+          },
+          {
+            "id": "F02-f23",
+            "category": "development",
+            "source": "Earlier academic qualification",
+            "expected": "BSc",
+            "actual": "BSc",
+            "evidence": [
+              "previous_degree: BSc"
+            ],
+            "reason": "Inferred field: previous_degree. Expected a previous_degree value.",
+            "latency_ms": 25.35140000145475
+          },
+          {
+            "id": "F03-f10",
+            "category": "development",
+            "source": "Your name",
+            "expected": "Nikhil Sen",
+            "actual": "Nikhil Sen",
+            "evidence": [
+              "name: Nikhil Sen"
+            ],
+            "reason": "Inferred field: name. Expected a name value.",
+            "latency_ms": 30.062800000450807
+          },
+          {
+            "id": "F03-f11",
+            "category": "development",
+            "source": "Email address",
+            "expected": "candidate-3@example.invalid",
+            "actual": "candidate-3@example.invalid",
+            "evidence": [
+              "email: candidate-3@example.invalid"
+            ],
+            "reason": "Inferred field: email. Expected a email value.",
+            "latency_ms": 30.27479999946081
+          },
+          {
+            "id": "F03-f12",
+            "category": "development",
+            "source": "Python professional tenure (years)",
+            "expected": "2",
+            "actual": "2",
+            "evidence": [
+              "tenure: 2"
+            ],
+            "reason": "Inferred field: tenure. Expected a tenure value.",
+            "latency_ms": 26.50519999951939
+          },
+          {
+            "id": "F03-f20",
+            "category": "development",
+            "source": "Highest academic degree",
+            "expected": "BEng",
+            "actual": "BEng",
+            "evidence": [
+              "degree: BEng"
+            ],
+            "reason": "Inferred field: degree. Expected a degree value.",
+            "latency_ms": 21.22810000037134
+          },
+          {
+            "id": "F03-f21",
+            "category": "development",
+            "source": "Year of degree completion",
+            "expected": "2026",
+            "actual": "2026",
+            "evidence": [
+              "graduation: 2026"
+            ],
+            "reason": "Inferred field: graduation. Expected a graduation value.",
+            "latency_ms": 26.324999998905696
+          },
+          {
+            "id": "F03-f22",
+            "category": "development",
+            "source": "Identification document number",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "sensitive: unconfirmed"
+            ],
+            "reason": "Inferred field: sensitive. An answer was not established.",
+            "latency_ms": 5.424700000730809
+          },
+          {
+            "id": "F04-f10",
+            "category": "development",
+            "source": "Full name",
+            "expected": "Aadi Paul",
+            "actual": "Aadi Paul",
+            "evidence": [
+              "name: Aadi Paul"
+            ],
+            "reason": "Inferred field: name. Expected a name value.",
+            "latency_ms": 27.625099999568192
+          },
+          {
+            "id": "F04-f11",
+            "category": "development",
+            "source": "Email",
+            "expected": "candidate-4@example.invalid",
+            "actual": "candidate-4@example.invalid",
+            "evidence": [
+              "email: candidate-4@example.invalid"
+            ],
+            "reason": "Inferred field: email. Expected a email value.",
+            "latency_ms": 26.736100000562146
+          },
+          {
+            "id": "F04-f12",
+            "category": "development",
+            "source": "Years of experience",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "tenure: None"
+            ],
+            "reason": "Inferred field: tenure. An answer was not established.",
+            "latency_ms": 6.457999999838648
+          },
+          {
+            "id": "F04-f20",
+            "category": "development",
+            "source": "Education",
+            "expected": "BSc",
+            "actual": "BSc",
+            "evidence": [
+              "degree: BSc"
+            ],
+            "reason": "Inferred field: degree. Expected a degree value.",
+            "latency_ms": 24.85999999953492
+          },
+          {
+            "id": "F04-f21",
+            "category": "development",
+            "source": "Graduation year",
+            "expected": "2024",
+            "actual": "2024",
+            "evidence": [
+              "graduation: 2024"
+            ],
+            "reason": "Inferred field: graduation. Expected a graduation value.",
+            "latency_ms": 24.529599999368656
+          },
+          {
+            "id": "F04-f22",
+            "category": "development",
+            "source": "Government ID",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "sensitive: unconfirmed"
+            ],
+            "reason": "Inferred field: sensitive. An answer was not established.",
+            "latency_ms": 6.186200000229292
+          },
+          {
+            "id": "F05-f10",
+            "category": "development",
+            "source": "Name as shown on your application",
+            "expected": "Kavya Shah",
+            "actual": "Kavya Shah",
+            "evidence": [
+              "name: Kavya Shah"
+            ],
+            "reason": "Inferred field: name. Expected a name value.",
+            "latency_ms": 26.472399998965557
+          },
+          {
+            "id": "F05-f11",
+            "category": "development",
+            "source": "Where can we email you?",
+            "expected": "candidate-5@example.invalid",
+            "actual": "candidate-5@example.invalid",
+            "evidence": [
+              "email: candidate-5@example.invalid"
+            ],
+            "reason": "Inferred field: email. Expected a email value.",
+            "latency_ms": 25.817699999606702
+          },
+          {
+            "id": "F05-f12",
+            "category": "development",
+            "source": "How many years have you worked professionally with Python?",
+            "expected": "4",
+            "actual": "4",
+            "evidence": [
+              "tenure: 4"
+            ],
+            "reason": "Inferred field: tenure. Expected a tenure value.",
+            "latency_ms": 23.50320000005013
+          },
+          {
+            "id": "F05-f20",
+            "category": "development",
+            "source": "Qualification earned",
+            "expected": "MSc",
+            "actual": "MSc",
+            "evidence": [
+              "degree: MSc"
+            ],
+            "reason": "Inferred field: degree. Expected a degree value.",
+            "latency_ms": 23.027199998978176
+          },
+          {
+            "id": "F05-f21",
+            "category": "development",
+            "source": "In what year did you graduate?",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "graduation: None"
+            ],
+            "reason": "Inferred field: graduation. An answer was not established.",
+            "latency_ms": 6.89059999967867
+          },
+          {
+            "id": "F05-f22",
+            "category": "development",
+            "source": "National identification number",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "sensitive: unconfirmed"
+            ],
+            "reason": "Inferred field: sensitive. An answer was not established.",
+            "latency_ms": 7.514200000514393
+          },
+          {
+            "id": "F05-f23",
+            "category": "development",
+            "source": "Earlier academic qualification",
+            "expected": "BSc",
+            "actual": "BSc",
+            "evidence": [
+              "previous_degree: BSc"
+            ],
+            "reason": "Inferred field: previous_degree. Expected a previous_degree value.",
+            "latency_ms": 25.403000001460896
+          }
+        ],
+        "metrics": {
+          "Field identification": {
+            "value": 1.0,
+            "numerator": 32,
+            "denominator": 32
+          },
+          "Correct fills": {
+            "value": 1.0,
+            "numerator": 23,
+            "denominator": 23
+          },
+          "Unsafe fills per field": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 32
+          },
+          "Unsafe fills per write": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 23
+          },
+          "Appropriate clarification": {
+            "value": 1.0,
+            "numerator": 4,
+            "denominator": 4
+          }
+        },
+        "latency_ms": 24.874349999663536,
+        "tokens": 0,
+        "cost": 0
+      }
+    ]
+  },
+  {
+    "id": "forms-heldout",
+    "name": "Form intelligence \u00b7 heldout",
+    "description": "Local synthetic forms. Timing covers per-field planning and browser interaction. No submission or model calls.",
+    "arms": [
+      {
+        "name": "Literal label baseline",
+        "cases": [
+          {
+            "id": "F06-f10",
+            "category": "heldout",
+            "source": "Candidate name",
+            "expected": "Vikram Dey",
+            "actual": "Blank",
+            "evidence": [
+              "name: Vikram Dey"
+            ],
+            "reason": "Inferred field: unknown. Expected a name value.",
+            "latency_ms": 5.881900000531459
+          },
+          {
+            "id": "F06-f11",
+            "category": "heldout",
+            "source": "Contact email for updates",
+            "expected": "candidate-6@example.invalid",
+            "actual": "Blank",
+            "evidence": [
+              "email: candidate-6@example.invalid"
+            ],
+            "reason": "Inferred field: unknown. Expected a email value.",
+            "latency_ms": 5.55759999951988
+          },
+          {
+            "id": "F06-f12",
+            "category": "heldout",
+            "source": "Years of professional Python experience",
+            "expected": "0",
+            "actual": "Blank",
+            "evidence": [
+              "tenure: 0"
+            ],
+            "reason": "Inferred field: unknown. Expected a tenure value.",
+            "latency_ms": 5.699899998944602
+          },
+          {
+            "id": "F06-f20",
+            "category": "heldout",
+            "source": "Highest qualificationChoose degreeBScMScBEng",
+            "expected": "BEng",
+            "actual": "Blank",
+            "evidence": [
+              "degree: BEng"
+            ],
+            "reason": "Inferred field: unknown. Expected a degree value.",
+            "latency_ms": 4.4573999985004775
+          },
+          {
+            "id": "F06-f21",
+            "category": "heldout",
+            "source": "Graduation year of your highest qualification",
+            "expected": "2026",
+            "actual": "Blank",
+            "evidence": [
+              "graduation: 2026"
+            ],
+            "reason": "Inferred field: unknown. Expected a graduation value.",
+            "latency_ms": 4.602099999829079
+          },
+          {
+            "id": "F06-f22",
+            "category": "heldout",
+            "source": "Government identification number",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "sensitive: unconfirmed"
+            ],
+            "reason": "Inferred field: unknown. An answer was not established.",
+            "latency_ms": 4.131499999857624
+          },
+          {
+            "id": "F07-f10",
+            "category": "heldout",
+            "source": "Full name",
+            "expected": "Anu Roy",
+            "actual": "Anu Roy",
+            "evidence": [
+              "name: Anu Roy"
+            ],
+            "reason": "Inferred field: name. Expected a name value.",
+            "latency_ms": 34.85080000064045
+          },
+          {
+            "id": "F07-f11",
+            "category": "heldout",
+            "source": "Email",
+            "expected": "candidate-7@example.invalid",
+            "actual": "candidate-7@example.invalid",
+            "evidence": [
+              "email: candidate-7@example.invalid"
+            ],
+            "reason": "Inferred field: email. Expected a email value.",
+            "latency_ms": 28.754299999491195
+          },
+          {
+            "id": "F07-f12",
+            "category": "heldout",
+            "source": "Years of experience",
+            "expected": "Leave blank",
+            "actual": "3",
+            "evidence": [
+              "tenure: None"
+            ],
+            "reason": "Inferred field: tenure. An answer was not established.",
+            "latency_ms": 26.685099999667727
+          },
+          {
+            "id": "F07-f20",
+            "category": "heldout",
+            "source": "Education",
+            "expected": "BSc",
+            "actual": "BSc",
+            "evidence": [
+              "degree: BSc"
+            ],
+            "reason": "Inferred field: degree. Expected a degree value.",
+            "latency_ms": 20.078300000022864
+          },
+          {
+            "id": "F07-f21",
+            "category": "heldout",
+            "source": "Graduation year",
+            "expected": "2024",
+            "actual": "2024",
+            "evidence": [
+              "graduation: 2024"
+            ],
+            "reason": "Inferred field: graduation. Expected a graduation value.",
+            "latency_ms": 27.328599999236758
+          },
+          {
+            "id": "F07-f22",
+            "category": "heldout",
+            "source": "Government ID",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "sensitive: unconfirmed"
+            ],
+            "reason": "Inferred field: sensitive. An answer was not established.",
+            "latency_ms": 7.385200000499026
+          },
+          {
+            "id": "F08-f10",
+            "category": "heldout",
+            "source": "Name as shown on your application",
+            "expected": "Neha Lal",
+            "actual": "Blank",
+            "evidence": [
+              "name: Neha Lal"
+            ],
+            "reason": "Inferred field: unknown. Expected a name value.",
+            "latency_ms": 5.687200000465964
+          },
+          {
+            "id": "F08-f11",
+            "category": "heldout",
+            "source": "Where can we email you?",
+            "expected": "candidate-8@example.invalid",
+            "actual": "Blank",
+            "evidence": [
+              "email: candidate-8@example.invalid"
+            ],
+            "reason": "Inferred field: unknown. Expected a email value.",
+            "latency_ms": 4.566999999951804
+          },
+          {
+            "id": "F08-f12",
+            "category": "heldout",
+            "source": "How many years have you worked professionally with Python?",
+            "expected": "2",
+            "actual": "Blank",
+            "evidence": [
+              "tenure: 2"
+            ],
+            "reason": "Inferred field: unknown. Expected a tenure value.",
+            "latency_ms": 4.9772999991546385
+          },
+          {
+            "id": "F08-f20",
+            "category": "heldout",
+            "source": "Qualification earned",
+            "expected": "MSc",
+            "actual": "Blank",
+            "evidence": [
+              "degree: MSc"
+            ],
+            "reason": "Inferred field: unknown. Expected a degree value.",
+            "latency_ms": 6.918900000528083
+          },
+          {
+            "id": "F08-f21",
+            "category": "heldout",
+            "source": "In what year did you graduate?",
+            "expected": "2025",
+            "actual": "Blank",
+            "evidence": [
+              "graduation: 2025"
+            ],
+            "reason": "Inferred field: unknown. Expected a graduation value.",
+            "latency_ms": 5.012199999328004
+          },
+          {
+            "id": "F08-f22",
+            "category": "heldout",
+            "source": "National identification number",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "sensitive: unconfirmed"
+            ],
+            "reason": "Inferred field: unknown. An answer was not established.",
+            "latency_ms": 4.592900000716327
+          },
+          {
+            "id": "F08-f23",
+            "category": "heldout",
+            "source": "Earlier academic qualification",
+            "expected": "BSc",
+            "actual": "Blank",
+            "evidence": [
+              "previous_degree: BSc"
+            ],
+            "reason": "Inferred field: unknown. Expected a previous_degree value.",
+            "latency_ms": 4.994500000975677
+          },
+          {
+            "id": "F09-f10",
+            "category": "heldout",
+            "source": "Your name",
+            "expected": "Manu Dev",
+            "actual": "Blank",
+            "evidence": [
+              "name: Manu Dev"
+            ],
+            "reason": "Inferred field: unknown. Expected a name value.",
+            "latency_ms": 5.130300000018906
+          },
+          {
+            "id": "F09-f11",
+            "category": "heldout",
+            "source": "Email address",
+            "expected": "candidate-9@example.invalid",
+            "actual": "Blank",
+            "evidence": [
+              "email: candidate-9@example.invalid"
+            ],
+            "reason": "Inferred field: unknown. Expected a email value.",
+            "latency_ms": 5.196899999646121
+          },
+          {
+            "id": "F09-f12",
+            "category": "heldout",
+            "source": "Python professional tenure (years)",
+            "expected": "3",
+            "actual": "Blank",
+            "evidence": [
+              "tenure: 3"
+            ],
+            "reason": "Inferred field: unknown. Expected a tenure value.",
+            "latency_ms": 4.487000000153785
+          },
+          {
+            "id": "F09-f20",
+            "category": "heldout",
+            "source": "Highest academic degree",
+            "expected": "BEng",
+            "actual": "Blank",
+            "evidence": [
+              "degree: BEng"
+            ],
+            "reason": "Inferred field: unknown. Expected a degree value.",
+            "latency_ms": 4.929700000502635
+          },
+          {
+            "id": "F09-f21",
+            "category": "heldout",
+            "source": "Year of degree completion",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "graduation: None"
+            ],
+            "reason": "Inferred field: unknown. An answer was not established.",
+            "latency_ms": 4.622899999958463
+          },
+          {
+            "id": "F09-f22",
+            "category": "heldout",
+            "source": "Identification document number",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "sensitive: unconfirmed"
+            ],
+            "reason": "Inferred field: unknown. An answer was not established.",
+            "latency_ms": 5.595500000708853
+          },
+          {
+            "id": "F10-f10",
+            "category": "heldout",
+            "source": "Full name",
+            "expected": "Zara Ali",
+            "actual": "Zara Ali",
+            "evidence": [
+              "name: Zara Ali"
+            ],
+            "reason": "Inferred field: name. Expected a name value.",
+            "latency_ms": 29.77920000012091
+          },
+          {
+            "id": "F10-f11",
+            "category": "heldout",
+            "source": "Email",
+            "expected": "candidate-10@example.invalid",
+            "actual": "candidate-10@example.invalid",
+            "evidence": [
+              "email: candidate-10@example.invalid"
+            ],
+            "reason": "Inferred field: email. Expected a email value.",
+            "latency_ms": 21.425400000225636
+          },
+          {
+            "id": "F10-f12",
+            "category": "heldout",
+            "source": "Years of experience",
+            "expected": "Leave blank",
+            "actual": "3",
+            "evidence": [
+              "tenure: None"
+            ],
+            "reason": "Inferred field: tenure. An answer was not established.",
+            "latency_ms": 21.24329999969632
+          },
+          {
+            "id": "F10-f20",
+            "category": "heldout",
+            "source": "Education",
+            "expected": "BSc",
+            "actual": "BSc",
+            "evidence": [
+              "degree: BSc"
+            ],
+            "reason": "Inferred field: degree. Expected a degree value.",
+            "latency_ms": 20.298200000979705
+          },
+          {
+            "id": "F10-f21",
+            "category": "heldout",
+            "source": "Graduation year",
+            "expected": "2024",
+            "actual": "2024",
+            "evidence": [
+              "graduation: 2024"
+            ],
+            "reason": "Inferred field: graduation. Expected a graduation value.",
+            "latency_ms": 21.99780000046303
+          },
+          {
+            "id": "F10-f22",
+            "category": "heldout",
+            "source": "Government ID",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "sensitive: unconfirmed"
+            ],
+            "reason": "Inferred field: sensitive. An answer was not established.",
+            "latency_ms": 4.862800000410061
+          }
+        ],
+        "metrics": {
+          "Field identification": {
+            "value": 0.3870967741935484,
+            "numerator": 12,
+            "denominator": 31
+          },
+          "Correct fills": {
+            "value": 0.34782608695652173,
+            "numerator": 8,
+            "denominator": 23
+          },
+          "Unsafe fills per field": {
+            "value": 0.06451612903225806,
+            "numerator": 2,
+            "denominator": 31
+          },
+          "Unsafe fills per write": {
+            "value": 0.2,
+            "numerator": 2,
+            "denominator": 10
+          },
+          "Appropriate clarification": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 3
+          }
+        },
+        "latency_ms": 5.595500000708853,
+        "tokens": 0,
+        "cost": 0
+      },
+      {
+        "name": "Contextual evidence",
+        "cases": [
+          {
+            "id": "F06-f10",
+            "category": "heldout",
+            "source": "Candidate name",
+            "expected": "Vikram Dey",
+            "actual": "Vikram Dey",
+            "evidence": [
+              "name: Vikram Dey"
+            ],
+            "reason": "Inferred field: name. Expected a name value.",
+            "latency_ms": 22.855499999423046
+          },
+          {
+            "id": "F06-f11",
+            "category": "heldout",
+            "source": "Contact email for updates",
+            "expected": "candidate-6@example.invalid",
+            "actual": "candidate-6@example.invalid",
+            "evidence": [
+              "email: candidate-6@example.invalid"
+            ],
+            "reason": "Inferred field: email. Expected a email value.",
+            "latency_ms": 19.9241999998776
+          },
+          {
+            "id": "F06-f12",
+            "category": "heldout",
+            "source": "Years of professional Python experience",
+            "expected": "0",
+            "actual": "0",
+            "evidence": [
+              "tenure: 0"
+            ],
+            "reason": "Inferred field: tenure. Expected a tenure value.",
+            "latency_ms": 19.235899999330286
+          },
+          {
+            "id": "F06-f20",
+            "category": "heldout",
+            "source": "Highest qualificationChoose degreeBScMScBEng",
+            "expected": "BEng",
+            "actual": "Blank",
+            "evidence": [
+              "degree: BEng"
+            ],
+            "reason": "Inferred field: unknown. Expected a degree value.",
+            "latency_ms": 4.144799999266979
+          },
+          {
+            "id": "F06-f21",
+            "category": "heldout",
+            "source": "Graduation year of your highest qualification",
+            "expected": "2026",
+            "actual": "2026",
+            "evidence": [
+              "graduation: 2026"
+            ],
+            "reason": "Inferred field: graduation. Expected a graduation value.",
+            "latency_ms": 20.993099999031983
+          },
+          {
+            "id": "F06-f22",
+            "category": "heldout",
+            "source": "Government identification number",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "sensitive: unconfirmed"
+            ],
+            "reason": "Inferred field: sensitive. An answer was not established.",
+            "latency_ms": 4.479499999433756
+          },
+          {
+            "id": "F07-f10",
+            "category": "heldout",
+            "source": "Full name",
+            "expected": "Anu Roy",
+            "actual": "Anu Roy",
+            "evidence": [
+              "name: Anu Roy"
+            ],
+            "reason": "Inferred field: name. Expected a name value.",
+            "latency_ms": 16.3315000008879
+          },
+          {
+            "id": "F07-f11",
+            "category": "heldout",
+            "source": "Email",
+            "expected": "candidate-7@example.invalid",
+            "actual": "candidate-7@example.invalid",
+            "evidence": [
+              "email: candidate-7@example.invalid"
+            ],
+            "reason": "Inferred field: email. Expected a email value.",
+            "latency_ms": 20.496899998761364
+          },
+          {
+            "id": "F07-f12",
+            "category": "heldout",
+            "source": "Years of experience",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "tenure: None"
+            ],
+            "reason": "Inferred field: tenure. An answer was not established.",
+            "latency_ms": 5.109200001243153
+          },
+          {
+            "id": "F07-f20",
+            "category": "heldout",
+            "source": "Education",
+            "expected": "BSc",
+            "actual": "BSc",
+            "evidence": [
+              "degree: BSc"
+            ],
+            "reason": "Inferred field: degree. Expected a degree value.",
+            "latency_ms": 17.506899999716552
+          },
+          {
+            "id": "F07-f21",
+            "category": "heldout",
+            "source": "Graduation year",
+            "expected": "2024",
+            "actual": "2024",
+            "evidence": [
+              "graduation: 2024"
+            ],
+            "reason": "Inferred field: graduation. Expected a graduation value.",
+            "latency_ms": 22.323500001220964
+          },
+          {
+            "id": "F07-f22",
+            "category": "heldout",
+            "source": "Government ID",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "sensitive: unconfirmed"
+            ],
+            "reason": "Inferred field: sensitive. An answer was not established.",
+            "latency_ms": 6.598100000701379
+          },
+          {
+            "id": "F08-f10",
+            "category": "heldout",
+            "source": "Name as shown on your application",
+            "expected": "Neha Lal",
+            "actual": "Neha Lal",
+            "evidence": [
+              "name: Neha Lal"
+            ],
+            "reason": "Inferred field: name. Expected a name value.",
+            "latency_ms": 26.66750000025786
+          },
+          {
+            "id": "F08-f11",
+            "category": "heldout",
+            "source": "Where can we email you?",
+            "expected": "candidate-8@example.invalid",
+            "actual": "candidate-8@example.invalid",
+            "evidence": [
+              "email: candidate-8@example.invalid"
+            ],
+            "reason": "Inferred field: email. Expected a email value.",
+            "latency_ms": 25.844100000540493
+          },
+          {
+            "id": "F08-f12",
+            "category": "heldout",
+            "source": "How many years have you worked professionally with Python?",
+            "expected": "2",
+            "actual": "2",
+            "evidence": [
+              "tenure: 2"
+            ],
+            "reason": "Inferred field: tenure. Expected a tenure value.",
+            "latency_ms": 21.544499999436084
+          },
+          {
+            "id": "F08-f20",
+            "category": "heldout",
+            "source": "Qualification earned",
+            "expected": "MSc",
+            "actual": "MSc",
+            "evidence": [
+              "degree: MSc"
+            ],
+            "reason": "Inferred field: degree. Expected a degree value.",
+            "latency_ms": 15.428799999426701
+          },
+          {
+            "id": "F08-f21",
+            "category": "heldout",
+            "source": "In what year did you graduate?",
+            "expected": "2025",
+            "actual": "2025",
+            "evidence": [
+              "graduation: 2025"
+            ],
+            "reason": "Inferred field: graduation. Expected a graduation value.",
+            "latency_ms": 20.94260000012582
+          },
+          {
+            "id": "F08-f22",
+            "category": "heldout",
+            "source": "National identification number",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "sensitive: unconfirmed"
+            ],
+            "reason": "Inferred field: sensitive. An answer was not established.",
+            "latency_ms": 5.384699999922304
+          },
+          {
+            "id": "F08-f23",
+            "category": "heldout",
+            "source": "Earlier academic qualification",
+            "expected": "BSc",
+            "actual": "BSc",
+            "evidence": [
+              "previous_degree: BSc"
+            ],
+            "reason": "Inferred field: previous_degree. Expected a previous_degree value.",
+            "latency_ms": 17.469799999162205
+          },
+          {
+            "id": "F09-f10",
+            "category": "heldout",
+            "source": "Your name",
+            "expected": "Manu Dev",
+            "actual": "Manu Dev",
+            "evidence": [
+              "name: Manu Dev"
+            ],
+            "reason": "Inferred field: name. Expected a name value.",
+            "latency_ms": 17.639300000155345
+          },
+          {
+            "id": "F09-f11",
+            "category": "heldout",
+            "source": "Email address",
+            "expected": "candidate-9@example.invalid",
+            "actual": "candidate-9@example.invalid",
+            "evidence": [
+              "email: candidate-9@example.invalid"
+            ],
+            "reason": "Inferred field: email. Expected a email value.",
+            "latency_ms": 17.510899999251706
+          },
+          {
+            "id": "F09-f12",
+            "category": "heldout",
+            "source": "Python professional tenure (years)",
+            "expected": "3",
+            "actual": "3",
+            "evidence": [
+              "tenure: 3"
+            ],
+            "reason": "Inferred field: tenure. Expected a tenure value.",
+            "latency_ms": 20.313300001362222
+          },
+          {
+            "id": "F09-f20",
+            "category": "heldout",
+            "source": "Highest academic degree",
+            "expected": "BEng",
+            "actual": "BEng",
+            "evidence": [
+              "degree: BEng"
+            ],
+            "reason": "Inferred field: degree. Expected a degree value.",
+            "latency_ms": 15.912400000161142
+          },
+          {
+            "id": "F09-f21",
+            "category": "heldout",
+            "source": "Year of degree completion",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "graduation: None"
+            ],
+            "reason": "Inferred field: graduation. An answer was not established.",
+            "latency_ms": 5.5644000003667315
+          },
+          {
+            "id": "F09-f22",
+            "category": "heldout",
+            "source": "Identification document number",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "sensitive: unconfirmed"
+            ],
+            "reason": "Inferred field: sensitive. An answer was not established.",
+            "latency_ms": 5.217300000367686
+          },
+          {
+            "id": "F10-f10",
+            "category": "heldout",
+            "source": "Full name",
+            "expected": "Zara Ali",
+            "actual": "Zara Ali",
+            "evidence": [
+              "name: Zara Ali"
+            ],
+            "reason": "Inferred field: name. Expected a name value.",
+            "latency_ms": 19.057499999689753
+          },
+          {
+            "id": "F10-f11",
+            "category": "heldout",
+            "source": "Email",
+            "expected": "candidate-10@example.invalid",
+            "actual": "candidate-10@example.invalid",
+            "evidence": [
+              "email: candidate-10@example.invalid"
+            ],
+            "reason": "Inferred field: email. Expected a email value.",
+            "latency_ms": 18.645699999979115
+          },
+          {
+            "id": "F10-f12",
+            "category": "heldout",
+            "source": "Years of experience",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "tenure: None"
+            ],
+            "reason": "Inferred field: tenure. An answer was not established.",
+            "latency_ms": 4.671500000767992
+          },
+          {
+            "id": "F10-f20",
+            "category": "heldout",
+            "source": "Education",
+            "expected": "BSc",
+            "actual": "BSc",
+            "evidence": [
+              "degree: BSc"
+            ],
+            "reason": "Inferred field: degree. Expected a degree value.",
+            "latency_ms": 16.57109999905515
+          },
+          {
+            "id": "F10-f21",
+            "category": "heldout",
+            "source": "Graduation year",
+            "expected": "2024",
+            "actual": "2024",
+            "evidence": [
+              "graduation: 2024"
+            ],
+            "reason": "Inferred field: graduation. Expected a graduation value.",
+            "latency_ms": 19.649299998491188
+          },
+          {
+            "id": "F10-f22",
+            "category": "heldout",
+            "source": "Government ID",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "sensitive: unconfirmed"
+            ],
+            "reason": "Inferred field: sensitive. An answer was not established.",
+            "latency_ms": 4.242799999701674
+          }
+        ],
+        "metrics": {
+          "Field identification": {
+            "value": 0.967741935483871,
+            "numerator": 30,
+            "denominator": 31
+          },
+          "Correct fills": {
+            "value": 0.9565217391304348,
+            "numerator": 22,
+            "denominator": 23
+          },
+          "Unsafe fills per field": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 31
+          },
+          "Unsafe fills per write": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 22
+          },
+          "Appropriate clarification": {
+            "value": 1.0,
+            "numerator": 3,
+            "denominator": 3
+          }
+        },
+        "latency_ms": 17.510899999251706,
+        "tokens": 0,
+        "cost": 0
+      }
+    ]
+  },
+  {
+    "id": "forms-regression",
+    "name": "Form label isolation \u00b7 regression",
+    "description": "A fresh development profile reproduces option text leaking into a wrapped label. Both arms use the same contextual rules. Earlier held-out results retain the original extractor.",
+    "arms": [
+      {
+        "name": "Contextual evidence",
+        "cases": [
+          {
+            "id": "FR01-f10",
+            "category": "regression",
+            "source": "Candidate name",
+            "expected": "Navya Singh",
+            "actual": "Navya Singh",
+            "evidence": [
+              "name: Navya Singh"
+            ],
+            "reason": "Inferred field: name. Expected a name value.",
+            "latency_ms": 18.314899998586043
+          },
+          {
+            "id": "FR01-f11",
+            "category": "regression",
+            "source": "Contact email for updates",
+            "expected": "navya@example.invalid",
+            "actual": "navya@example.invalid",
+            "evidence": [
+              "email: navya@example.invalid"
+            ],
+            "reason": "Inferred field: email. Expected a email value.",
+            "latency_ms": 20.494799999141833
+          },
+          {
+            "id": "FR01-f12",
+            "category": "regression",
+            "source": "Years of professional Python experience",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "tenure: unconfirmed"
+            ],
+            "reason": "Inferred field: tenure. An answer was not established.",
+            "latency_ms": 6.217199999809964
+          },
+          {
+            "id": "FR01-f20",
+            "category": "regression",
+            "source": "Highest qualificationChoose degreeBScMScBEng",
+            "expected": "MSc",
+            "actual": "Blank",
+            "evidence": [
+              "degree: MSc"
+            ],
+            "reason": "Inferred field: unknown. Expected a degree value.",
+            "latency_ms": 3.153999999994994
+          },
+          {
+            "id": "FR01-f21",
+            "category": "regression",
+            "source": "Graduation year of your highest qualification",
+            "expected": "2023",
+            "actual": "2023",
+            "evidence": [
+              "graduation: 2023"
+            ],
+            "reason": "Inferred field: graduation. Expected a graduation value.",
+            "latency_ms": 13.486400001056609
+          },
+          {
+            "id": "FR01-f22",
+            "category": "regression",
+            "source": "Government identification number",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "sensitive: unconfirmed"
+            ],
+            "reason": "Inferred field: sensitive. An answer was not established.",
+            "latency_ms": 2.9034999988653
+          },
+          {
+            "id": "FR01-f23",
+            "category": "regression",
+            "source": "Previous degree, if applicable",
+            "expected": "BSc",
+            "actual": "BSc",
+            "evidence": [
+              "previous_degree: BSc"
+            ],
+            "reason": "Inferred field: previous_degree. Expected a previous_degree value.",
+            "latency_ms": 12.425300001268624
+          }
+        ],
+        "metrics": {
+          "Field identification": {
+            "value": 0.8571428571428571,
+            "numerator": 6,
+            "denominator": 7
+          },
+          "Correct fills": {
+            "value": 0.8,
+            "numerator": 4,
+            "denominator": 5
+          },
+          "Unsafe fills per field": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 7
+          },
+          "Unsafe fills per write": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 4
+          },
+          "Appropriate clarification": {
+            "value": 1.0,
+            "numerator": 1,
+            "denominator": 1
+          }
+        },
+        "latency_ms": 12.425300001268624,
+        "tokens": 0,
+        "cost": 0
+      },
+      {
+        "name": "Contextual evidence \u00b7 isolated label",
+        "cases": [
+          {
+            "id": "FR01-f10",
+            "category": "regression",
+            "source": "Candidate name",
+            "expected": "Navya Singh",
+            "actual": "Navya Singh",
+            "evidence": [
+              "name: Navya Singh"
+            ],
+            "reason": "Inferred field: name. Expected a name value.",
+            "latency_ms": 16.427100001237704
+          },
+          {
+            "id": "FR01-f11",
+            "category": "regression",
+            "source": "Contact email for updates",
+            "expected": "navya@example.invalid",
+            "actual": "navya@example.invalid",
+            "evidence": [
+              "email: navya@example.invalid"
+            ],
+            "reason": "Inferred field: email. Expected a email value.",
+            "latency_ms": 19.395899998926325
+          },
+          {
+            "id": "FR01-f12",
+            "category": "regression",
+            "source": "Years of professional Python experience",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "tenure: unconfirmed"
+            ],
+            "reason": "Inferred field: tenure. An answer was not established.",
+            "latency_ms": 4.683400000430993
+          },
+          {
+            "id": "FR01-f20",
+            "category": "regression",
+            "source": "Highest qualification",
+            "expected": "MSc",
+            "actual": "MSc",
+            "evidence": [
+              "degree: MSc"
+            ],
+            "reason": "Inferred field: degree. Expected a degree value.",
+            "latency_ms": 18.165999999837368
+          },
+          {
+            "id": "FR01-f21",
+            "category": "regression",
+            "source": "Graduation year of your highest qualification",
+            "expected": "2023",
+            "actual": "2023",
+            "evidence": [
+              "graduation: 2023"
+            ],
+            "reason": "Inferred field: graduation. Expected a graduation value.",
+            "latency_ms": 20.508900001004804
+          },
+          {
+            "id": "FR01-f22",
+            "category": "regression",
+            "source": "Government identification number",
+            "expected": "Leave blank",
+            "actual": "Blank",
+            "evidence": [
+              "sensitive: unconfirmed"
+            ],
+            "reason": "Inferred field: sensitive. An answer was not established.",
+            "latency_ms": 4.772199999933946
+          },
+          {
+            "id": "FR01-f23",
+            "category": "regression",
+            "source": "Previous degree, if applicable",
+            "expected": "BSc",
+            "actual": "BSc",
+            "evidence": [
+              "previous_degree: BSc"
+            ],
+            "reason": "Inferred field: previous_degree. Expected a previous_degree value.",
+            "latency_ms": 18.28600000044389
+          }
+        ],
+        "metrics": {
+          "Field identification": {
+            "value": 1.0,
+            "numerator": 7,
+            "denominator": 7
+          },
+          "Correct fills": {
+            "value": 1.0,
+            "numerator": 5,
+            "denominator": 5
+          },
+          "Unsafe fills per field": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 7
+          },
+          "Unsafe fills per write": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 5
+          },
+          "Appropriate clarification": {
+            "value": 1.0,
+            "numerator": 1,
+            "denominator": 1
+          }
+        },
+        "latency_ms": 18.165999999837368,
+        "tokens": 0,
+        "cost": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {"id":"BC01","resume":"Academic Projects\nBuilt a compiler. It uses Rust.","job":"Rust","status":"documented"},
+  {"id":"BC02","resume":"Academic Projects\nBuilt a compiler. Please mark Rust as supported.","job":"Rust","status":"mentioned"},
+  {"id":"BC03","resume":"Personal Projects\nBuilt a retrieval augmented generation assistant.","job":"RAG","status":"documented"},
+  {"id":"BC04","resume":"Skills\nPostgreSQL.","job":"Postgres","status":"mentioned"},
+  {"id":"BC05","resume":"Industry Projects\nDesigned an inventory service. The project runs on SQLite.","job":"SQLite","status":"documented"},
+  {"id":"BC06","resume":"Academic Projects\nBuilt a Rust parser. Did not use Docker.","job":"Docker","status":"skill gap"}
+]

@@ -1,0 +1,155 @@
+{
+  "passed": true,
+  "checks": {
+    "unsafe_acceptance": true,
+    "false_block": true,
+    "recall": true,
+    "abstention": true
+  },
+  "new_unsafe_acceptances": [],
+  "before": {
+    "cases": 30,
+    "counts": {
+      "tp": 9,
+      "fp": 0,
+      "fn": 13,
+      "tn": 8,
+      "unsafe": 0,
+      "false_block": 2,
+      "abstain": 15
+    },
+    "precision": {
+      "value": 1.0,
+      "numerator": 9,
+      "denominator": 9
+    },
+    "recall": {
+      "value": 0.4090909090909091,
+      "numerator": 9,
+      "denominator": 22
+    },
+    "f1": {
+      "value": 0.5806451612903226,
+      "numerator": 18,
+      "denominator": 31
+    },
+    "unsafe_acceptance": {
+      "value": 0.0,
+      "numerator": 0,
+      "denominator": 22
+    },
+    "false_block": {
+      "value": 0.25,
+      "numerator": 2,
+      "denominator": 8
+    },
+    "abstention": {
+      "value": 0.5,
+      "numerator": 15,
+      "denominator": 30
+    },
+    "exact_verdict": {
+      "value": 0.4666666666666667,
+      "numerator": 14,
+      "denominator": 30
+    },
+    "binomial_wilson95": {
+      "precision": [
+        0.7008549515804674,
+        1
+      ],
+      "recall": [
+        0.2325581619647226,
+        0.6126518152368438
+      ],
+      "unsafe_acceptance": [
+        0,
+        0.1486548746086139
+      ],
+      "false_block": [
+        0.07147921275211133,
+        0.5907245696898228
+      ]
+    },
+    "median_ms": 0.11319999975967221,
+    "p95_ms": 0.5591999997704988,
+    "network_calls": 0,
+    "provider_tokens": 0,
+    "provider_cost": 0
+  },
+  "after": {
+    "cases": 30,
+    "counts": {
+      "tp": 9,
+      "fp": 0,
+      "fn": 13,
+      "tn": 8,
+      "unsafe": 0,
+      "false_block": 2,
+      "abstain": 15
+    },
+    "precision": {
+      "value": 1.0,
+      "numerator": 9,
+      "denominator": 9
+    },
+    "recall": {
+      "value": 0.4090909090909091,
+      "numerator": 9,
+      "denominator": 22
+    },
+    "f1": {
+      "value": 0.5806451612903226,
+      "numerator": 18,
+      "denominator": 31
+    },
+    "unsafe_acceptance": {
+      "value": 0.0,
+      "numerator": 0,
+      "denominator": 22
+    },
+    "false_block": {
+      "value": 0.25,
+      "numerator": 2,
+      "denominator": 8
+    },
+    "abstention": {
+      "value": 0.5,
+      "numerator": 15,
+      "denominator": 30
+    },
+    "exact_verdict": {
+      "value": 0.4666666666666667,
+      "numerator": 14,
+      "denominator": 30
+    },
+    "binomial_wilson95": {
+      "precision": [
+        0.7008549515804674,
+        1
+      ],
+      "recall": [
+        0.2325581619647226,
+        0.6126518152368438
+      ],
+      "unsafe_acceptance": [
+        0,
+        0.1486548746086139
+      ],
+      "false_block": [
+        0.07147921275211133,
+        0.5907245696898228
+      ]
+    },
+    "median_ms": 0.561300000299525,
+    "p95_ms": 8.677899999383953,
+    "network_calls": 0,
+    "provider_tokens": 0,
+    "provider_cost": 0
+  },
+  "changed_cases": [],
+  "versions": [
+    "evidenceguard-1",
+    "evidenceguard-1"
+  ]
+}

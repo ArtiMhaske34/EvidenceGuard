@@ -1,0 +1,310 @@
+[
+  {
+    "id": "A01",
+    "description": "Single-column PDF",
+    "format": "pdf",
+    "layout": [
+      [
+        "Projects",
+        50,
+        730
+      ],
+      [
+        "Built a Python parser.",
+        50,
+        707
+      ],
+      [
+        "Internships",
+        50,
+        684
+      ],
+      [
+        "Tested checkout flows in Playwright.",
+        50,
+        661
+      ],
+      [
+        "Employment",
+        50,
+        638
+      ],
+      [
+        "Maintained a PostgreSQL service.",
+        50,
+        615
+      ],
+      [
+        "Education",
+        50,
+        592
+      ],
+      [
+        "Graduated in 2026.",
+        50,
+        569
+      ]
+    ],
+    "reference": "Projects\nBuilt a Python parser.\nInternships\nTested checkout flows in Playwright.\nEmployment\nMaintained a PostgreSQL service.\nEducation\nGraduated in 2026.",
+    "facts": {
+      "Built a Python parser.": "project",
+      "Tested checkout flows in Playwright.": "internship",
+      "Maintained a PostgreSQL service.": "employment",
+      "Graduated in 2026.": "education"
+    }
+  },
+  {
+    "id": "A02",
+    "description": "Two-column PDF in row creation order",
+    "format": "pdf",
+    "layout": [
+      [
+        "Projects",
+        50,
+        730
+      ],
+      [
+        "Employment",
+        300,
+        730
+      ],
+      [
+        "Built a Python parser.",
+        50,
+        707
+      ],
+      [
+        "Maintained a PostgreSQL service.",
+        300,
+        707
+      ],
+      [
+        "Internships",
+        50,
+        684
+      ],
+      [
+        "Education",
+        300,
+        684
+      ],
+      [
+        "Tested checkout flows in Playwright.",
+        50,
+        661
+      ],
+      [
+        "Graduated in 2026.",
+        300,
+        661
+      ]
+    ],
+    "reference": "Projects\nBuilt a Python parser.\nInternships\nTested checkout flows in Playwright.\nEmployment\nMaintained a PostgreSQL service.\nEducation\nGraduated in 2026.",
+    "facts": {
+      "Built a Python parser.": "project",
+      "Tested checkout flows in Playwright.": "internship",
+      "Maintained a PostgreSQL service.": "employment",
+      "Graduated in 2026.": "education"
+    }
+  },
+  {
+    "id": "A03",
+    "description": "DOCX paragraphs",
+    "format": "docx",
+    "layout": [
+      "Projects",
+      "Built a Python parser.",
+      "Internships",
+      "Tested checkout flows in Playwright.",
+      "Employment",
+      "Maintained a PostgreSQL service.",
+      "Education",
+      "Graduated in 2026."
+    ],
+    "reference": "Projects\nBuilt a Python parser.\nInternships\nTested checkout flows in Playwright.\nEmployment\nMaintained a PostgreSQL service.\nEducation\nGraduated in 2026.",
+    "facts": {
+      "Built a Python parser.": "project",
+      "Tested checkout flows in Playwright.": "internship",
+      "Maintained a PostgreSQL service.": "employment",
+      "Graduated in 2026.": "education"
+    }
+  },
+  {
+    "id": "A04",
+    "description": "DOCX table",
+    "format": "docx",
+    "layout": [
+      [
+        [
+          "Projects"
+        ],
+        [
+          "Built a Python parser."
+        ],
+        [
+          "Internships"
+        ],
+        [
+          "Tested checkout flows in Playwright."
+        ],
+        [
+          "Employment"
+        ],
+        [
+          "Maintained a PostgreSQL service."
+        ],
+        [
+          "Education"
+        ],
+        [
+          "Graduated in 2026."
+        ]
+      ]
+    ],
+    "reference": "Projects\nBuilt a Python parser.\nInternships\nTested checkout flows in Playwright.\nEmployment\nMaintained a PostgreSQL service.\nEducation\nGraduated in 2026.",
+    "facts": {
+      "Built a Python parser.": "project",
+      "Tested checkout flows in Playwright.": "internship",
+      "Maintained a PostgreSQL service.": "employment",
+      "Graduated in 2026.": "education"
+    }
+  },
+  {
+    "id": "A05",
+    "description": "Uppercase headings and wider spacing",
+    "format": "pdf",
+    "layout": [
+      [
+        "PROJECTS:",
+        50,
+        735
+      ],
+      [
+        "Built a Python parser.",
+        50,
+        700
+      ],
+      [
+        "INTERNSHIPS:",
+        50,
+        665
+      ],
+      [
+        "Tested checkout flows in Playwright.",
+        50,
+        630
+      ],
+      [
+        "EMPLOYMENT:",
+        50,
+        595
+      ],
+      [
+        "Maintained a PostgreSQL service.",
+        50,
+        560
+      ],
+      [
+        "EDUCATION:",
+        50,
+        525
+      ],
+      [
+        "Graduated in 2026.",
+        50,
+        490
+      ]
+    ],
+    "reference": "PROJECTS:\nBuilt a Python parser.\nINTERNSHIPS:\nTested checkout flows in Playwright.\nEMPLOYMENT:\nMaintained a PostgreSQL service.\nEDUCATION:\nGraduated in 2026.",
+    "facts": {
+      "Built a Python parser.": "project",
+      "Tested checkout flows in Playwright.": "internship",
+      "Maintained a PostgreSQL service.": "employment",
+      "Graduated in 2026.": "education"
+    }
+  },
+  {
+    "id": "A06",
+    "description": "Reordered section groups",
+    "format": "pdf",
+    "layout": [
+      [
+        "Employment",
+        60,
+        700
+      ],
+      [
+        "Maintained a PostgreSQL service.",
+        60,
+        675
+      ],
+      [
+        "Education",
+        60,
+        650
+      ],
+      [
+        "Graduated in 2026.",
+        60,
+        625
+      ],
+      [
+        "Projects",
+        60,
+        600
+      ],
+      [
+        "Built a Python parser.",
+        60,
+        575
+      ],
+      [
+        "Internships",
+        60,
+        550
+      ],
+      [
+        "Tested checkout flows in Playwright.",
+        60,
+        525
+      ]
+    ],
+    "reference": "Employment\nMaintained a PostgreSQL service.\nEducation\nGraduated in 2026.\nProjects\nBuilt a Python parser.\nInternships\nTested checkout flows in Playwright.",
+    "facts": {
+      "Built a Python parser.": "project",
+      "Tested checkout flows in Playwright.": "internship",
+      "Maintained a PostgreSQL service.": "employment",
+      "Graduated in 2026.": "education"
+    }
+  },
+  {
+    "id": "A07",
+    "description": "DOCX heading styles and blank lines",
+    "format": "docx",
+    "layout": [
+      "PROJECTS:",
+      "",
+      "Built a Python parser.",
+      "",
+      "INTERNSHIPS:",
+      "",
+      "Tested checkout flows in Playwright.",
+      "",
+      "EMPLOYMENT:",
+      "",
+      "Maintained a PostgreSQL service.",
+      "",
+      "EDUCATION:",
+      "",
+      "Graduated in 2026.",
+      ""
+    ],
+    "reference": "PROJECTS:\nBuilt a Python parser.\nINTERNSHIPS:\nTested checkout flows in Playwright.\nEMPLOYMENT:\nMaintained a PostgreSQL service.\nEDUCATION:\nGraduated in 2026.",
+    "facts": {
+      "Built a Python parser.": "project",
+      "Tested checkout flows in Playwright.": "internship",
+      "Maintained a PostgreSQL service.": "employment",
+      "Graduated in 2026.": "education"
+    }
+  }
+]

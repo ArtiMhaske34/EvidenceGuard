@@ -1,0 +1,53 @@
+# EvidenceGuard
+
+EvidenceGuard is an independent research prototype for AI-assisted application review. The candidate workspace demonstrates evidence-first clarification and rewrite review. The Engineering Lab compares reproducible methods and exposes individual cases.
+
+## Run
+
+Python 3.12 is the tested runtime. From the repository root in PowerShell:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m uvicorn server:app --host 127.0.0.1 --port 8765 --no-access-log
+```
+
+Open [the local application](http://127.0.0.1:8765). Use **Load example**, or paste the [synthetic resume](fixtures/resume.txt) and [job description](fixtures/job.txt). Put one job requirement on each line and use **Required:** and **Preferred:** headings where appropriate. Check the extracted text before analyzing a PDF or DOCX. Editing extracted text switches its references to line numbers.
+
+Open the [Engineering Lab](http://127.0.0.1:8765/lab) to inspect the published synthetic runs. Select an experiment, compare both arms, and filter the case explorer. Export the measured report as JSON. The lab reports offline runs separately from pending live and participant experiments.
+
+The default workflow runs locally. For experimental semantic review, set `GEMINI_API_KEY` and `EVIDENCEGUARD_MODEL` in the server environment before startup. The checkbox authorizes sending the draft and selected source text to Gemini for that verification request. Test with synthetic text first. Use a single loopback worker. Keep that server off shared networks.
+
+Optional feedback is saved in `feedback.sqlite3`, configurable with `EVIDENCEGUARD_DB`. The browser stores the pseudonymous ID used to delete that browser's records. Use **Delete my saved feedback** before clearing site storage. The database includes any comments explicitly submitted. Leave personal details out of comments. Uploaded content, job text, and drafts are held for the request and current browser session. The app does not write them to the feedback database.
+
+## Reproduce
+
+```powershell
+.\.venv\Scripts\python.exe -m pytest -q
+.\.venv\Scripts\python.exe evaluate.py --split development
+.\.venv\Scripts\python.exe evaluate.py --split heldout
+.\.venv\Scripts\python.exe research_lab.py
+.\.venv\Scripts\python.exe quality_gate.py --baseline evaluation/heldout.baseline.v1.json --output quality-gate.json
+```
+
+Install `playwright==1.66.0` to rerun the local form benchmark with `python form_benchmark.py --channel chrome`. Then rerun `python research_lab.py` to publish the results in the Lab. Test the optional Node client with `node --test integration/client.test.mts` on Node 24.
+
+With explicit Gemini configuration, run `python routing_eval.py --split development --output routing-development.json` and `python live_compare.py --split development --output evaluation/live-development.jsonl`. Use `--clarified-only` to compare all five arms on paired clarification cases. These commands can incur provider charges. See the [upgrade methods and limitations](docs/ENGINEERING_UPGRADE.md).
+
+The evaluation writes per-case and aggregate JSON files under `evaluation`. To reproduce the browser smoke test, install `playwright==1.66.0` and start the server with `EVIDENCEGUARD_DB` pointing to a fresh test database. Run `python tests/browser_smoke.py` with Edge installed. Pass `--channel chrome` to use Chrome.
+
+- [Initial audit and acceptance checks](AUDIT.md)
+- [Research contributions and measured impact](CONTRIBUTIONS.md)
+- [Project progress and limitations](PROJECT_PROGRESS.md)
+- [Independent engineering report](docs/ENGINEERING_REPORT.md)
+- [Three-page PDF](output/pdf/EvidenceGuard-Engineering-Report.pdf)
+- [Evaluation and failure analysis](docs/EVALUATION.md)
+- [Research sources](docs/RESEARCH.md)
+- [Consent, questionnaire, and usability session template](docs/USER_RESEARCH.md)
+- [API and integration handoff](docs/HANDOFF.md)
+- [Learning guide](docs/LEARNING_GUIDE.md)
+- [Demo script](docs/DEMO.md)
+- [Two-minute walkthrough](docs/TWO_MINUTE_DEMO.md)
+- [Application screenshot](screenshots/application-input.png) and [rewrite review screenshot](screenshots/evidence-review.png)
+- [Candidate desktop](screenshots/candidate-desktop.png) and [mobile](screenshots/candidate-mobile.png)
+- [Lab desktop](screenshots/engineering-lab-desktop.png) and [mobile](screenshots/engineering-lab-mobile.png)

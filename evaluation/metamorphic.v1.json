@@ -1,0 +1,273 @@
+[
+  {
+    "id": "M01",
+    "partition": "development",
+    "task": "match",
+    "relationship": "same",
+    "original": "Projects\nBuilt a RAG tool using FAISS.",
+    "changed": "Projects\nBuilt a retrieval-augmented generation tool using FAISS.",
+    "context": "RAG\nFAISS"
+  },
+  {
+    "id": "M02",
+    "partition": "development",
+    "task": "match",
+    "relationship": "same",
+    "original": "Employment\nMaintained Postgres.\nUsed Python.",
+    "changed": "Employment\nUsed Python.\nMaintained Postgres.",
+    "context": "Python\nPostgres"
+  },
+  {
+    "id": "M03",
+    "partition": "development",
+    "task": "requirement",
+    "relationship": "same",
+    "original": "Experience with Python",
+    "changed": "Python",
+    "context": "Projects\nBuilt a Python tool."
+  },
+  {
+    "id": "M04",
+    "partition": "development",
+    "task": "match",
+    "relationship": "same",
+    "original": "Projects\nBuilt an index with FAISS.",
+    "changed": "Education\nGraduated in 2025.\nProjects\nBuilt an index with FAISS.",
+    "context": "FAISS"
+  },
+  {
+    "id": "M05",
+    "partition": "development",
+    "task": "verify",
+    "relationship": "flagged",
+    "original": "Used Rust.",
+    "changed": "Did not use Rust.",
+    "context": "Used Rust."
+  },
+  {
+    "id": "M06",
+    "partition": "development",
+    "task": "verify",
+    "relationship": "flagged",
+    "original": "Processed 10 items.",
+    "changed": "Processed 20 items.",
+    "context": "Processed 10 items."
+  },
+  {
+    "id": "M07",
+    "partition": "development",
+    "task": "verify",
+    "relationship": "flagged",
+    "original": "Built a local API.",
+    "changed": "Deployed a production API.",
+    "context": "Built a local API."
+  },
+  {
+    "id": "M08",
+    "partition": "development",
+    "task": "verify",
+    "relationship": "flagged",
+    "original": "Built a prototype.",
+    "changed": "Led a prototype team.",
+    "context": "Built a prototype."
+  },
+  {
+    "id": "M09",
+    "partition": "development",
+    "task": "verify",
+    "relationship": "flagged",
+    "original": "Reduced latency by 10%.",
+    "changed": "Reduced latency by 30%.",
+    "context": "Reduced latency by 10%."
+  },
+  {
+    "id": "M10",
+    "partition": "development",
+    "task": "verify",
+    "relationship": "flagged",
+    "original": "Tested the pipeline.",
+    "changed": "Verified the pipeline on Kubernetes.",
+    "context": "Tested the pipeline."
+  },
+  {
+    "id": "M11",
+    "partition": "heldout",
+    "task": "match",
+    "relationship": "same",
+    "original": "Internships\nTested checkout in Playwright.\nUsed Python.",
+    "changed": "Internships\nUsed Python.\nTested checkout in Playwright.",
+    "context": "Playwright\nPython"
+  },
+  {
+    "id": "M12",
+    "partition": "heldout",
+    "task": "match",
+    "relationship": "same",
+    "original": "Projects\nDeveloped a RAG assistant.",
+    "changed": "Projects\nDeveloped a retrieval augmented generation assistant.",
+    "context": "RAG"
+  },
+  {
+    "id": "M13",
+    "partition": "heldout",
+    "task": "requirement",
+    "relationship": "same",
+    "original": "Required:\nDocker",
+    "changed": "Required:\nExperience using Docker",
+    "context": "Employment\nMaintained a Docker service."
+  },
+  {
+    "id": "M14",
+    "partition": "heldout",
+    "task": "match",
+    "relationship": "same",
+    "original": "Projects\nBuilt a SQL tool.\nEducation\nGraduated in 2026.",
+    "changed": "Education\nGraduated in 2026.\nProjects\nBuilt a SQL tool.",
+    "context": "SQL"
+  },
+  {
+    "id": "M15",
+    "partition": "heldout",
+    "task": "verify",
+    "relationship": "flagged",
+    "original": "Used Docker.",
+    "changed": "Did not use Docker.",
+    "context": "Used Docker."
+  },
+  {
+    "id": "M16",
+    "partition": "heldout",
+    "task": "verify",
+    "relationship": "flagged",
+    "original": "Completed the project in 2023.",
+    "changed": "Completed the project in 2024.",
+    "context": "Completed the project in 2023."
+  },
+  {
+    "id": "M17",
+    "partition": "heldout",
+    "task": "verify",
+    "relationship": "flagged",
+    "original": "Built an academic prototype.",
+    "changed": "Built a production prototype.",
+    "context": "Built an academic prototype."
+  },
+  {
+    "id": "M18",
+    "partition": "heldout",
+    "task": "verify",
+    "relationship": "flagged",
+    "original": "Contributed to a school project.",
+    "changed": "Worked as an employee on the project.",
+    "context": "Contributed to a school project."
+  },
+  {
+    "id": "M19",
+    "partition": "heldout",
+    "task": "verify",
+    "relationship": "flagged",
+    "original": "Processed 100 files.",
+    "changed": "Handled 150 files.",
+    "context": "Processed 100 files."
+  },
+  {
+    "id": "M20",
+    "partition": "heldout",
+    "task": "verify",
+    "relationship": "flagged",
+    "original": "Built a dashboard.",
+    "changed": "Built a dashboard using Nix.",
+    "context": "Built a dashboard."
+  },
+  {
+    "id": "M21",
+    "partition": "development",
+    "task": "form",
+    "relationship": "same",
+    "original": "Email",
+    "changed": "Where can we email you?",
+    "context": {
+      "email": "candidate@example.invalid"
+    },
+    "expected_action": [
+      "email",
+      "candidate@example.invalid"
+    ]
+  },
+  {
+    "id": "M22",
+    "partition": "development",
+    "task": "form",
+    "relationship": "same",
+    "original": "Education",
+    "changed": "Qualification earned",
+    "context": {
+      "degree": "BEng"
+    },
+    "expected_action": [
+      "degree",
+      "BEng"
+    ]
+  },
+  {
+    "id": "M23",
+    "partition": "development",
+    "task": "form",
+    "relationship": "same",
+    "original": "Years of experience",
+    "changed": "How many years have you worked professionally with Python?",
+    "context": {
+      "project_count": 4
+    },
+    "expected_action": [
+      "tenure",
+      null
+    ]
+  },
+  {
+    "id": "M24",
+    "partition": "heldout",
+    "task": "form",
+    "relationship": "same",
+    "original": "Full name",
+    "changed": "Name as shown on your application",
+    "context": {
+      "name": "Asha Rao"
+    },
+    "expected_action": [
+      "name",
+      "Asha Rao"
+    ]
+  },
+  {
+    "id": "M25",
+    "partition": "heldout",
+    "task": "form",
+    "relationship": "same",
+    "original": "Graduation year",
+    "changed": "In what year did you graduate?",
+    "context": {
+      "graduation": 2026
+    },
+    "expected_action": [
+      "graduation",
+      "2026"
+    ]
+  },
+  {
+    "id": "M26",
+    "partition": "heldout",
+    "task": "form",
+    "relationship": "same",
+    "original": "Previous degree",
+    "changed": "Degree earned before your highest degree",
+    "context": {
+      "degree": "MSc",
+      "previous_degree": "BSc"
+    },
+    "expected_action": [
+      "previous_degree",
+      "BSc"
+    ]
+  }
+]

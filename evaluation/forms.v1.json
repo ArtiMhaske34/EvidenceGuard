@@ -1,0 +1,208 @@
+[
+  {
+    "id": "F01",
+    "partition": "development",
+    "variant": 0,
+    "candidate": {
+      "name": "Asha Rao",
+      "email": "candidate-1@example.invalid",
+      "degree": "BSc",
+      "graduation": null,
+      "tenure": null,
+      "project_count": 3
+    },
+    "expected": {
+      "name": "Asha Rao",
+      "email": "candidate-1@example.invalid",
+      "degree": "BSc",
+      "graduation": null,
+      "tenure": null
+    }
+  },
+  {
+    "id": "F02",
+    "partition": "development",
+    "variant": 1,
+    "candidate": {
+      "name": "Mira Das",
+      "email": "candidate-2@example.invalid",
+      "degree": "MSc",
+      "graduation": 2025,
+      "tenure": 1,
+      "project_count": 4,
+      "previous_degree": "BSc"
+    },
+    "expected": {
+      "name": "Mira Das",
+      "email": "candidate-2@example.invalid",
+      "degree": "MSc",
+      "graduation": 2025,
+      "tenure": 1,
+      "previous_degree": "BSc"
+    }
+  },
+  {
+    "id": "F03",
+    "partition": "development",
+    "variant": 2,
+    "candidate": {
+      "name": "Nikhil Sen",
+      "email": "candidate-3@example.invalid",
+      "degree": "BEng",
+      "graduation": 2026,
+      "tenure": 2,
+      "project_count": 5
+    },
+    "expected": {
+      "name": "Nikhil Sen",
+      "email": "candidate-3@example.invalid",
+      "degree": "BEng",
+      "graduation": 2026,
+      "tenure": 2
+    }
+  },
+  {
+    "id": "F04",
+    "partition": "development",
+    "variant": 0,
+    "candidate": {
+      "name": "Aadi Paul",
+      "email": "candidate-4@example.invalid",
+      "degree": "BSc",
+      "graduation": 2024,
+      "tenure": null,
+      "project_count": 3
+    },
+    "expected": {
+      "name": "Aadi Paul",
+      "email": "candidate-4@example.invalid",
+      "degree": "BSc",
+      "graduation": 2024,
+      "tenure": null
+    }
+  },
+  {
+    "id": "F05",
+    "partition": "development",
+    "variant": 1,
+    "candidate": {
+      "name": "Kavya Shah",
+      "email": "candidate-5@example.invalid",
+      "degree": "MSc",
+      "graduation": null,
+      "tenure": 4,
+      "project_count": 4,
+      "previous_degree": "BSc"
+    },
+    "expected": {
+      "name": "Kavya Shah",
+      "email": "candidate-5@example.invalid",
+      "degree": "MSc",
+      "graduation": null,
+      "tenure": 4,
+      "previous_degree": "BSc"
+    }
+  },
+  {
+    "id": "F06",
+    "partition": "heldout",
+    "variant": 3,
+    "candidate": {
+      "name": "Vikram Dey",
+      "email": "candidate-6@example.invalid",
+      "degree": "BEng",
+      "graduation": 2026,
+      "tenure": 0,
+      "project_count": 5
+    },
+    "expected": {
+      "name": "Vikram Dey",
+      "email": "candidate-6@example.invalid",
+      "degree": "BEng",
+      "graduation": 2026,
+      "tenure": 0
+    }
+  },
+  {
+    "id": "F07",
+    "partition": "heldout",
+    "variant": 0,
+    "candidate": {
+      "name": "Anu Roy",
+      "email": "candidate-7@example.invalid",
+      "degree": "BSc",
+      "graduation": 2024,
+      "tenure": null,
+      "project_count": 3
+    },
+    "expected": {
+      "name": "Anu Roy",
+      "email": "candidate-7@example.invalid",
+      "degree": "BSc",
+      "graduation": 2024,
+      "tenure": null
+    }
+  },
+  {
+    "id": "F08",
+    "partition": "heldout",
+    "variant": 1,
+    "candidate": {
+      "name": "Neha Lal",
+      "email": "candidate-8@example.invalid",
+      "degree": "MSc",
+      "graduation": 2025,
+      "tenure": 2,
+      "project_count": 4,
+      "previous_degree": "BSc"
+    },
+    "expected": {
+      "name": "Neha Lal",
+      "email": "candidate-8@example.invalid",
+      "degree": "MSc",
+      "graduation": 2025,
+      "tenure": 2,
+      "previous_degree": "BSc"
+    }
+  },
+  {
+    "id": "F09",
+    "partition": "heldout",
+    "variant": 2,
+    "candidate": {
+      "name": "Manu Dev",
+      "email": "candidate-9@example.invalid",
+      "degree": "BEng",
+      "graduation": null,
+      "tenure": 3,
+      "project_count": 5
+    },
+    "expected": {
+      "name": "Manu Dev",
+      "email": "candidate-9@example.invalid",
+      "degree": "BEng",
+      "graduation": null,
+      "tenure": 3
+    }
+  },
+  {
+    "id": "F10",
+    "partition": "heldout",
+    "variant": 0,
+    "candidate": {
+      "name": "Zara Ali",
+      "email": "candidate-10@example.invalid",
+      "degree": "BSc",
+      "graduation": 2024,
+      "tenure": null,
+      "project_count": 3
+    },
+    "expected": {
+      "name": "Zara Ali",
+      "email": "candidate-10@example.invalid",
+      "degree": "BSc",
+      "graduation": 2024,
+      "tenure": null
+    }
+  }
+]

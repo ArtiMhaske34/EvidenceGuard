@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>EvidenceGuard · Application review</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <header><a class="brand" href="/">evidenceguard<span>.</span></a><nav aria-label="Primary"><a class="current-page" aria-current="page" href="#inputs">Candidate workspace</a><a href="/lab">Engineering Lab</a><a href="/static/project-guide.html">Documentation ↗</a></nav></header>
+  <main class="candidate">
+    <section class="intro hero candidate-hero">
+      <div>
+        <h1>Make your experience <em>speak for itself.</em></h1>
+        <p>Discover the evidence in your résumé, strengthen your application, and keep every fact honest.</p>
+        <a class="button" href="#inputs">Explore my experience <span aria-hidden="true">↘</span></a>
+      </div>
+      <img src="/static/bloom.svg" alt="" width="388" height="320">
+      <ul class="hero-steps" aria-label="Workspace capabilities">
+        <li><strong>Understand</strong><span>See what your résumé demonstrates.</span></li>
+        <li><strong>Improve</strong><span>Review suggestions grounded in your experience.</span></li>
+        <li><strong>Verify</strong><span>Check what changed against the original facts.</span></li>
+      </ul>
+    </section>
+    <nav class="journey" aria-label="Application review stages">
+      <a href="#inputs" data-stage="upload" aria-current="step">Upload</a>
+      <a href="#experience" data-stage="understand" aria-disabled="true">Understand</a>
+      <a href="#questions" data-stage="clarify" aria-disabled="true">Clarify</a>
+      <a href="#review" data-stage="improve" aria-disabled="true">Improve</a>
+      <a href="#verification" data-stage="verify" aria-disabled="true">Verify</a>
+    </nav>
+    <div class="upload-layout">
+    <form id="inputs">
+      <h2>Let’s get to know your experience.</h2>
+      <p class="input-intro">Upload or paste your résumé and the job description to begin.</p>
+      <div class="columns">
+        <section class="panel input-card resume-card">
+          <h3>Résumé</h3>
+          <p class="file-hint">PDF or DOCX · up to 4 MiB</p>
+          <input class="file-control" type="file" id="file" accept=".pdf,.docx">
+          <label class="upload drop-zone" id="resume-drop" for="file"><span aria-hidden="true">⇧</span><strong>Drag and drop your résumé</strong><span class="choose-file">Choose résumé file</span></label>
+          <div class="file-summary" id="resume-file-summary" hidden><span id="resume-file-name"></span><button type="button" class="secondary" id="resume-view">Preview<span class="sr-only"> résumé</span></button><button type="button" class="secondary" id="resume-remove">Remove<span class="sr-only"> résumé</span></button></div>
+          <details id="resume-preview">
+            <summary>Paste text or review your document</summary>
+            <label for="resume">Resume text</label>
+            <textarea id="resume" maxlength="32000" rows="4" placeholder="Paste your resume or review the extracted text"></textarea>
+            <p class="muted" id="extraction"></p>
+          </details>
+        </section>
+        <section class="panel input-card job-card">
+          <h3>Job description</h3>
+          <p class="file-hint">PDF, DOCX or UTF-8 text · up to 4 MiB</p>
+          <input class="file-control" type="file" id="job-file" accept=".pdf,.docx,.txt">
+          <label class="upload drop-zone" id="job-drop" for="job-file"><span aria-hidden="true">⇧</span><strong>Drag and drop the job description</strong><span class="choose-file">Choose job file</span></label>
+          <div class="file-summary" id="job-file-summary" hidden><span id="job-file-name"></span><button type="button" class="secondary" id="job-view">Preview<span class="sr-only"> job description</span></button><button type="button" class="secondary" id="job-remove">Remove<span class="sr-only"> job description</span></button></div>
+          <details id="job-preview"><summary>Paste or edit job description</summary>
+            <label for="job">Job description text</label>
+            <textarea id="job" maxlength="12000" rows="4" placeholder="Paste the responsibilities and requirements from the posting"></textarea>
+            <p class="muted" id="job-extraction"></p>
+          </details>
+        </section>
+      </div>
+      <div class="actions"><button type="submit">Analyze application</button><button type="button" class="secondary" id="sample">Load example</button><button type="button" class="secondary" id="clear">Clear session</button></div>
+      <p id="status" role="status" aria-live="polite"></p>
+    </form>
+    <aside class="workspace-aside">
+      <section class="panel"><h2>What happens next?</h2><dl>
+        <div><dt>Understand</dt><dd>See the evidence for each job requirement.</dd></div>
+        <div><dt>Clarify</dt><dd>Answer a focused question if information is missing.</dd></div>
+        <div><dt>Improve</dt><dd>Compare a suggested rewrite with your original.</dd></div>
+        <div><dt>Verify</dt><dd>Review factual changes before you export.</dd></div>
+      </dl></section>
+      <section class="data-note"><h3>Your data, your control.</h3><p>Clear this session to remove the working text from this page. Experimental model review sends the selected source and draft only when enabled. Optional feedback is stored separately.</p></section>
+    </aside>
+    </div>
+    <div id="results" hidden>
+      <nav class="result-nav" aria-label="Review sections"><a href="#experience">Understand my experience</a><a href="#review">Improve my application</a><a href="#progress">My progress</a></nav>
+      <section class="panel" id="experience"><h2>Understand your evidence</h2><h3>Documented strengths</h3><div id="demonstrated"></div><div id="evidence-groups"></div><details><summary>Candidate evidence profile</summary><div id="evidence"></div></details></section>
+      <section class="panel" id="questions"></section>
+      <section class="panel"><h2>Eligibility</h2><div id="eligibility"></div></section>
+      <section class="panel"><details><summary>All job requirements</summary><div id="matches"></div></details></section>
+      <section class="panel" id="review">
+        <h2>Improve a resume statement</h2>
+        <p id="issue"></p>
+        <details><summary>Review brief</summary><label for="rewrite-brief">Editing notes for your rewrite</label><textarea id="rewrite-brief" rows="2" maxlength="600"></textarea><p>Use these notes while editing. The verifier checks the proposed text against the original source.</p></details>
+        <div class="columns review-pair">
+          <div><label for="source">Source evidence</label><select id="source"></select><blockquote id="original"></blockquote></div>
+          <div><label for="draft">Editable rewrite</label><textarea id="draft" maxlength="1000" rows="4"></textarea><button type="button" class="secondary" id="reset-draft">Restore suggestion</button></div>
+        </div>
+        <section id="verification">
+          <h3>Verify factual changes</h3>
+          <label class="check"><input id="model" type="checkbox"> Send this draft and selected source to Gemini for experimental semantic review</label>
+          <div class="actions"><button type="button" id="verify">Verify rewrite</button><button type="button" class="secondary" id="approve" disabled>Approve and export</button><button type="button" class="secondary" id="reject" disabled>Reject</button></div>
+          <div id="verdict" aria-live="polite"></div>
+        </section>
+        <form id="feedback" hidden>
+          <h3>Was this suggestion useful?</h3>
+          <label for="rating">Rating</label><select id="rating"><option value="yes">Yes</option><option value="no">No</option></select>
+          <label for="reason">Reason (optional)</label><select id="reason"><option value="">Choose a reason</option><option>incorrect</option><option>missing context</option><option>irrelevant</option><option>unclear</option><option>formatting</option><option>other</option></select>
+          <label for="comment">Comment (optional, omit personal details)</label><input id="comment" maxlength="280">
+          <label class="check"><input id="consent" type="checkbox" required> Save this feedback locally</label>
+          <button type="submit">Save feedback</button>
+        </form>
+      </section>
+      <section class="panel" id="progress"><h2>My progress</h2><p id="next"></p><p id="progress-state" role="status"></p></section>
+    </div>
+    <footer><a href="/lab">Explore the Engineering Lab ↗</a><button class="secondary" id="delete">Delete my saved feedback</button></footer>
+  </main>
+</body>
+</html>

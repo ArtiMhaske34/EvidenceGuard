@@ -1,0 +1,17 @@
+{
+  "A08": [
+    ["Academic Projects", "Built a compiler using Rust.", "academic-project"],
+    ["Skills", "Linux and Git.", "self-reported"],
+    ["Education", "Graduated in 2024.", "education"]
+  ],
+  "A09": [
+    ["Employment", "Maintained Linux infrastructure.", "employment"],
+    ["Industry Projects", "Designed an inventory dashboard.", "industry-project"],
+    ["Education", "Graduated in 2021.", "education"]
+  ],
+  "A10": [
+    ["Internships", "Tested browser flows using Playwright.", "internship"],
+    ["Personal Projects", "Built a garden tracker using SQLite.", "personal-project"],
+    ["Skills", "Currently learning Rust.", "learning"]
+  ]
+}

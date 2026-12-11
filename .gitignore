@@ -1,0 +1,7 @@
+.deps/
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+*.sqlite3*
+evaluation/live*.jsonl

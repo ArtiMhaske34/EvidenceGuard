@@ -1,0 +1,30 @@
+name: Verify EvidenceGuard
+
+on:
+  pull_request:
+  push:
+
+jobs:
+  verification:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python -m pytest -q
+      - run: python evaluate.py --split development
+      - run: python evaluate.py --split heldout
+      - run: python research_lab.py
+      - run: python quality_gate.py --baseline evaluation/heldout.baseline.v1.json --output quality-gate.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node --test integration/client.test.mts
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: quality-gate
+          path: quality-gate.json

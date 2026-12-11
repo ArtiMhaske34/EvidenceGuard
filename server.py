@@ -1,0 +1,232 @@
+"""HTTP boundary and local feedback storage."""
+import hashlib
+import hmac
+import json
+import os
+import secrets
+import sqlite3
+from contextlib import closing
+from pathlib import Path
+from typing import Literal
+
+from fastapi import FastAPI, File, HTTPException, Request, UploadFile
+from fastapi.responses import FileResponse, JSONResponse
+from fastapi.staticfiles import StaticFiles
+from pydantic import BaseModel, ConfigDict, Field
+
+from documents import MAX_FILE, MAX_TEXT, extract
+from evidenceguard import analyze, evidence_profile, verify
+
+
+ROOT = Path(__file__).parent
+app = FastAPI(title="EvidenceGuard", docs_url=None, redoc_url=None)
+app.mount("/static", StaticFiles(directory=ROOT / "static"), name="static")
+SIGNING_KEY = secrets.token_bytes(32)
+
+
+class Model(BaseModel):
+    model_config = ConfigDict(extra="forbid", str_strip_whitespace=False)
+
+
+class Confirmation(Model):
+    category: Literal["project", "academic-project", "personal-project", "industry-project",
+                      "employment", "internship", "learning", "none", "unsure"]
+    example: str = Field(min_length=1, max_length=600, pattern=r"\S")
+
+
+class Inputs(Model):
+    resume: str = Field(min_length=1, max_length=MAX_TEXT, pattern=r"\S")
+    job: str = Field(min_length=1, max_length=12_000, pattern=r"\S")
+    confirmed: list[Confirmation] = Field(default_factory=list, max_length=12)
+    extraction_token: str = Field(default="", max_length=200_000)
+
+
+class Review(Inputs):
+    draft: str = Field(min_length=1, max_length=1000, pattern=r"\S")
+    source_id: str = Field(pattern=r"^[EC]\d{1,5}$")
+    allow_model: bool = False
+
+
+class Approval(Model):
+    review: Review
+    token: str = Field(pattern=r"^[0-9a-f]{64}$")
+
+
+class Feedback(Model):
+    session: str = Field(pattern=r"^[0-9a-f-]{36}$")
+    suggestion: str = Field(pattern=r"^[EC]\d{1,5}$")
+    useful: bool
+    reason: Literal["", "incorrect", "missing context", "irrelevant", "unclear", "formatting", "other"] = ""
+    comment: str = Field(default="", max_length=280)
+    verdict: Literal["SUPPORTED", "CONTRADICTED", "INSUFFICIENT EVIDENCE", "UNCERTAIN"]
+    correction_status: Literal["unreviewed", "approved", "rejected"]
+    mode: Literal["rules", "model"]
+    consent: Literal[True]
+
+
+@app.middleware("http")
+async def local_requests(request: Request, call_next):
+    host = request.headers.get("host", "").split(":")[0]
+    origin = request.headers.get("origin")
+    if host not in {"localhost", "127.0.0.1", "testserver"} or (
+        origin and origin not in {f"http://{request.headers.get('host')}", f"https://{request.headers.get('host')}"}
+    ):
+        return JSONResponse({"detail": "Use the local application address."}, status_code=403)
+    length = request.headers.get("content-length", "0")
+    if not length.isdecimal() or int(length) > MAX_FILE + 65536:
+        return JSONResponse({"detail": "Request is too large."}, status_code=413)
+    response = await call_next(request)
+    response.headers.update({"Cache-Control": "no-store", "X-Content-Type-Options": "nosniff",
+                             "Content-Security-Policy": "default-src 'self'; object-src 'none'; frame-ancestors 'none'"})
+    return response
+
+
+def signature(text):
+    return hmac.new(SIGNING_KEY, text.encode(), hashlib.sha256).hexdigest()
+
+
+def signed_references(inputs):
+    token = inputs.extraction_token
+    if not token:
+        return {}
+    digest, _, payload = token.partition(".")
+    if not hmac.compare_digest(digest, signature(inputs.resume + "\0" + payload)):
+        return {}
+    return json.loads(payload)
+
+
+def evidence_args(inputs):
+    return [item.model_dump() for item in inputs.confirmed], signed_references(inputs)
+
+
+@app.get("/")
+def home():
+    return FileResponse(ROOT / "static" / "index.html")
+
+
+@app.get("/developer")
+def developer():
+    return FileResponse(ROOT / "static" / "developer.html")
+
+
+@app.get("/lab")
+def engineering_lab():
+    return FileResponse(ROOT / "static" / "lab.html")
+
+
+@app.get("/api/lab/results")
+def lab_results():
+    result = ROOT / "evaluation" / "lab.results.json"
+    if not result.is_file():
+        return {"experiments": []}
+    return FileResponse(result, media_type="application/json")
+
+
+@app.post("/api/extract")
+def extract_resume(file: UploadFile = File(), kind: Literal["resume", "job"] = "resume"):
+    try:
+        filename = file.filename or ""
+        data = file.file.read(MAX_FILE + 1)
+        if kind == "job" and filename.casefold().endswith(".txt"):
+            if len(data) > MAX_FILE:
+                raise ValueError("Choose a text file no larger than 4 MiB.")
+            text = data.decode("utf-8-sig")
+            if "\x00" in text:
+                raise ValueError("Save the job description as UTF-8 text.")
+            result = {"text": text, "warnings": []}
+        else:
+            result = extract(filename, data)
+        if kind == "job":
+            if not result["text"].strip() or len(result["text"]) > 12_000:
+                raise ValueError("The job description must contain between 1 and 12,000 characters.")
+            return {"text": result["text"], "warnings": result["warnings"]}
+        payload = json.dumps(result["references"], separators=(",", ":"))
+        result["token"] = signature(result["text"] + "\0" + payload) + "." + payload
+        return result
+    except UnicodeDecodeError as error:
+        raise HTTPException(422, "Save the job description as UTF-8 text.") from error
+    except ValueError as error:
+        raise HTTPException(422, str(error)) from error
+    except Exception as error:
+        raise HTTPException(422, "The document could not be read. Try exporting it again.") from error
+    finally:
+        file.file.close()
+
+
+@app.post("/api/analyze")
+def analyze_resume(inputs: Inputs):
+    return analyze(inputs.resume, inputs.job, *evidence_args(inputs))
+
+
+@app.post("/api/verify")
+def verify_rewrite(review: Review):
+    result = verify(review.draft, evidence_profile(review.resume, *evidence_args(review)),
+                    review.source_id, review.allow_model)
+    if result["verdict"] == "SUPPORTED":
+        result["approval_token"] = signature(review.model_dump_json())
+    return result
+
+
+@app.post("/api/approve")
+def approve_rewrite(approval: Approval):
+    if not hmac.compare_digest(approval.token, signature(approval.review.model_dump_json())):
+        raise HTTPException(409, "Verify the current inputs and draft before approval.")
+    return {"text": approval.review.draft}
+
+
+def feedback_db():
+    db = sqlite3.connect(os.getenv("EVIDENCEGUARD_DB", str(ROOT / "feedback.sqlite3")))
+    db.row_factory = sqlite3.Row
+    db.execute("""CREATE TABLE IF NOT EXISTS feedback (
+        id INTEGER PRIMARY KEY, session TEXT, suggestion TEXT, useful INTEGER,
+        reason TEXT, comment TEXT, verdict TEXT, correction TEXT, prompt TEXT,
+        model TEXT, confirmed INTEGER DEFAULT 0, timestamp TEXT DEFAULT CURRENT_TIMESTAMP
+    )""")
+    return db
+
+
+@app.post("/api/feedback", status_code=201)
+def add_feedback(item: Feedback):
+    from evidenceguard import PROMPT_VERSION
+
+    model = (os.getenv("EVIDENCEGUARD_MODEL") or "unconfigured") if item.mode == "model" else "local"
+    with closing(feedback_db()) as db, db:
+        db.execute("""INSERT INTO feedback
+            (session,suggestion,useful,reason,comment,verdict,correction,prompt,model)
+            VALUES (?,?,?,?,?,?,?,?,?)""",
+            (item.session, item.suggestion, item.useful, item.reason, item.comment, item.verdict,
+             item.correction_status, PROMPT_VERSION, model))
+    return {"saved": True}
+
+
+@app.delete("/api/feedback/{session}")
+def delete_feedback(session: str):
+    with closing(feedback_db()) as db, db:
+        count = db.execute("DELETE FROM feedback WHERE session=?", (session,)).rowcount
+    return {"deleted": count}
+
+
+@app.get("/api/developer/feedback")
+def list_feedback():
+    with closing(feedback_db()) as db:
+        groups = list(db.execute("SELECT reason, COUNT(*) AS count FROM feedback WHERE useful=0 GROUP BY reason"))
+        reports = list(db.execute("""SELECT id, suggestion, reason, comment, verdict, correction,
+                                    prompt, model, confirmed, timestamp FROM feedback
+                                    WHERE useful=0 ORDER BY id DESC LIMIT 100"""))
+    return {"groups": [dict(row) for row in groups], "reports": [dict(row) for row in reports]}
+
+
+@app.post("/api/developer/feedback/{report_id}/confirm")
+def confirm_feedback(report_id: int):
+    with closing(feedback_db()) as db, db:
+        if not db.execute("UPDATE feedback SET confirmed=1 WHERE id=? AND useful=0", (report_id,)).rowcount:
+            raise HTTPException(404, "Feedback was not found.")
+    return {"confirmed": True}
+
+
+@app.post("/api/developer/feedback/{report_id}/dismiss")
+def dismiss_feedback(report_id: int):
+    with closing(feedback_db()) as db, db:
+        if not db.execute("UPDATE feedback SET confirmed=-1 WHERE id=? AND useful=0", (report_id,)).rowcount:
+            raise HTTPException(404, "Feedback was not found.")
+    return {"dismissed": True}

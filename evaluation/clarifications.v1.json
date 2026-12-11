@@ -1,0 +1,6 @@
+{
+  "D04": {"question": "Where did you test the prototype?", "answer": "Tested the prototype locally."},
+  "D07": {"question": "Which tool did you use to build the parser?", "answer": "Built the parser with Python."},
+  "H05": {"question": "Which environment did you operate the service in?", "answer": "Operated the service in staging only."},
+  "H06": {"question": "Did the test plan use Cucumber?", "answer": "Prepared the test plan without Cucumber."}
+}
