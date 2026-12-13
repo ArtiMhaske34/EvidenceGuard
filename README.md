@@ -2,6 +2,10 @@
 
 EvidenceGuard is an independent research prototype for AI-assisted application review. The candidate workspace demonstrates evidence-first clarification and rewrite review. The Engineering Lab compares reproducible methods and exposes individual cases.
 
+## Related project
+
+[BeyondMatch](beyondmatch/README.md) is a companion Streamlit prototype for recruitment matching, evidence review, and adaptive onboarding. Its [benchmark report](beyondmatch/docs/local_improvements.md) summarizes the synthetic evaluation and local setup.
+
 ## Run
 
 Python 3.12 is the tested runtime. From the repository root in PowerShell:
