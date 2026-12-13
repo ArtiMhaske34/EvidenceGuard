@@ -1,0 +1,902 @@
+[
+  {
+    "id": "J01",
+    "title": "Applied AI Engineer",
+    "description": "Build grounded document assistants and serve retrieval endpoints",
+    "essentials": [
+      "python",
+      "rag",
+      "fastapi"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 2,
+    "budget": 10,
+    "location": "Pune",
+    "mode": "Remote",
+    "stage": "Startup",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J02",
+    "title": "Applied AI Engineer \u00b7 Product",
+    "description": "Build grounded document assistants and serve retrieval endpoints",
+    "essentials": [
+      "python",
+      "rag",
+      "fastapi"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 1,
+    "budget": 12,
+    "location": "Mumbai",
+    "mode": "Hybrid",
+    "stage": "Scale-up",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J03",
+    "title": "Applied AI Engineer \u00b7 Platform",
+    "description": "Build grounded document assistants and serve retrieval endpoints",
+    "essentials": [
+      "python",
+      "rag",
+      "fastapi"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 3,
+    "budget": 15,
+    "location": "Bengaluru",
+    "mode": "On-site",
+    "stage": "Enterprise",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J04",
+    "title": "Applied AI Engineer \u00b7 Delivery",
+    "description": "Build grounded document assistants and serve retrieval endpoints",
+    "essentials": [
+      "python",
+      "rag",
+      "fastapi"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 2,
+    "budget": 9,
+    "location": "Pune",
+    "mode": "Remote",
+    "stage": "Startup",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J05",
+    "title": "Applied AI Engineer \u00b7 Studio",
+    "description": "Build grounded document assistants and serve retrieval endpoints",
+    "essentials": [
+      "python",
+      "rag",
+      "fastapi"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 1,
+    "budget": 11,
+    "location": "Mumbai",
+    "mode": "Hybrid",
+    "stage": "Scale-up",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J06",
+    "title": "Analytics Engineer",
+    "description": "Transform warehouse data into trustworthy metrics",
+    "essentials": [
+      "sql",
+      "dbt",
+      "pandas"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 2,
+    "budget": 10,
+    "location": "Pune",
+    "mode": "Remote",
+    "stage": "Scale-up",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J07",
+    "title": "Analytics Engineer \u00b7 Product",
+    "description": "Transform warehouse data into trustworthy metrics",
+    "essentials": [
+      "sql",
+      "dbt",
+      "pandas"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 1,
+    "budget": 12,
+    "location": "Mumbai",
+    "mode": "Hybrid",
+    "stage": "Enterprise",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J08",
+    "title": "Analytics Engineer \u00b7 Platform",
+    "description": "Transform warehouse data into trustworthy metrics",
+    "essentials": [
+      "sql",
+      "dbt",
+      "pandas"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 3,
+    "budget": 15,
+    "location": "Bengaluru",
+    "mode": "On-site",
+    "stage": "Startup",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J09",
+    "title": "Analytics Engineer \u00b7 Delivery",
+    "description": "Transform warehouse data into trustworthy metrics",
+    "essentials": [
+      "sql",
+      "dbt",
+      "pandas"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 2,
+    "budget": 9,
+    "location": "Pune",
+    "mode": "Remote",
+    "stage": "Scale-up",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J10",
+    "title": "Analytics Engineer \u00b7 Studio",
+    "description": "Transform warehouse data into trustworthy metrics",
+    "essentials": [
+      "sql",
+      "dbt",
+      "pandas"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 1,
+    "budget": 11,
+    "location": "Mumbai",
+    "mode": "Hybrid",
+    "stage": "Enterprise",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J11",
+    "title": "Platform Engineer",
+    "description": "Automate container infrastructure and deployment",
+    "essentials": [
+      "linux",
+      "docker",
+      "terraform"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 2,
+    "budget": 10,
+    "location": "Pune",
+    "mode": "Remote",
+    "stage": "Enterprise",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J12",
+    "title": "Platform Engineer \u00b7 Product",
+    "description": "Automate container infrastructure and deployment",
+    "essentials": [
+      "linux",
+      "docker",
+      "terraform"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 1,
+    "budget": 12,
+    "location": "Mumbai",
+    "mode": "Hybrid",
+    "stage": "Startup",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J13",
+    "title": "Platform Engineer \u00b7 Platform",
+    "description": "Automate container infrastructure and deployment",
+    "essentials": [
+      "linux",
+      "docker",
+      "terraform"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 3,
+    "budget": 15,
+    "location": "Bengaluru",
+    "mode": "On-site",
+    "stage": "Scale-up",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J14",
+    "title": "Platform Engineer \u00b7 Delivery",
+    "description": "Automate container infrastructure and deployment",
+    "essentials": [
+      "linux",
+      "docker",
+      "terraform"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 2,
+    "budget": 9,
+    "location": "Pune",
+    "mode": "Remote",
+    "stage": "Enterprise",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J15",
+    "title": "Platform Engineer \u00b7 Studio",
+    "description": "Automate container infrastructure and deployment",
+    "essentials": [
+      "linux",
+      "docker",
+      "terraform"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 1,
+    "budget": 11,
+    "location": "Mumbai",
+    "mode": "Hybrid",
+    "stage": "Startup",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J16",
+    "title": "Frontend Engineer",
+    "description": "Build accessible browser experiences and design systems",
+    "essentials": [
+      "typescript",
+      "react",
+      "css"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 2,
+    "budget": 10,
+    "location": "Pune",
+    "mode": "Remote",
+    "stage": "Startup",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J17",
+    "title": "Frontend Engineer \u00b7 Product",
+    "description": "Build accessible browser experiences and design systems",
+    "essentials": [
+      "typescript",
+      "react",
+      "css"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 1,
+    "budget": 12,
+    "location": "Mumbai",
+    "mode": "Hybrid",
+    "stage": "Scale-up",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J18",
+    "title": "Frontend Engineer \u00b7 Platform",
+    "description": "Build accessible browser experiences and design systems",
+    "essentials": [
+      "typescript",
+      "react",
+      "css"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 3,
+    "budget": 15,
+    "location": "Bengaluru",
+    "mode": "On-site",
+    "stage": "Enterprise",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J19",
+    "title": "Frontend Engineer \u00b7 Delivery",
+    "description": "Build accessible browser experiences and design systems",
+    "essentials": [
+      "typescript",
+      "react",
+      "css"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 2,
+    "budget": 9,
+    "location": "Pune",
+    "mode": "Remote",
+    "stage": "Startup",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J20",
+    "title": "Frontend Engineer \u00b7 Studio",
+    "description": "Build accessible browser experiences and design systems",
+    "essentials": [
+      "typescript",
+      "react",
+      "css"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 1,
+    "budget": 11,
+    "location": "Mumbai",
+    "mode": "Hybrid",
+    "stage": "Scale-up",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J21",
+    "title": "Test Engineer",
+    "description": "Automate regression tests and release checks",
+    "essentials": [
+      "python",
+      "pytest",
+      "playwright"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 2,
+    "budget": 10,
+    "location": "Pune",
+    "mode": "Remote",
+    "stage": "Scale-up",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J22",
+    "title": "Test Engineer \u00b7 Product",
+    "description": "Automate regression tests and release checks",
+    "essentials": [
+      "python",
+      "pytest",
+      "playwright"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 1,
+    "budget": 12,
+    "location": "Mumbai",
+    "mode": "Hybrid",
+    "stage": "Enterprise",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J23",
+    "title": "Test Engineer \u00b7 Platform",
+    "description": "Automate regression tests and release checks",
+    "essentials": [
+      "python",
+      "pytest",
+      "playwright"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 3,
+    "budget": 15,
+    "location": "Bengaluru",
+    "mode": "On-site",
+    "stage": "Startup",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J24",
+    "title": "Test Engineer \u00b7 Delivery",
+    "description": "Automate regression tests and release checks",
+    "essentials": [
+      "python",
+      "pytest",
+      "playwright"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 2,
+    "budget": 9,
+    "location": "Pune",
+    "mode": "Remote",
+    "stage": "Scale-up",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J25",
+    "title": "Test Engineer \u00b7 Studio",
+    "description": "Automate regression tests and release checks",
+    "essentials": [
+      "python",
+      "pytest",
+      "playwright"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 1,
+    "budget": 11,
+    "location": "Mumbai",
+    "mode": "Hybrid",
+    "stage": "Enterprise",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J26",
+    "title": "Data Engineer",
+    "description": "Maintain batch pipelines and partitioned data",
+    "essentials": [
+      "python",
+      "sql",
+      "spark"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 2,
+    "budget": 10,
+    "location": "Pune",
+    "mode": "Remote",
+    "stage": "Enterprise",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J27",
+    "title": "Data Engineer \u00b7 Product",
+    "description": "Maintain batch pipelines and partitioned data",
+    "essentials": [
+      "python",
+      "sql",
+      "spark"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 1,
+    "budget": 12,
+    "location": "Mumbai",
+    "mode": "Hybrid",
+    "stage": "Startup",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J28",
+    "title": "Data Engineer \u00b7 Platform",
+    "description": "Maintain batch pipelines and partitioned data",
+    "essentials": [
+      "python",
+      "sql",
+      "spark"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 3,
+    "budget": 15,
+    "location": "Bengaluru",
+    "mode": "On-site",
+    "stage": "Scale-up",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J29",
+    "title": "Data Engineer \u00b7 Delivery",
+    "description": "Maintain batch pipelines and partitioned data",
+    "essentials": [
+      "python",
+      "sql",
+      "spark"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 2,
+    "budget": 9,
+    "location": "Pune",
+    "mode": "Remote",
+    "stage": "Enterprise",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  },
+  {
+    "id": "J30",
+    "title": "Data Engineer \u00b7 Studio",
+    "description": "Maintain batch pipelines and partitioned data",
+    "essentials": [
+      "python",
+      "sql",
+      "spark"
+    ],
+    "preferred": [
+      "git",
+      "documentation"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 1,
+    "budget": 11,
+    "location": "Mumbai",
+    "mode": "Hybrid",
+    "stage": "Startup",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "equivalents",
+      "projects"
+    ]
+  }
+]

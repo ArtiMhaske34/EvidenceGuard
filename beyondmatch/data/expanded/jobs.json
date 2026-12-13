@@ -1,0 +1,1646 @@
+[
+  {
+    "id": "BJ001",
+    "title": "Applied AI Engineer \u00b7 first release",
+    "description": "Own the delivery to answer employee questions with cited passages during first release.",
+    "essentials": [
+      "python",
+      "rag",
+      "fastapi"
+    ],
+    "preferred": [
+      "git",
+      "reranking"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 2,
+    "budget": 12,
+    "location": "Bengaluru",
+    "mode": "On-site",
+    "stage": "Enterprise",
+    "graduation": 2020,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ002",
+    "title": "Applied AI Engineer \u00b7 migration",
+    "description": "Own the delivery to answer employee questions with cited passages during migration.",
+    "essentials": [],
+    "preferred": [
+      "git",
+      "reranking"
+    ],
+    "degrees": [],
+    "years": 0,
+    "budget": 16,
+    "location": "Bengaluru",
+    "mode": "Hybrid",
+    "stage": "Scale-up",
+    "graduation": null,
+    "equivalents": [],
+    "projects": true,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ003",
+    "title": "Applied AI Engineer \u00b7 internal tools",
+    "description": "Own the delivery to answer employee questions with cited passages during internal tools.",
+    "essentials": [
+      "python",
+      "rag",
+      "fastapi"
+    ],
+    "preferred": [
+      "git",
+      "reranking"
+    ],
+    "degrees": [],
+    "years": 1,
+    "budget": 20,
+    "location": "Mumbai",
+    "mode": "On-site",
+    "stage": "Scale-up",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ004",
+    "title": "Applied AI Engineer \u00b7 incident recovery",
+    "description": "Own the delivery to answer employee questions with cited passages during incident recovery.",
+    "essentials": [
+      "python",
+      "rag",
+      "fastapi"
+    ],
+    "preferred": [
+      "git",
+      "reranking"
+    ],
+    "degrees": [],
+    "years": 4,
+    "budget": 14,
+    "location": "Mumbai",
+    "mode": "On-site",
+    "stage": "Startup",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ005",
+    "title": "Applied AI Engineer \u00b7 pilot",
+    "description": "Own the delivery to answer employee questions with cited passages during pilot.",
+    "essentials": [],
+    "preferred": [
+      "git",
+      "reranking"
+    ],
+    "degrees": [],
+    "years": 2,
+    "budget": 12,
+    "location": "Mumbai",
+    "mode": "Hybrid",
+    "stage": "Startup",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ006",
+    "title": "Applied AI Engineer \u00b7 scale-up",
+    "description": "Own the delivery to answer employee questions with cited passages during scale-up.",
+    "essentials": [
+      "python",
+      "rag",
+      "fastapi"
+    ],
+    "preferred": [
+      "git",
+      "reranking"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 2,
+    "budget": 16,
+    "location": "Bengaluru",
+    "mode": "Hybrid",
+    "stage": "Startup",
+    "graduation": null,
+    "equivalents": [
+      "Electronics"
+    ],
+    "projects": true,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ007",
+    "title": "Applied AI Engineer \u00b7 audit",
+    "description": "Own the delivery to answer employee questions with cited passages during audit.",
+    "essentials": [
+      "python",
+      "rag",
+      "fastapi"
+    ],
+    "preferred": [
+      "git",
+      "reranking"
+    ],
+    "degrees": [],
+    "years": 0,
+    "budget": 20,
+    "location": "Pune",
+    "mode": "Hybrid",
+    "stage": "Startup",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ008",
+    "title": "Applied AI Engineer \u00b7 maintenance",
+    "description": "Own the delivery to answer employee questions with cited passages during maintenance.",
+    "essentials": [],
+    "preferred": [
+      "git",
+      "reranking"
+    ],
+    "degrees": [],
+    "years": 1,
+    "budget": 14,
+    "location": "Bengaluru",
+    "mode": "Hybrid",
+    "stage": "Scale-up",
+    "graduation": 2020,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ009",
+    "title": "Applied AI Engineer \u00b7 partner rollout",
+    "description": "Own the delivery to answer employee questions with cited passages during partner rollout.",
+    "essentials": [
+      "python",
+      "rag",
+      "fastapi"
+    ],
+    "preferred": [
+      "git",
+      "reranking"
+    ],
+    "degrees": [],
+    "years": 4,
+    "budget": 12,
+    "location": "Pune",
+    "mode": "On-site",
+    "stage": "Scale-up",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ010",
+    "title": "Applied AI Engineer \u00b7 cost reduction",
+    "description": "Own the delivery to answer employee questions with cited passages during cost reduction.",
+    "essentials": [
+      "python",
+      "rag",
+      "fastapi"
+    ],
+    "preferred": [
+      "git",
+      "reranking"
+    ],
+    "degrees": [],
+    "years": 2,
+    "budget": 16,
+    "location": "Bengaluru",
+    "mode": "On-site",
+    "stage": "Enterprise",
+    "graduation": null,
+    "equivalents": [],
+    "projects": true,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ011",
+    "title": "Analytics Engineer \u00b7 first release",
+    "description": "Own the delivery to model canonical revenue measures during first release.",
+    "essentials": [
+      "sql",
+      "dbt",
+      "pandas"
+    ],
+    "preferred": [
+      "git",
+      "lineage"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 2,
+    "budget": 12,
+    "location": "Bengaluru",
+    "mode": "Hybrid",
+    "stage": "Enterprise",
+    "graduation": 2020,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ012",
+    "title": "Analytics Engineer \u00b7 migration",
+    "description": "Own the delivery to model canonical revenue measures during migration.",
+    "essentials": [],
+    "preferred": [
+      "git",
+      "lineage"
+    ],
+    "degrees": [],
+    "years": 0,
+    "budget": 16,
+    "location": "Pune",
+    "mode": "On-site",
+    "stage": "Enterprise",
+    "graduation": null,
+    "equivalents": [],
+    "projects": true,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ013",
+    "title": "Analytics Engineer \u00b7 internal tools",
+    "description": "Own the delivery to model canonical revenue measures during internal tools.",
+    "essentials": [
+      "sql",
+      "dbt",
+      "pandas"
+    ],
+    "preferred": [
+      "git",
+      "lineage"
+    ],
+    "degrees": [],
+    "years": 1,
+    "budget": 20,
+    "location": "Mumbai",
+    "mode": "Remote",
+    "stage": "Scale-up",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ014",
+    "title": "Analytics Engineer \u00b7 incident recovery",
+    "description": "Own the delivery to model canonical revenue measures during incident recovery.",
+    "essentials": [
+      "sql",
+      "dbt",
+      "pandas"
+    ],
+    "preferred": [
+      "git",
+      "lineage"
+    ],
+    "degrees": [],
+    "years": 4,
+    "budget": 14,
+    "location": "Mumbai",
+    "mode": "On-site",
+    "stage": "Startup",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ015",
+    "title": "Analytics Engineer \u00b7 pilot",
+    "description": "Own the delivery to model canonical revenue measures during pilot.",
+    "essentials": [],
+    "preferred": [
+      "git",
+      "lineage"
+    ],
+    "degrees": [],
+    "years": 2,
+    "budget": 12,
+    "location": "Bengaluru",
+    "mode": "Hybrid",
+    "stage": "Enterprise",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ016",
+    "title": "Analytics Engineer \u00b7 scale-up",
+    "description": "Own the delivery to model canonical revenue measures during scale-up.",
+    "essentials": [
+      "sql",
+      "dbt",
+      "pandas"
+    ],
+    "preferred": [
+      "git",
+      "lineage"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 2,
+    "budget": 16,
+    "location": "Pune",
+    "mode": "Remote",
+    "stage": "Enterprise",
+    "graduation": null,
+    "equivalents": [
+      "Electronics"
+    ],
+    "projects": true,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ017",
+    "title": "Analytics Engineer \u00b7 audit",
+    "description": "Own the delivery to model canonical revenue measures during audit.",
+    "essentials": [
+      "sql",
+      "dbt",
+      "pandas"
+    ],
+    "preferred": [
+      "git",
+      "lineage"
+    ],
+    "degrees": [],
+    "years": 0,
+    "budget": 20,
+    "location": "Bengaluru",
+    "mode": "Hybrid",
+    "stage": "Enterprise",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ018",
+    "title": "Analytics Engineer \u00b7 maintenance",
+    "description": "Own the delivery to model canonical revenue measures during maintenance.",
+    "essentials": [],
+    "preferred": [
+      "git",
+      "lineage"
+    ],
+    "degrees": [],
+    "years": 1,
+    "budget": 14,
+    "location": "Pune",
+    "mode": "On-site",
+    "stage": "Startup",
+    "graduation": 2020,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ019",
+    "title": "Analytics Engineer \u00b7 partner rollout",
+    "description": "Own the delivery to model canonical revenue measures during partner rollout.",
+    "essentials": [
+      "sql",
+      "dbt",
+      "pandas"
+    ],
+    "preferred": [
+      "git",
+      "lineage"
+    ],
+    "degrees": [],
+    "years": 4,
+    "budget": 12,
+    "location": "Pune",
+    "mode": "On-site",
+    "stage": "Scale-up",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ020",
+    "title": "Analytics Engineer \u00b7 cost reduction",
+    "description": "Own the delivery to model canonical revenue measures during cost reduction.",
+    "essentials": [
+      "sql",
+      "dbt",
+      "pandas"
+    ],
+    "preferred": [
+      "git",
+      "lineage"
+    ],
+    "degrees": [],
+    "years": 2,
+    "budget": 16,
+    "location": "Bengaluru",
+    "mode": "Hybrid",
+    "stage": "Startup",
+    "graduation": null,
+    "equivalents": [],
+    "projects": true,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ021",
+    "title": "Platform Engineer \u00b7 first release",
+    "description": "Own the delivery to recover production services after outages during first release.",
+    "essentials": [
+      "linux",
+      "docker",
+      "terraform"
+    ],
+    "preferred": [
+      "git",
+      "observability"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 2,
+    "budget": 12,
+    "location": "Bengaluru",
+    "mode": "On-site",
+    "stage": "Startup",
+    "graduation": 2020,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ022",
+    "title": "Platform Engineer \u00b7 migration",
+    "description": "Own the delivery to recover production services after outages during migration.",
+    "essentials": [],
+    "preferred": [
+      "git",
+      "observability"
+    ],
+    "degrees": [],
+    "years": 0,
+    "budget": 16,
+    "location": "Mumbai",
+    "mode": "On-site",
+    "stage": "Scale-up",
+    "graduation": null,
+    "equivalents": [],
+    "projects": true,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ023",
+    "title": "Platform Engineer \u00b7 internal tools",
+    "description": "Own the delivery to recover production services after outages during internal tools.",
+    "essentials": [
+      "linux",
+      "docker",
+      "terraform"
+    ],
+    "preferred": [
+      "git",
+      "observability"
+    ],
+    "degrees": [],
+    "years": 1,
+    "budget": 20,
+    "location": "Mumbai",
+    "mode": "Remote",
+    "stage": "Scale-up",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ024",
+    "title": "Platform Engineer \u00b7 incident recovery",
+    "description": "Own the delivery to recover production services after outages during incident recovery.",
+    "essentials": [
+      "linux",
+      "docker",
+      "terraform"
+    ],
+    "preferred": [
+      "git",
+      "observability"
+    ],
+    "degrees": [],
+    "years": 4,
+    "budget": 14,
+    "location": "Pune",
+    "mode": "Remote",
+    "stage": "Startup",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ025",
+    "title": "Platform Engineer \u00b7 pilot",
+    "description": "Own the delivery to recover production services after outages during pilot.",
+    "essentials": [],
+    "preferred": [
+      "git",
+      "observability"
+    ],
+    "degrees": [],
+    "years": 2,
+    "budget": 12,
+    "location": "Mumbai",
+    "mode": "Hybrid",
+    "stage": "Scale-up",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ026",
+    "title": "Platform Engineer \u00b7 scale-up",
+    "description": "Own the delivery to recover production services after outages during scale-up.",
+    "essentials": [
+      "linux",
+      "docker",
+      "terraform"
+    ],
+    "preferred": [
+      "git",
+      "observability"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 2,
+    "budget": 16,
+    "location": "Mumbai",
+    "mode": "Hybrid",
+    "stage": "Startup",
+    "graduation": null,
+    "equivalents": [
+      "Electronics"
+    ],
+    "projects": true,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ027",
+    "title": "Platform Engineer \u00b7 audit",
+    "description": "Own the delivery to recover production services after outages during audit.",
+    "essentials": [
+      "linux",
+      "docker",
+      "terraform"
+    ],
+    "preferred": [
+      "git",
+      "observability"
+    ],
+    "degrees": [],
+    "years": 0,
+    "budget": 20,
+    "location": "Mumbai",
+    "mode": "On-site",
+    "stage": "Startup",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ028",
+    "title": "Platform Engineer \u00b7 maintenance",
+    "description": "Own the delivery to recover production services after outages during maintenance.",
+    "essentials": [],
+    "preferred": [
+      "git",
+      "observability"
+    ],
+    "degrees": [],
+    "years": 1,
+    "budget": 14,
+    "location": "Bengaluru",
+    "mode": "Hybrid",
+    "stage": "Scale-up",
+    "graduation": 2020,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ029",
+    "title": "Platform Engineer \u00b7 partner rollout",
+    "description": "Own the delivery to recover production services after outages during partner rollout.",
+    "essentials": [
+      "linux",
+      "docker",
+      "terraform"
+    ],
+    "preferred": [
+      "git",
+      "observability"
+    ],
+    "degrees": [],
+    "years": 4,
+    "budget": 12,
+    "location": "Bengaluru",
+    "mode": "Hybrid",
+    "stage": "Startup",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ030",
+    "title": "Platform Engineer \u00b7 cost reduction",
+    "description": "Own the delivery to recover production services after outages during cost reduction.",
+    "essentials": [
+      "linux",
+      "docker",
+      "terraform"
+    ],
+    "preferred": [
+      "git",
+      "observability"
+    ],
+    "degrees": [],
+    "years": 2,
+    "budget": 16,
+    "location": "Mumbai",
+    "mode": "Hybrid",
+    "stage": "Startup",
+    "graduation": null,
+    "equivalents": [],
+    "projects": true,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ031",
+    "title": "Frontend Engineer \u00b7 first release",
+    "description": "Own the delivery to make product signup usable with assistive technology during first release.",
+    "essentials": [
+      "typescript",
+      "react",
+      "css"
+    ],
+    "preferred": [
+      "git",
+      "accessibility"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 2,
+    "budget": 12,
+    "location": "Mumbai",
+    "mode": "Hybrid",
+    "stage": "Scale-up",
+    "graduation": 2020,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ032",
+    "title": "Frontend Engineer \u00b7 migration",
+    "description": "Own the delivery to make product signup usable with assistive technology during migration.",
+    "essentials": [],
+    "preferred": [
+      "git",
+      "accessibility"
+    ],
+    "degrees": [],
+    "years": 0,
+    "budget": 16,
+    "location": "Bengaluru",
+    "mode": "On-site",
+    "stage": "Startup",
+    "graduation": null,
+    "equivalents": [],
+    "projects": true,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ033",
+    "title": "Frontend Engineer \u00b7 internal tools",
+    "description": "Own the delivery to make product signup usable with assistive technology during internal tools.",
+    "essentials": [
+      "typescript",
+      "react",
+      "css"
+    ],
+    "preferred": [
+      "git",
+      "accessibility"
+    ],
+    "degrees": [],
+    "years": 1,
+    "budget": 20,
+    "location": "Bengaluru",
+    "mode": "Remote",
+    "stage": "Scale-up",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ034",
+    "title": "Frontend Engineer \u00b7 incident recovery",
+    "description": "Own the delivery to make product signup usable with assistive technology during incident recovery.",
+    "essentials": [
+      "typescript",
+      "react",
+      "css"
+    ],
+    "preferred": [
+      "git",
+      "accessibility"
+    ],
+    "degrees": [],
+    "years": 4,
+    "budget": 14,
+    "location": "Pune",
+    "mode": "Hybrid",
+    "stage": "Scale-up",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ035",
+    "title": "Frontend Engineer \u00b7 pilot",
+    "description": "Own the delivery to make product signup usable with assistive technology during pilot.",
+    "essentials": [],
+    "preferred": [
+      "git",
+      "accessibility"
+    ],
+    "degrees": [],
+    "years": 2,
+    "budget": 12,
+    "location": "Mumbai",
+    "mode": "Hybrid",
+    "stage": "Enterprise",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ036",
+    "title": "Frontend Engineer \u00b7 scale-up",
+    "description": "Own the delivery to make product signup usable with assistive technology during scale-up.",
+    "essentials": [
+      "typescript",
+      "react",
+      "css"
+    ],
+    "preferred": [
+      "git",
+      "accessibility"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 2,
+    "budget": 16,
+    "location": "Pune",
+    "mode": "Hybrid",
+    "stage": "Startup",
+    "graduation": null,
+    "equivalents": [
+      "Electronics"
+    ],
+    "projects": true,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ037",
+    "title": "Frontend Engineer \u00b7 audit",
+    "description": "Own the delivery to make product signup usable with assistive technology during audit.",
+    "essentials": [
+      "typescript",
+      "react",
+      "css"
+    ],
+    "preferred": [
+      "git",
+      "accessibility"
+    ],
+    "degrees": [],
+    "years": 0,
+    "budget": 20,
+    "location": "Bengaluru",
+    "mode": "On-site",
+    "stage": "Startup",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ038",
+    "title": "Frontend Engineer \u00b7 maintenance",
+    "description": "Own the delivery to make product signup usable with assistive technology during maintenance.",
+    "essentials": [],
+    "preferred": [
+      "git",
+      "accessibility"
+    ],
+    "degrees": [],
+    "years": 1,
+    "budget": 14,
+    "location": "Bengaluru",
+    "mode": "Hybrid",
+    "stage": "Scale-up",
+    "graduation": 2020,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ039",
+    "title": "Frontend Engineer \u00b7 partner rollout",
+    "description": "Own the delivery to make product signup usable with assistive technology during partner rollout.",
+    "essentials": [
+      "typescript",
+      "react",
+      "css"
+    ],
+    "preferred": [
+      "git",
+      "accessibility"
+    ],
+    "degrees": [],
+    "years": 4,
+    "budget": 12,
+    "location": "Pune",
+    "mode": "On-site",
+    "stage": "Enterprise",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ040",
+    "title": "Frontend Engineer \u00b7 cost reduction",
+    "description": "Own the delivery to make product signup usable with assistive technology during cost reduction.",
+    "essentials": [
+      "typescript",
+      "react",
+      "css"
+    ],
+    "preferred": [
+      "git",
+      "accessibility"
+    ],
+    "degrees": [],
+    "years": 2,
+    "budget": 16,
+    "location": "Mumbai",
+    "mode": "On-site",
+    "stage": "Scale-up",
+    "graduation": null,
+    "equivalents": [],
+    "projects": true,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ041",
+    "title": "Test Engineer \u00b7 first release",
+    "description": "Own the delivery to detect regressions before releases during first release.",
+    "essentials": [
+      "python",
+      "pytest",
+      "playwright"
+    ],
+    "preferred": [
+      "git",
+      "test design"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 2,
+    "budget": 12,
+    "location": "Bengaluru",
+    "mode": "Remote",
+    "stage": "Scale-up",
+    "graduation": 2020,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ042",
+    "title": "Test Engineer \u00b7 migration",
+    "description": "Own the delivery to detect regressions before releases during migration.",
+    "essentials": [],
+    "preferred": [
+      "git",
+      "test design"
+    ],
+    "degrees": [],
+    "years": 0,
+    "budget": 16,
+    "location": "Mumbai",
+    "mode": "On-site",
+    "stage": "Enterprise",
+    "graduation": null,
+    "equivalents": [],
+    "projects": true,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ043",
+    "title": "Test Engineer \u00b7 internal tools",
+    "description": "Own the delivery to detect regressions before releases during internal tools.",
+    "essentials": [
+      "python",
+      "pytest",
+      "playwright"
+    ],
+    "preferred": [
+      "git",
+      "test design"
+    ],
+    "degrees": [],
+    "years": 1,
+    "budget": 20,
+    "location": "Bengaluru",
+    "mode": "Remote",
+    "stage": "Scale-up",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ044",
+    "title": "Test Engineer \u00b7 incident recovery",
+    "description": "Own the delivery to detect regressions before releases during incident recovery.",
+    "essentials": [
+      "python",
+      "pytest",
+      "playwright"
+    ],
+    "preferred": [
+      "git",
+      "test design"
+    ],
+    "degrees": [],
+    "years": 4,
+    "budget": 14,
+    "location": "Bengaluru",
+    "mode": "Hybrid",
+    "stage": "Enterprise",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ045",
+    "title": "Test Engineer \u00b7 pilot",
+    "description": "Own the delivery to detect regressions before releases during pilot.",
+    "essentials": [],
+    "preferred": [
+      "git",
+      "test design"
+    ],
+    "degrees": [],
+    "years": 2,
+    "budget": 12,
+    "location": "Bengaluru",
+    "mode": "Hybrid",
+    "stage": "Startup",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ046",
+    "title": "Test Engineer \u00b7 scale-up",
+    "description": "Own the delivery to detect regressions before releases during scale-up.",
+    "essentials": [
+      "python",
+      "pytest",
+      "playwright"
+    ],
+    "preferred": [
+      "git",
+      "test design"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 2,
+    "budget": 16,
+    "location": "Bengaluru",
+    "mode": "Hybrid",
+    "stage": "Scale-up",
+    "graduation": null,
+    "equivalents": [
+      "Electronics"
+    ],
+    "projects": true,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ047",
+    "title": "Test Engineer \u00b7 audit",
+    "description": "Own the delivery to detect regressions before releases during audit.",
+    "essentials": [
+      "python",
+      "pytest",
+      "playwright"
+    ],
+    "preferred": [
+      "git",
+      "test design"
+    ],
+    "degrees": [],
+    "years": 0,
+    "budget": 20,
+    "location": "Mumbai",
+    "mode": "Hybrid",
+    "stage": "Scale-up",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ048",
+    "title": "Test Engineer \u00b7 maintenance",
+    "description": "Own the delivery to detect regressions before releases during maintenance.",
+    "essentials": [],
+    "preferred": [
+      "git",
+      "test design"
+    ],
+    "degrees": [],
+    "years": 1,
+    "budget": 14,
+    "location": "Pune",
+    "mode": "Hybrid",
+    "stage": "Startup",
+    "graduation": 2020,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ049",
+    "title": "Test Engineer \u00b7 partner rollout",
+    "description": "Own the delivery to detect regressions before releases during partner rollout.",
+    "essentials": [
+      "python",
+      "pytest",
+      "playwright"
+    ],
+    "preferred": [
+      "git",
+      "test design"
+    ],
+    "degrees": [],
+    "years": 4,
+    "budget": 12,
+    "location": "Bengaluru",
+    "mode": "Remote",
+    "stage": "Enterprise",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ050",
+    "title": "Test Engineer \u00b7 cost reduction",
+    "description": "Own the delivery to detect regressions before releases during cost reduction.",
+    "essentials": [
+      "python",
+      "pytest",
+      "playwright"
+    ],
+    "preferred": [
+      "git",
+      "test design"
+    ],
+    "degrees": [],
+    "years": 2,
+    "budget": 16,
+    "location": "Mumbai",
+    "mode": "Remote",
+    "stage": "Startup",
+    "graduation": null,
+    "equivalents": [],
+    "projects": true,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ051",
+    "title": "Data Engineer \u00b7 first release",
+    "description": "Own the delivery to keep overnight ingestion reliable during first release.",
+    "essentials": [
+      "python",
+      "sql",
+      "spark"
+    ],
+    "preferred": [
+      "git",
+      "orchestration"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 2,
+    "budget": 12,
+    "location": "Mumbai",
+    "mode": "Remote",
+    "stage": "Scale-up",
+    "graduation": 2020,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ052",
+    "title": "Data Engineer \u00b7 migration",
+    "description": "Own the delivery to keep overnight ingestion reliable during migration.",
+    "essentials": [],
+    "preferred": [
+      "git",
+      "orchestration"
+    ],
+    "degrees": [],
+    "years": 0,
+    "budget": 16,
+    "location": "Bengaluru",
+    "mode": "On-site",
+    "stage": "Startup",
+    "graduation": null,
+    "equivalents": [],
+    "projects": true,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ053",
+    "title": "Data Engineer \u00b7 internal tools",
+    "description": "Own the delivery to keep overnight ingestion reliable during internal tools.",
+    "essentials": [
+      "python",
+      "sql",
+      "spark"
+    ],
+    "preferred": [
+      "git",
+      "orchestration"
+    ],
+    "degrees": [],
+    "years": 1,
+    "budget": 20,
+    "location": "Mumbai",
+    "mode": "On-site",
+    "stage": "Scale-up",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ054",
+    "title": "Data Engineer \u00b7 incident recovery",
+    "description": "Own the delivery to keep overnight ingestion reliable during incident recovery.",
+    "essentials": [
+      "python",
+      "sql",
+      "spark"
+    ],
+    "preferred": [
+      "git",
+      "orchestration"
+    ],
+    "degrees": [],
+    "years": 4,
+    "budget": 14,
+    "location": "Bengaluru",
+    "mode": "Remote",
+    "stage": "Enterprise",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ055",
+    "title": "Data Engineer \u00b7 pilot",
+    "description": "Own the delivery to keep overnight ingestion reliable during pilot.",
+    "essentials": [],
+    "preferred": [
+      "git",
+      "orchestration"
+    ],
+    "degrees": [],
+    "years": 2,
+    "budget": 12,
+    "location": "Pune",
+    "mode": "Remote",
+    "stage": "Startup",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ056",
+    "title": "Data Engineer \u00b7 scale-up",
+    "description": "Own the delivery to keep overnight ingestion reliable during scale-up.",
+    "essentials": [
+      "python",
+      "sql",
+      "spark"
+    ],
+    "preferred": [
+      "git",
+      "orchestration"
+    ],
+    "degrees": [
+      "Computer Science"
+    ],
+    "years": 2,
+    "budget": 16,
+    "location": "Mumbai",
+    "mode": "Hybrid",
+    "stage": "Scale-up",
+    "graduation": null,
+    "equivalents": [
+      "Electronics"
+    ],
+    "projects": true,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ057",
+    "title": "Data Engineer \u00b7 audit",
+    "description": "Own the delivery to keep overnight ingestion reliable during audit.",
+    "essentials": [
+      "python",
+      "sql",
+      "spark"
+    ],
+    "preferred": [
+      "git",
+      "orchestration"
+    ],
+    "degrees": [],
+    "years": 0,
+    "budget": 20,
+    "location": "Pune",
+    "mode": "Hybrid",
+    "stage": "Enterprise",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ058",
+    "title": "Data Engineer \u00b7 maintenance",
+    "description": "Own the delivery to keep overnight ingestion reliable during maintenance.",
+    "essentials": [],
+    "preferred": [
+      "git",
+      "orchestration"
+    ],
+    "degrees": [],
+    "years": 1,
+    "budget": 14,
+    "location": "Bengaluru",
+    "mode": "On-site",
+    "stage": "Startup",
+    "graduation": 2020,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ059",
+    "title": "Data Engineer \u00b7 partner rollout",
+    "description": "Own the delivery to keep overnight ingestion reliable during partner rollout.",
+    "essentials": [
+      "python",
+      "sql",
+      "spark"
+    ],
+    "preferred": [
+      "git",
+      "orchestration"
+    ],
+    "degrees": [],
+    "years": 4,
+    "budget": 12,
+    "location": "Pune",
+    "mode": "Remote",
+    "stage": "Enterprise",
+    "graduation": null,
+    "equivalents": [],
+    "projects": false,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  },
+  {
+    "id": "BJ060",
+    "title": "Data Engineer \u00b7 cost reduction",
+    "description": "Own the delivery to keep overnight ingestion reliable during cost reduction.",
+    "essentials": [
+      "python",
+      "sql",
+      "spark"
+    ],
+    "preferred": [
+      "git",
+      "orchestration"
+    ],
+    "degrees": [],
+    "years": 2,
+    "budget": 16,
+    "location": "Bengaluru",
+    "mode": "Hybrid",
+    "stage": "Enterprise",
+    "graduation": null,
+    "equivalents": [],
+    "projects": true,
+    "flexible": [
+      "budget",
+      "projects",
+      "equivalents"
+    ]
+  }
+]
