@@ -51,3 +51,4 @@ The folder can be committed as a standalone Git repository. For Streamlit Commun
 - [Engineering journal](docs/engineering_journal.md)
 - [Interview preparation](docs/interview_questions.md)
 - [Development report](docs/report.md)
+- [Changelog](CHANGELOG.md)
