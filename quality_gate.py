@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 
 from evaluate import ROOT, metrics, run
-from evidenceguard import PROMPT_VERSION
+from evidenceguard import PROMPT_VERSION, VERIFIER_VERSION
 
 
 VERDICTS = {"SUPPORTED", "CONTRADICTED", "INSUFFICIENT EVIDENCE", "UNCERTAIN"}
@@ -14,7 +14,7 @@ VERDICTS = {"SUPPORTED", "CONTRADICTED", "INSUFFICIENT EVIDENCE", "UNCERTAIN"}
 def snapshot(split):
     return dict(split=split, data_sha256=hashlib.sha256((ROOT / f"{split}.tsv").read_bytes()).hexdigest(),
                 cases=run(split)["cases"], model="local deterministic", prompt_version=PROMPT_VERSION,
-                execution="offline")
+                execution="offline", verifier_version=VERIFIER_VERSION)
 
 
 def index(report):
@@ -55,7 +55,9 @@ def compare(baseline, candidate, config):
                for case_id, row in new.items() if row["actual"] != old[case_id]["actual"]]
     return dict(passed=not blocked and all(checks.values()), checks=checks, new_unsafe_acceptances=blocked,
                 before=before, after=after, changed_cases=changed,
-                versions=[baseline["prompt_version"], candidate["prompt_version"]])
+                versions=[baseline["prompt_version"], candidate["prompt_version"]],
+                verifier_versions=[baseline.get("verifier_version", "evidenceguard-rules-1"),
+                                   candidate.get("verifier_version", "evidenceguard-rules-1")])
 
 
 def read(path):

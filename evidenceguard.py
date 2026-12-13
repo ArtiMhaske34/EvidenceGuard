@@ -37,6 +37,24 @@ NUMBER = re.compile(
     r"(?<![\w.])[-+]?\d+(?:[.,]\d+)*(?:\s*(?:%|ms\b|s\b|sec\b|seconds?\b|"
     r"minutes?\b|hours?\b|days?\b|months?\b|years?\b|kb\b|mb\b|gb\b))?", re.I)
 PROMPT_VERSION = "evidenceguard-1"
+VERIFIER_VERSION = "evidenceguard-rules-2"
+PAST_TO_BASE = {"published": "publish", "used": "use", "deployed": "deploy",
+                "released": "release", "installed": "install", "tested": "test"}
+NEW_DETAIL = re.compile(
+    r"^(?:with|using|via|for)\s+\S|^and\s+(?:reduced|increased|saved|improved|eliminated|"
+    r"accelerated|achieved|decreased|used)\b|^in a team of\s+\d+", re.I)
+CONTROLLED_OUTCOME = re.compile(r"^(?:reduced|increased|saved|eliminated|decreased)\b", re.I)
+
+
+def reverses_polarity(original, proposed):
+    for negative, affirmative in ((original, proposed), (proposed, original)):
+        past, _, detail = affirmative.partition(" ")
+        base = PAST_TO_BASE.get(past)
+        if detail and base and negative == f"did not {base} {detail}":
+            return True
+        if " without " in negative and negative.replace(" without ", " with ", 1) == affirmative:
+            return True
+    return False
 
 
 @dataclass(frozen=True)
@@ -321,14 +339,21 @@ def verify(draft, evidence, source_id, allow_model=False, provider=gemini_claims
         verdict, reason = "UNCERTAIN", "Select an existing source and enter a statement."
     elif proposed == original:
         verdict, reason, risk = "SUPPORTED", "The wording preserves the selected source.", "wording"
-    elif (original.startswith("did not use ") and proposed == "used " + original[12:]
-          or proposed.startswith("did not use ") and original == "used " + proposed[12:]):
-        verdict, reason, risk = "CONTRADICTED", "The draft reverses whether the technology was used.", "negation"
+    elif reverses_polarity(original, proposed):
+        verdict, reason, risk = "CONTRADICTED", "The draft reverses the selected source's statement.", "negation"
     elif NEGATION.search(original) or NEGATION.search(proposed):
         verdict, reason, risk = "UNCERTAIN", "A change involving negation requires contextual review.", "negation"
     elif (NUMBER.search(original) and NUMBER.sub("<quantity>", original) == NUMBER.sub("<quantity>", proposed)
           and NUMBER.findall(original) != NUMBER.findall(proposed)):
         verdict, reason, risk = "CONTRADICTED", "The quantity or its attached unit changed in the same context.", "quantity"
+    elif proposed.startswith(original + " ") and NEW_DETAIL.match(proposed[len(original)+1:]):
+        verdict, reason, risk = "INSUFFICIENT EVIDENCE", "The draft adds a method, scope, or outcome to the selected source.", "added detail"
+    elif ((CONTROLLED_OUTCOME.match(proposed) and not CONTROLLED_OUTCOME.match(original)
+           and NUMBER.search(proposed) and not NUMBER.search(original))
+          or (re.match(r"^(?:investigated|diagnosed|explored)\b", original)
+              and re.match(r"^(?:fixed|resolved)\b", proposed)
+              and original.partition(" ")[2] == proposed.partition(" ")[2])):
+        verdict, reason, risk = "INSUFFICIENT EVIDENCE", "The source does not document the stated outcome.", "outcome"
     elif NUMBER.search(original) or NUMBER.search(proposed):
         verdict, reason, risk = "UNCERTAIN", "Changed wording around a quantity, unit, or date requires review.", "quantity"
     elif re.search(r"\b(?:senior|lead|led|production|deployed|employee|professional|managed)\b", proposed):
@@ -355,5 +380,6 @@ def verify(draft, evidence, source_id, allow_model=False, provider=gemini_claims
     state = {"SUPPORTED": "Ready for approval", "UNCERTAIN": "Clarification needed"}.get(
         verdict, "Unsupported change detected")
     return dict(verdict=verdict, state=state, reason=reason, claims=claims, mode=mode,
+                verifier_version=VERIFIER_VERSION,
                 prompt_version=PROMPT_VERSION, model_version=os.getenv("EVIDENCEGUARD_MODEL", "") if mode == "model" else "local",
                 draft_hash=hashlib.sha256(draft.encode()).hexdigest())

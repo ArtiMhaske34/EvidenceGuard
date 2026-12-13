@@ -5,3 +5,4 @@ __pycache__/
 .env
 *.sqlite3*
 evaluation/live*.jsonl
+evaluation/live*.json

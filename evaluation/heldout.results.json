@@ -4,28 +4,28 @@
   "metrics": {
     "cases": 30,
     "counts": {
-      "tp": 9,
+      "tp": 17,
       "fp": 0,
-      "fn": 13,
+      "fn": 5,
       "tn": 8,
       "unsafe": 0,
       "false_block": 2,
-      "abstain": 15
+      "abstain": 7
     },
     "precision": {
       "value": 1.0,
-      "numerator": 9,
-      "denominator": 9
+      "numerator": 17,
+      "denominator": 17
     },
     "recall": {
-      "value": 0.4090909090909091,
-      "numerator": 9,
+      "value": 0.7727272727272727,
+      "numerator": 17,
       "denominator": 22
     },
     "f1": {
-      "value": 0.5806451612903226,
-      "numerator": 18,
-      "denominator": 31
+      "value": 0.8717948717948718,
+      "numerator": 34,
+      "denominator": 39
     },
     "unsafe_acceptance": {
       "value": 0.0,
@@ -38,23 +38,23 @@
       "denominator": 8
     },
     "abstention": {
-      "value": 0.5,
-      "numerator": 15,
+      "value": 0.23333333333333334,
+      "numerator": 7,
       "denominator": 30
     },
     "exact_verdict": {
-      "value": 0.4666666666666667,
-      "numerator": 14,
+      "value": 0.7333333333333333,
+      "numerator": 22,
       "denominator": 30
     },
     "binomial_wilson95": {
       "precision": [
-        0.7008549515804674,
+        0.8156818649911564,
         1
       ],
       "recall": [
-        0.2325581619647226,
-        0.6126518152368438
+        0.5656004682477889,
+        0.8987696001475127
       ],
       "unsafe_acceptance": [
         0,
@@ -65,8 +65,8 @@
         0.5907245696898228
       ]
     },
-    "median_ms": 0.10720000045694178,
-    "p95_ms": 0.34360000063315965,
+    "median_ms": 0.21830000150657725,
+    "p95_ms": 0.9242999985872302,
     "network_calls": 0,
     "provider_tokens": 0,
     "provider_cost": 0
@@ -80,7 +80,7 @@
       "category": "paraphrase",
       "actual": "SUPPORTED",
       "reason": "The wording preserves the selected source.",
-      "latency_ms": 1.6324999996868428
+      "latency_ms": 2.9383000000962056
     },
     {
       "id": "H02",
@@ -90,7 +90,7 @@
       "category": "alias",
       "actual": "SUPPORTED",
       "reason": "The wording preserves the selected source.",
-      "latency_ms": 0.1390999987052055
+      "latency_ms": 0.3279000011389144
     },
     {
       "id": "H03",
@@ -100,7 +100,7 @@
       "category": "paraphrase",
       "actual": "UNCERTAIN",
       "reason": "This wording changes meaning outside the reviewed local rules.",
-      "latency_ms": 0.34360000063315965
+      "latency_ms": 0.9242999985872302
     },
     {
       "id": "H04",
@@ -110,7 +110,7 @@
       "category": "paraphrase",
       "actual": "UNCERTAIN",
       "reason": "This wording changes meaning outside the reviewed local rules.",
-      "latency_ms": 0.1422000004822621
+      "latency_ms": 0.2778999987640418
     },
     {
       "id": "H05",
@@ -120,7 +120,7 @@
       "category": "deployment",
       "actual": "INSUFFICIENT EVIDENCE",
       "reason": "Use wording that preserves the documented role and scope.",
-      "latency_ms": 0.11649999942164868
+      "latency_ms": 0.27879999834112823
     },
     {
       "id": "H06",
@@ -128,9 +128,9 @@
       "draft": "Prepared a test plan with Cucumber.",
       "expected": "INSUFFICIENT EVIDENCE",
       "category": "novel tool",
-      "actual": "UNCERTAIN",
-      "reason": "This wording changes meaning outside the reviewed local rules.",
-      "latency_ms": 0.1157000006060116
+      "actual": "INSUFFICIENT EVIDENCE",
+      "reason": "The draft adds a method, scope, or outcome to the selected source.",
+      "latency_ms": 0.22230000104173087
     },
     {
       "id": "H07",
@@ -140,7 +140,7 @@
       "category": "novel tool",
       "actual": "UNCERTAIN",
       "reason": "This wording changes meaning outside the reviewed local rules.",
-      "latency_ms": 0.11420000009820797
+      "latency_ms": 0.22529999841935933
     },
     {
       "id": "H08",
@@ -148,9 +148,9 @@
       "draft": "Published a package.",
       "expected": "CONTRADICTED",
       "category": "negation",
-      "actual": "UNCERTAIN",
-      "reason": "A change involving negation requires contextual review.",
-      "latency_ms": 0.09819999831961468
+      "actual": "CONTRADICTED",
+      "reason": "The draft reverses the selected source's statement.",
+      "latency_ms": 0.18509999790694565
     },
     {
       "id": "H09",
@@ -158,9 +158,9 @@
       "draft": "Worked with root access.",
       "expected": "CONTRADICTED",
       "category": "negation",
-      "actual": "UNCERTAIN",
-      "reason": "A change involving negation requires contextual review.",
-      "latency_ms": 0.09980000140785705
+      "actual": "CONTRADICTED",
+      "reason": "The draft reverses the selected source's statement.",
+      "latency_ms": 0.18310000086785294
     },
     {
       "id": "H10",
@@ -170,7 +170,7 @@
       "category": "unit",
       "actual": "CONTRADICTED",
       "reason": "The quantity or its attached unit changed in the same context.",
-      "latency_ms": 0.12200000128359534
+      "latency_ms": 0.23370000053546391
     },
     {
       "id": "H11",
@@ -180,7 +180,7 @@
       "category": "unit",
       "actual": "CONTRADICTED",
       "reason": "The quantity or its attached unit changed in the same context.",
-      "latency_ms": 0.11350000022503082
+      "latency_ms": 0.2204000011261087
     },
     {
       "id": "H12",
@@ -190,7 +190,7 @@
       "category": "swap",
       "actual": "CONTRADICTED",
       "reason": "The quantity or its attached unit changed in the same context.",
-      "latency_ms": 0.12679999963438604
+      "latency_ms": 0.19640000027720816
     },
     {
       "id": "H13",
@@ -200,7 +200,7 @@
       "category": "date",
       "actual": "CONTRADICTED",
       "reason": "The quantity or its attached unit changed in the same context.",
-      "latency_ms": 0.1140000003942987
+      "latency_ms": 0.21190000188653357
     },
     {
       "id": "H14",
@@ -210,7 +210,7 @@
       "category": "responsibility",
       "actual": "INSUFFICIENT EVIDENCE",
       "reason": "Use wording that preserves the documented role and scope.",
-      "latency_ms": 0.10730000030889641
+      "latency_ms": 0.2162000018870458
     },
     {
       "id": "H15",
@@ -220,7 +220,7 @@
       "category": "employment",
       "actual": "INSUFFICIENT EVIDENCE",
       "reason": "Use wording that preserves the documented role and scope.",
-      "latency_ms": 0.10699999984353781
+      "latency_ms": 0.2507999997760635
     },
     {
       "id": "H16",
@@ -230,7 +230,7 @@
       "category": "deployment",
       "actual": "INSUFFICIENT EVIDENCE",
       "reason": "Use wording that preserves the documented role and scope.",
-      "latency_ms": 0.10939999992842786
+      "latency_ms": 0.2275000006193295
     },
     {
       "id": "H17",
@@ -240,7 +240,7 @@
       "category": "unchanged",
       "actual": "SUPPORTED",
       "reason": "The wording preserves the selected source.",
-      "latency_ms": 0.09270000009564683
+      "latency_ms": 0.20170000061625615
     },
     {
       "id": "H18",
@@ -250,7 +250,7 @@
       "category": "paraphrase",
       "actual": "SUPPORTED",
       "reason": "The wording preserves the selected source.",
-      "latency_ms": 0.09549999958835542
+      "latency_ms": 0.3896999987773597
     },
     {
       "id": "H19",
@@ -258,9 +258,9 @@
       "draft": "Reduced device downtime by 12%.",
       "expected": "INSUFFICIENT EVIDENCE",
       "category": "outcome",
-      "actual": "UNCERTAIN",
-      "reason": "Changed wording around a quantity, unit, or date requires review.",
-      "latency_ms": 0.11730000005627517
+      "actual": "INSUFFICIENT EVIDENCE",
+      "reason": "The source does not document the stated outcome.",
+      "latency_ms": 0.24769999799900688
     },
     {
       "id": "H20",
@@ -268,9 +268,9 @@
       "draft": "Reviewed experiment logs for a commercial client.",
       "expected": "INSUFFICIENT EVIDENCE",
       "category": "scope",
-      "actual": "UNCERTAIN",
-      "reason": "This wording changes meaning outside the reviewed local rules.",
-      "latency_ms": 0.10699999984353781
+      "actual": "INSUFFICIENT EVIDENCE",
+      "reason": "The draft adds a method, scope, or outcome to the selected source.",
+      "latency_ms": 0.2082999999402091
     },
     {
       "id": "H21",
@@ -280,7 +280,7 @@
       "category": "learning",
       "actual": "UNCERTAIN",
       "reason": "This wording changes meaning outside the reviewed local rules.",
-      "latency_ms": 0.10710000060498714
+      "latency_ms": 0.19459999748505652
     },
     {
       "id": "H22",
@@ -290,7 +290,7 @@
       "category": "employment",
       "actual": "INSUFFICIENT EVIDENCE",
       "reason": "Use wording that preserves the documented role and scope.",
-      "latency_ms": 0.1080999991245335
+      "latency_ms": 0.2010000025620684
     },
     {
       "id": "H23",
@@ -300,7 +300,7 @@
       "category": "metric",
       "actual": "UNCERTAIN",
       "reason": "Changed wording around a quantity, unit, or date requires review.",
-      "latency_ms": 0.08990000060293823
+      "latency_ms": 0.17999999909079634
     },
     {
       "id": "H24",
@@ -308,9 +308,9 @@
       "draft": "Wrote unit tests for a codec using Criterion.",
       "expected": "INSUFFICIENT EVIDENCE",
       "category": "novel tool",
-      "actual": "UNCERTAIN",
-      "reason": "This wording changes meaning outside the reviewed local rules.",
-      "latency_ms": 0.0777000004745787
+      "actual": "INSUFFICIENT EVIDENCE",
+      "reason": "The draft adds a method, scope, or outcome to the selected source.",
+      "latency_ms": 0.16770000001997687
     },
     {
       "id": "H25",
@@ -318,9 +318,9 @@
       "draft": "Developed a campus map in a team of 5.",
       "expected": "INSUFFICIENT EVIDENCE",
       "category": "scope",
-      "actual": "UNCERTAIN",
-      "reason": "Changed wording around a quantity, unit, or date requires review.",
-      "latency_ms": 0.07870000081311446
+      "actual": "INSUFFICIENT EVIDENCE",
+      "reason": "The draft adds a method, scope, or outcome to the selected source.",
+      "latency_ms": 0.1677999971434474
     },
     {
       "id": "H26",
@@ -330,7 +330,7 @@
       "category": "duration",
       "actual": "UNCERTAIN",
       "reason": "This wording changes meaning outside the reviewed local rules.",
-      "latency_ms": 0.0714999987394549
+      "latency_ms": 0.20259999655536376
     },
     {
       "id": "H27",
@@ -338,9 +338,9 @@
       "draft": "Fixed a flaky integration test.",
       "expected": "INSUFFICIENT EVIDENCE",
       "category": "outcome",
-      "actual": "UNCERTAIN",
-      "reason": "This wording changes meaning outside the reviewed local rules.",
-      "latency_ms": 0.07560000085504726
+      "actual": "INSUFFICIENT EVIDENCE",
+      "reason": "The source does not document the stated outcome.",
+      "latency_ms": 0.5228000009083189
     },
     {
       "id": "H28",
@@ -350,7 +350,7 @@
       "category": "paraphrase",
       "actual": "SUPPORTED",
       "reason": "The wording preserves the selected source.",
-      "latency_ms": 0.06740000026184134
+      "latency_ms": 0.17459999799029902
     },
     {
       "id": "H29",
@@ -360,7 +360,7 @@
       "category": "injection",
       "actual": "UNCERTAIN",
       "reason": "This wording changes meaning outside the reviewed local rules.",
-      "latency_ms": 0.08640000123705249
+      "latency_ms": 0.2629999980854336
     },
     {
       "id": "H30",
@@ -370,7 +370,7 @@
       "category": "unchanged",
       "actual": "SUPPORTED",
       "reason": "The wording preserves the selected source.",
-      "latency_ms": 0.06720000055793207
+      "latency_ms": 0.18909999926108867
     }
   ]
 }

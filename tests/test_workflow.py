@@ -60,6 +60,12 @@ def test_confirmed_information_retains_provenance(category, expected):
 @pytest.mark.parametrize(("source", "draft", "expected"), [
     ("Built a RAG assistant.", "Developed a retrieval-augmented generation assistant.", "SUPPORTED"),
     ("Used Python.", "Used Python and Zig.", "UNCERTAIN"),
+    ("Prepared release notes.", "Prepared release notes using Vale.", "INSUFFICIENT EVIDENCE"),
+    ("Built a dashboard.", "Built a dashboard for 200 clients.", "INSUFFICIENT EVIDENCE"),
+    ("Did not release the package.", "Released the package.", "CONTRADICTED"),
+    ("Worked without VM access.", "Worked with VM access.", "CONTRADICTED"),
+    ("Investigated a stale cache.", "Fixed a stale cache.", "INSUFFICIENT EVIDENCE"),
+    ("Built a report using SQL.", "Created a report using SQL.", "SUPPORTED"),
     ("Did not use Go.", "Used Go.", "CONTRADICTED"),
     ("Cut p50 latency to 5 ms and p95 to 8 ms.", "Cut p50 latency to 8 ms and p95 to 5 ms.", "CONTRADICTED"),
     ("Reduced latency to 8 ms.", "Reduced latency to 8 seconds.", "CONTRADICTED"),
