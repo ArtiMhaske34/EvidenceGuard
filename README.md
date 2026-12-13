@@ -2,6 +2,8 @@
 
 EvidenceGuard is an independent research prototype for AI-assisted application review. The candidate workspace demonstrates evidence-first clarification and rewrite review. The Engineering Lab compares reproducible methods and exposes individual cases.
 
+**Measured reliability improvement.** On a 30-case synthetic regression benchmark, unsupported-claim misses fell from 13 to 5 with rules v2. Unsafe approvals stayed at 0 of 22 unsupported cases. [Evaluation results and methodology](docs/RELIABILITY_EVALUATION.md)
+
 ## Related project
 
 [BeyondMatch](beyondmatch/README.md) is a companion Streamlit prototype for recruitment matching, evidence review, and adaptive onboarding. Its [benchmark report](beyondmatch/docs/local_improvements.md) summarizes the synthetic evaluation and local setup.
