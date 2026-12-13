@@ -38,6 +38,8 @@ Install `playwright==1.66.0` to rerun the local form benchmark with `python form
 
 With explicit Gemini configuration, run `python routing_eval.py --split development --output routing-development.json` and `python live_compare.py --split development --output evaluation/live-development.jsonl`. Use `--clarified-only` to compare all five arms on paired clarification cases. These commands can incur provider charges. See the [upgrade methods and limitations](docs/ENGINEERING_UPGRADE.md).
 
+The [reliability evaluation](docs/RELIABILITY_EVALUATION.md) reports the rules-v2 regression results and links to the blinded reviewer packet. It also documents an identical-draft Gemini comparison that reports misses and unsafe approvals directly.
+
 The evaluation writes per-case and aggregate JSON files under `evaluation`. To reproduce the browser smoke test, install `playwright==1.66.0` and start the server with `EVIDENCEGUARD_DB` pointing to a fresh test database. Run `python tests/browser_smoke.py` with Edge installed. Pass `--channel chrome` to use Chrome.
 
 - [Initial audit and acceptance checks](AUDIT.md)

@@ -80,28 +80,28 @@
   "after": {
     "cases": 30,
     "counts": {
-      "tp": 9,
+      "tp": 17,
       "fp": 0,
-      "fn": 13,
+      "fn": 5,
       "tn": 8,
       "unsafe": 0,
       "false_block": 2,
-      "abstain": 15
+      "abstain": 7
     },
     "precision": {
       "value": 1.0,
-      "numerator": 9,
-      "denominator": 9
+      "numerator": 17,
+      "denominator": 17
     },
     "recall": {
-      "value": 0.4090909090909091,
-      "numerator": 9,
+      "value": 0.7727272727272727,
+      "numerator": 17,
       "denominator": 22
     },
     "f1": {
-      "value": 0.5806451612903226,
-      "numerator": 18,
-      "denominator": 31
+      "value": 0.8717948717948718,
+      "numerator": 34,
+      "denominator": 39
     },
     "unsafe_acceptance": {
       "value": 0.0,
@@ -114,23 +114,23 @@
       "denominator": 8
     },
     "abstention": {
-      "value": 0.5,
-      "numerator": 15,
+      "value": 0.23333333333333334,
+      "numerator": 7,
       "denominator": 30
     },
     "exact_verdict": {
-      "value": 0.4666666666666667,
-      "numerator": 14,
+      "value": 0.7333333333333333,
+      "numerator": 22,
       "denominator": 30
     },
     "binomial_wilson95": {
       "precision": [
-        0.7008549515804674,
+        0.8156818649911564,
         1
       ],
       "recall": [
-        0.2325581619647226,
-        0.6126518152368438
+        0.5656004682477889,
+        0.8987696001475127
       ],
       "unsafe_acceptance": [
         0,
@@ -141,15 +141,60 @@
         0.5907245696898228
       ]
     },
-    "median_ms": 0.561300000299525,
-    "p95_ms": 8.677899999383953,
+    "median_ms": 0.2623999989737058,
+    "p95_ms": 0.8729000001039822,
     "network_calls": 0,
     "provider_tokens": 0,
     "provider_cost": 0
   },
-  "changed_cases": [],
+  "changed_cases": [
+    {
+      "id": "H06",
+      "before": "UNCERTAIN",
+      "after": "INSUFFICIENT EVIDENCE"
+    },
+    {
+      "id": "H08",
+      "before": "UNCERTAIN",
+      "after": "CONTRADICTED"
+    },
+    {
+      "id": "H09",
+      "before": "UNCERTAIN",
+      "after": "CONTRADICTED"
+    },
+    {
+      "id": "H19",
+      "before": "UNCERTAIN",
+      "after": "INSUFFICIENT EVIDENCE"
+    },
+    {
+      "id": "H20",
+      "before": "UNCERTAIN",
+      "after": "INSUFFICIENT EVIDENCE"
+    },
+    {
+      "id": "H24",
+      "before": "UNCERTAIN",
+      "after": "INSUFFICIENT EVIDENCE"
+    },
+    {
+      "id": "H25",
+      "before": "UNCERTAIN",
+      "after": "INSUFFICIENT EVIDENCE"
+    },
+    {
+      "id": "H27",
+      "before": "UNCERTAIN",
+      "after": "INSUFFICIENT EVIDENCE"
+    }
+  ],
   "versions": [
     "evidenceguard-1",
     "evidenceguard-1"
+  ],
+  "verifier_versions": [
+    "evidenceguard-rules-1",
+    "evidenceguard-rules-2"
   ]
 }

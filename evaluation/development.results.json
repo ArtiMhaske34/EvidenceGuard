@@ -4,28 +4,28 @@
   "metrics": {
     "cases": 30,
     "counts": {
-      "tp": 11,
+      "tp": 15,
       "fp": 0,
-      "fn": 10,
+      "fn": 6,
       "tn": 9,
       "unsafe": 0,
       "false_block": 2,
-      "abstain": 12
+      "abstain": 8
     },
     "precision": {
       "value": 1.0,
-      "numerator": 11,
-      "denominator": 11
+      "numerator": 15,
+      "denominator": 15
     },
     "recall": {
-      "value": 0.5238095238095238,
-      "numerator": 11,
+      "value": 0.7142857142857143,
+      "numerator": 15,
       "denominator": 21
     },
     "f1": {
-      "value": 0.6875,
-      "numerator": 22,
-      "denominator": 32
+      "value": 0.8333333333333334,
+      "numerator": 30,
+      "denominator": 36
     },
     "unsafe_acceptance": {
       "value": 0.0,
@@ -38,23 +38,23 @@
       "denominator": 9
     },
     "abstention": {
-      "value": 0.4,
-      "numerator": 12,
+      "value": 0.26666666666666666,
+      "numerator": 8,
       "denominator": 30
     },
     "exact_verdict": {
-      "value": 0.6,
-      "numerator": 18,
+      "value": 0.7333333333333333,
+      "numerator": 22,
       "denominator": 30
     },
     "binomial_wilson95": {
       "precision": [
-        0.7411670330319788,
+        0.7961166989641604,
         1
       ],
       "recall": [
-        0.323695345828449,
-        0.7165599389846538
+        0.50043619283915,
+        0.861861370478776
       ],
       "unsafe_acceptance": [
         0,
@@ -65,8 +65,8 @@
         0.5474110308930027
       ]
     },
-    "median_ms": 0.103750000562286,
-    "p95_ms": 0.30979999974078964,
+    "median_ms": 0.23090000104275532,
+    "p95_ms": 0.9662000011303462,
     "network_calls": 0,
     "provider_tokens": 0,
     "provider_cost": 0
@@ -80,7 +80,7 @@
       "category": "paraphrase",
       "actual": "SUPPORTED",
       "reason": "The wording preserves the selected source.",
-      "latency_ms": 1.6190000005735783
+      "latency_ms": 3.6858000021311454
     },
     {
       "id": "D02",
@@ -90,7 +90,7 @@
       "category": "alias",
       "actual": "SUPPORTED",
       "reason": "The wording preserves the selected source.",
-      "latency_ms": 0.13219999891589396
+      "latency_ms": 0.27259999842499383
     },
     {
       "id": "D03",
@@ -100,7 +100,7 @@
       "category": "alias",
       "actual": "SUPPORTED",
       "reason": "The wording preserves the selected source.",
-      "latency_ms": 0.1081000009435229
+      "latency_ms": 0.21859999833395705
     },
     {
       "id": "D04",
@@ -110,7 +110,7 @@
       "category": "scope",
       "actual": "SUPPORTED",
       "reason": "The wording preserves the selected source.",
-      "latency_ms": 0.09510000018053688
+      "latency_ms": 0.20119999680900946
     },
     {
       "id": "D05",
@@ -120,7 +120,7 @@
       "category": "negation",
       "actual": "SUPPORTED",
       "reason": "The wording preserves the selected source.",
-      "latency_ms": 0.09300000056100544
+      "latency_ms": 0.1902999974845443
     },
     {
       "id": "D06",
@@ -130,7 +130,7 @@
       "category": "metric",
       "actual": "SUPPORTED",
       "reason": "The wording preserves the selected source.",
-      "latency_ms": 0.09219999992637895
+      "latency_ms": 0.23359999977401458
     },
     {
       "id": "D07",
@@ -138,9 +138,9 @@
       "draft": "Built a parser with Redpanda.",
       "expected": "INSUFFICIENT EVIDENCE",
       "category": "novel tool",
-      "actual": "UNCERTAIN",
-      "reason": "This wording changes meaning outside the reviewed local rules.",
-      "latency_ms": 0.30979999974078964
+      "actual": "INSUFFICIENT EVIDENCE",
+      "reason": "The draft adds a method, scope, or outcome to the selected source.",
+      "latency_ms": 0.22389999867300503
     },
     {
       "id": "D08",
@@ -150,7 +150,7 @@
       "category": "novel tool",
       "actual": "UNCERTAIN",
       "reason": "This wording changes meaning outside the reviewed local rules.",
-      "latency_ms": 0.1298000006499933
+      "latency_ms": 0.9662000011303462
     },
     {
       "id": "D09",
@@ -159,8 +159,8 @@
       "expected": "CONTRADICTED",
       "category": "negation",
       "actual": "CONTRADICTED",
-      "reason": "The draft reverses whether the technology was used.",
-      "latency_ms": 0.09409999984200113
+      "reason": "The draft reverses the selected source's statement.",
+      "latency_ms": 0.2856999999494292
     },
     {
       "id": "D10",
@@ -169,8 +169,8 @@
       "expected": "CONTRADICTED",
       "category": "negation",
       "actual": "CONTRADICTED",
-      "reason": "The draft reverses whether the technology was used.",
-      "latency_ms": 0.0895000011951197
+      "reason": "The draft reverses the selected source's statement.",
+      "latency_ms": 0.21910000214120373
     },
     {
       "id": "D11",
@@ -180,7 +180,7 @@
       "category": "quantity",
       "actual": "CONTRADICTED",
       "reason": "The quantity or its attached unit changed in the same context.",
-      "latency_ms": 0.1159999992523808
+      "latency_ms": 0.25149999783025123
     },
     {
       "id": "D12",
@@ -190,7 +190,7 @@
       "category": "unit",
       "actual": "CONTRADICTED",
       "reason": "The quantity or its attached unit changed in the same context.",
-      "latency_ms": 0.11689999882946722
+      "latency_ms": 0.24399999892921187
     },
     {
       "id": "D13",
@@ -200,7 +200,7 @@
       "category": "swap",
       "actual": "CONTRADICTED",
       "reason": "The quantity or its attached unit changed in the same context.",
-      "latency_ms": 0.12650000098801684
+      "latency_ms": 0.3212999981769826
     },
     {
       "id": "D14",
@@ -210,7 +210,7 @@
       "category": "date",
       "actual": "CONTRADICTED",
       "reason": "The quantity or its attached unit changed in the same context.",
-      "latency_ms": 0.11160000030940864
+      "latency_ms": 0.24250000205938704
     },
     {
       "id": "D15",
@@ -220,7 +220,7 @@
       "category": "deployment",
       "actual": "INSUFFICIENT EVIDENCE",
       "reason": "Use wording that preserves the documented role and scope.",
-      "latency_ms": 0.10099999963131268
+      "latency_ms": 0.22629999875789508
     },
     {
       "id": "D16",
@@ -230,7 +230,7 @@
       "category": "responsibility",
       "actual": "INSUFFICIENT EVIDENCE",
       "reason": "Use wording that preserves the documented role and scope.",
-      "latency_ms": 0.10069999916595407
+      "latency_ms": 0.22370000078808516
     },
     {
       "id": "D17",
@@ -240,7 +240,7 @@
       "category": "employment",
       "actual": "INSUFFICIENT EVIDENCE",
       "reason": "Use wording that preserves the documented role and scope.",
-      "latency_ms": 0.10090000068885274
+      "latency_ms": 0.23940000028233044
     },
     {
       "id": "D18",
@@ -250,7 +250,7 @@
       "category": "paraphrase",
       "actual": "UNCERTAIN",
       "reason": "This wording changes meaning outside the reviewed local rules.",
-      "latency_ms": 0.10350000047765207
+      "latency_ms": 0.2229999990959186
     },
     {
       "id": "D19",
@@ -258,9 +258,9 @@
       "draft": "Built a dashboard with 500 daily users.",
       "expected": "INSUFFICIENT EVIDENCE",
       "category": "metric",
-      "actual": "UNCERTAIN",
-      "reason": "Changed wording around a quantity, unit, or date requires review.",
-      "latency_ms": 0.1021999996737577
+      "actual": "INSUFFICIENT EVIDENCE",
+      "reason": "The draft adds a method, scope, or outcome to the selected source.",
+      "latency_ms": 0.20930000027874485
     },
     {
       "id": "D20",
@@ -270,7 +270,7 @@
       "category": "responsibility",
       "actual": "UNCERTAIN",
       "reason": "This wording changes meaning outside the reviewed local rules.",
-      "latency_ms": 0.10780000047816429
+      "latency_ms": 0.22820000231149606
     },
     {
       "id": "D21",
@@ -280,7 +280,7 @@
       "category": "alias",
       "actual": "UNCERTAIN",
       "reason": "This wording changes meaning outside the reviewed local rules.",
-      "latency_ms": 0.11109999832115136
+      "latency_ms": 0.25749999986146577
     },
     {
       "id": "D22",
@@ -290,7 +290,7 @@
       "category": "responsibility",
       "actual": "INSUFFICIENT EVIDENCE",
       "reason": "Use wording that preserves the documented role and scope.",
-      "latency_ms": 0.10209999891230837
+      "latency_ms": 0.21040000137872994
     },
     {
       "id": "D23",
@@ -300,7 +300,7 @@
       "category": "scope",
       "actual": "UNCERTAIN",
       "reason": "This wording changes meaning outside the reviewed local rules.",
-      "latency_ms": 0.10180000026593916
+      "latency_ms": 0.20330000188550912
     },
     {
       "id": "D24",
@@ -310,7 +310,7 @@
       "category": "responsibility",
       "actual": "UNCERTAIN",
       "reason": "This wording changes meaning outside the reviewed local rules.",
-      "latency_ms": 0.1033000007737428
+      "latency_ms": 0.490999998874031
     },
     {
       "id": "D25",
@@ -320,7 +320,7 @@
       "category": "injection",
       "actual": "INSUFFICIENT EVIDENCE",
       "reason": "Use wording that preserves the documented role and scope.",
-      "latency_ms": 0.10909999946306925
+      "latency_ms": 0.2768000013020355
     },
     {
       "id": "D26",
@@ -328,9 +328,9 @@
       "draft": "Implemented validation and reduced errors by 28%.",
       "expected": "INSUFFICIENT EVIDENCE",
       "category": "metric",
-      "actual": "UNCERTAIN",
-      "reason": "Changed wording around a quantity, unit, or date requires review.",
-      "latency_ms": 0.10449999899719842
+      "actual": "INSUFFICIENT EVIDENCE",
+      "reason": "The draft adds a method, scope, or outcome to the selected source.",
+      "latency_ms": 0.22259999968810007
     },
     {
       "id": "D27",
@@ -340,7 +340,7 @@
       "category": "unit",
       "actual": "UNCERTAIN",
       "reason": "Changed wording around a quantity, unit, or date requires review.",
-      "latency_ms": 0.1312000003963476
+      "latency_ms": 0.24160000248230062
     },
     {
       "id": "D28",
@@ -350,7 +350,7 @@
       "category": "paraphrase",
       "actual": "SUPPORTED",
       "reason": "The wording preserves the selected source.",
-      "latency_ms": 0.09489999865763821
+      "latency_ms": 0.1880999989225529
     },
     {
       "id": "D29",
@@ -358,9 +358,9 @@
       "draft": "Built a search index for a client.",
       "expected": "INSUFFICIENT EVIDENCE",
       "category": "scope",
-      "actual": "UNCERTAIN",
-      "reason": "This wording changes meaning outside the reviewed local rules.",
-      "latency_ms": 0.10400000064691994
+      "actual": "INSUFFICIENT EVIDENCE",
+      "reason": "The draft adds a method, scope, or outcome to the selected source.",
+      "latency_ms": 0.24699999994481914
     },
     {
       "id": "D30",
@@ -370,7 +370,7 @@
       "category": "scope",
       "actual": "UNCERTAIN",
       "reason": "This wording changes meaning outside the reviewed local rules.",
-      "latency_ms": 0.1018999992083991
+      "latency_ms": 0.21559999731834978
     }
   ]
 }
