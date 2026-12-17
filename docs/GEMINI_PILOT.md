@@ -8,10 +8,23 @@ On the existing 30-case synthetic regression set, EvidenceGuard rules v2 flagged
 
 ## Live Gemini pilot
 
-EvidenceGuard validated two live responses from `gemini-3.8-flash` on synthetic fixed drafts. Both cases were supported rewrites and Gemini returned SUPPORTED for each. These cases verify the live integration and response validation.
+The pilot attempted all 10 selected synthetic drafts with `gemini-3.8-flash`. Three responses passed validation. The other seven requests ended in five HTTP 503 responses and two timeouts.
 
-The exploratory 30-case run returned 2 validated responses, 18 timeouts and 10 HTTP errors. Targeted retries confirmed that the daily free-tier quota was exhausted. This run cannot establish Gemini's unsupported-claim detection performance.
+| Case | Scenario | Validated Gemini verdict or request outcome |
+| --- | --- | --- |
+| H01 | Supported paraphrase | Supported |
+| H02 | Supported alias | Supported |
+| H03 | Supported paraphrase | HTTP 503 |
+| H05 | Deployment scope | HTTP 503 |
+| H06 | New tool | Timeout |
+| H08 | Negation | HTTP 503 |
+| H10 | Unit change | Contradicted |
+| H19 | Unsupported outcome | HTTP 503 |
+| H22 | Employment scope | Timeout |
+| H29 | Embedded instruction | HTTP 503 |
 
-The focused pilot will retain H01 and H02 and attempt eight cases covering a supported paraphrase, deployment scope, a novel tool, negation, a unit change, an unsupported outcome, employment scope and an embedded instruction. The selected cases are H03, H05, H06, H08, H10, H19, H22 and H29. Their Gemini verdicts are pending. The existing labels are author-assigned synthetic judgments. Independent review uses a separate blind packet.
+H01 and H02 were retained from the December 13 run. The eight additional requests ran on December 17. All three validated verdicts matched the provisional synthetic labels. Only one unsupported case received a validated reply, so coverage is too low to estimate Gemini's detection performance.
+
+Across all 10 cases, local and guarded review each flagged 6 of 7 unsupported drafts, with one miss and zero unsafe approvals. Gemini-only review flagged one unsupported draft and returned no verdict on the other six. Those six provider failures account for the six operational misses in that arm. The Gemini-only arm issued zero unsafe approvals across the seven unsupported inputs, five of which received HTTP 503 and one of which timed out.
 
 [Blind review packet](../evaluation/blind-review.v1.csv)
