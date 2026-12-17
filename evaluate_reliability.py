@@ -33,5 +33,5 @@ def evaluate():
 
 if __name__ == "__main__":
     report = evaluate()
-    (ROOT/"reliability-v3.json").write_text(json.dumps(report,indent=2)+"\n",encoding="utf8")
+    (ROOT/("reliability-v"+VERIFIER_VERSION.split("-")[-1]+".json")).write_text(json.dumps(report,indent=2)+"\n",encoding="utf8")
     print(report["challenge"]["metrics"]["counts"])

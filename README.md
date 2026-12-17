@@ -6,13 +6,17 @@ EvidenceGuard is an independent research prototype for evidence-first applicatio
 
 | Check | Measured result | Scope |
 |---|---|---|
-| [Ranking](evaluation/scale.json) | 0.850 technical vs 0.277 eligible NDCG@5 | 20 reserved jobs and 100 profiles within a 300 × 60 synthetic benchmark |
+| [Constraint review](evaluation/context-ranking.json) | Eligible NDCG@5 rose from 0.277 to 0.880 with explicit conflict ordering and 0.909 with context and rules | Exploratory rerun of 20 synthetic jobs × 100 profiles. Evaluation and ordering use overlapping conditions. |
+| [Raw semantic retrieval](evaluation/context-ranking.json) | 0.099 contextual vs 0.150 skill-only and 0.300 TF-IDF technical NDCG@5 | Raw embeddings still underperformed. The gains above rely on explicit rules. |
 | [Scanned PDFs](evaluation/scan-tesseract.json) | 27 → 32 of 36 exact facts | Three synthetic résumés across four layouts each |
-| [Rewrite verification](evaluation/reliability-v3.json) | 13 → 5 → 0 misses, zero unsafe approvals across 22 unsupported drafts | Previously inspected regression cases. Rules v3 flagged 6 of 8 additional unsupported challenges. |
+| [Rewrite verification](evaluation/verifier-stress-4.json) | Rules v4 flagged 8/8 earlier challenges and 48/48 unsupported template variations | Inspected regression cases. Three development misses remain. Six supported variations required review. |
+| [Image OCR](evaluation/image-ocr.json) | 15/16 normalized lines | Four versions of one synthetic example |
+
+[Latest methods, classifier results and limitations](docs/CONTEXT_REVIEW.md) · [Recruiter view](screenshots/constraint-review.png)
 
 The ranking experiment uses provisional scenario grades. A high technical score can coexist with poor eligibility alignment. [Methods, negative results and remaining risks](docs/VALIDATION.md) · [Validation screenshot](screenshots/validation.png) · [Historical verifier study](docs/RELIABILITY_EVALUATION.md)
 
-**Live Gemini pilot.** Three of ten synthetic cases returned validated replies, including one correctly flagged contradiction. The other seven requests returned HTTP 503 or timed out. [Case results and limitations](docs/GEMINI_PILOT.md)
+**Live Gemini pilot.** Three of ten synthetic cases returned validated replies, including one correctly flagged contradiction. The other seven requests returned HTTP 503 or timed out. A later [bounded recheck](evaluation/provider-recheck.json) stopped after two timeouts. [Case results and limitations](docs/GEMINI_PILOT.md)
 
 ## Shared recruitment engine
 
@@ -20,7 +24,7 @@ The ranking experiment uses provisional scenario grades. A high technical score 
 
 ## Recruiter demo
 
-Start the app and open [Recruiter Studio](http://127.0.0.1:8765/recruiter). Load the synthetic example, compare TF-IDF with evidence-aware ranking, then open the AWS requirement to see the source. Try the qualification alternative and inspect the FastAPI example in EvidenceGraph. Code signals leave résumé review flags intact.
+Start the app and open [Recruiter Studio](http://127.0.0.1:8765/recruiter). Load the synthetic example, compare TF-IDF with evidence-aware ranking, then open the AWS requirement to see the source. Optionally add a responsibilities paragraph for local MiniLM. Open **Review job constraints** to compare confirmed conditions and move explicit conflicts last. Try the qualification alternative and inspect the FastAPI example in EvidenceGraph. Code signals leave résumé review flags intact.
 
 - [Overview](http://127.0.0.1:8765/overview) introduces the workflow and its measured limitations.
 - [Candidate Studio](http://127.0.0.1:8765/#opportunities) compares your evidence with three example roles or 60 synthetic BeyondMatch roles. Answer or skip work mode, city and company stage questions.
@@ -56,7 +60,7 @@ Optional feedback is saved in `feedback.sqlite3`, configurable with `EVIDENCEGUA
 
 ## Optional modules
 
-[Set up local OCR, access controls and feedback retention](docs/VALIDATION.md#local-controls). Scanned PDFs require the optional OCR dependencies. The core app and published benchmarks require no Gemini calls.
+[Set up local OCR, access controls and feedback retention](docs/VALIDATION.md#local-controls). Scanned PDFs require the optional OCR dependencies. The core app and offline benchmarks require no Gemini calls. With OCR enabled, Candidate and Recruiter Studios also accept JPG and PNG résumés.
 
 ## Reproduce
 

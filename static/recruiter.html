@@ -16,6 +16,20 @@
       <p>Use synthetic or explicitly consented résumés. The comparison runs locally and requires human review.</p>
       <label for="role">Job requirements</label>
       <textarea id="role" rows="5" required maxlength="12000" placeholder="Required:&#10;AWS&#10;Preferred:&#10;Python"></textarea>
+      <label for="context">Role responsibilities for semantic search (optional)</label>
+      <textarea id="context" maxlength="2000" rows="2" placeholder="Describe the work, e.g. automate release checks and investigate flaky browser tests."></textarea>
+      <details id="constraints">
+        <summary>Review job constraints</summary>
+        <p>Use only confirmed, job-related conditions. Use the same pay period and currency for everyone. Leave unclear fields blank. Qualifications are reviewed separately.</p>
+        <div class="measure-grid">
+          <label>Required professional years<input id="years" type="number" step="any" min="0" max="100"></label>
+          <label>Maximum pay<input id="budget" type="number" min="0" step="any"></label>
+          <label>Work mode<input id="work-mode" maxlength="60" placeholder="On-site"></label>
+          <label>Location<input id="city" maxlength="60"></label>
+          <label>Company stage<input id="company-stage" maxlength="60"></label>
+        </div>
+        <label class="check"><input id="prioritize" type="checkbox"> Show explicit conflicts last. Keep all candidates visible.</label>
+      </details>
       <details id="equivalence">
         <summary>Compare equivalent qualifications</summary>
         <p>Enter a separate scenario for human review. Exact matches ignore case. This leaves résumé scores and review flags intact.</p>

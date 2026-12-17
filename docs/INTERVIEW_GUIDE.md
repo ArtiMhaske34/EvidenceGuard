@@ -48,3 +48,9 @@ Think through one score. With retrieval .40, evidence .80 and an evidence share 
 **What went wrong when you scaled up?** Many profiles listed tools outside their project descriptions. The first evaluation also rewarded arbitrary ID order when scores tied. Averaging tied gains and testing a separate, explicitly synthetic project variant made both weaknesses visible. I would next ask independent reviewers to grade real, consented examples.
 
 **Can you trust a zero-miss verifier?** I can only claim that result for previously inspected regression cases. On the additional challenges, two unsupported drafts still needed human review. I would show those cases during an interview. See [the full validation report](VALIDATION.md).
+
+**Why did eligibility improve so much?** The benchmark computes eligibility from explicit constraints. Sorting known conflicts last uses overlapping information, so a large improvement is expected. The 0.909 result is diagnostic. I would need independent judgments to establish practical value.
+
+**Did MiniLM beat TF-IDF?** Raw contextual MiniLM reached only 0.099 against 0.300 for TF-IDF on technical relevance. Tool lists and descriptions of other people’s work confused the encoder. Rules and evidence helped on these synthetic cases. I would test novel phrasing before claiming generalization.
+
+**Why leave the classifier offline?** Its ordering was promising but it missed 390 of 700 positives at a 0.5 threshold. Ranking and classification answer different questions. See [component measurements](CONTEXT_REVIEW.md).

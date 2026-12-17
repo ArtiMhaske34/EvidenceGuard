@@ -87,8 +87,16 @@ def extract(filename, data, *, ocr=None):
     if not data or len(data) > MAX_FILE:
         raise ValueError("Upload a nonempty file of at most 4 MB.")
     warnings = []
-    if suffix == "pdf" and data.startswith(b"%PDF-"):
-        rows, original = pdf_rows(data, warnings, os.getenv('EVIDENCEGUARD_OCR') == '1' if ocr is None else ocr)
+    enabled = os.getenv("EVIDENCEGUARD_OCR") == "1" if ocr is None else ocr
+    if suffix in {"jpg","jpeg","png"}:
+        if not enabled:
+            raise ValueError("Image uploads require local OCR. Enable it or paste reviewed text.")
+        from scan_reader import read_image
+        rows = read_image(data)
+        original = "\n".join(line for line, _, _ in rows)
+        warnings.append("OCR image. Check every line against the original before confirming.")
+    elif suffix == "pdf" and data.startswith(b"%PDF-"):
+        rows, original = pdf_rows(data, warnings, enabled)
     elif suffix == "docx" and data.startswith(b"PK\x03\x04"):
         rows = docx_rows(data, warnings)
         original = "\n".join(line for line, _, _ in rows)

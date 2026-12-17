@@ -8,7 +8,7 @@ let review;
 let correction = "unreviewed";
 const session = localStorage.evidenceguardSession ||= crypto.randomUUID();
 const documents = {
-  resume: {revision: 0, input: "file", message: "extraction", limit: ".pdf,.docx"},
+  resume: {revision: 0, input: "file", message: "extraction", limit: ".pdf,.docx,.jpg,.jpeg,.png"},
   job: {revision: 0, input: "job-file", message: "job-extraction", limit: ".pdf,.docx,.txt"},
 };
 
@@ -88,7 +88,7 @@ function resetOpportunities() {
   el("opportunity-status").textContent = "";
 }
 
-for (const id of ["catalog", ...preferenceFields]) el(id).onchange = resetOpportunities;
+for (const id of ["catalog", "question-order", ...preferenceFields]) el(id).onchange = resetOpportunities;
 el("find-opportunities").addEventListener("click", async (event) => {
   const button = event.currentTarget;
   const status = el("opportunity-status");
@@ -108,7 +108,7 @@ el("find-opportunities").addEventListener("click", async (event) => {
     const next = el("next-preference");
     next.replaceChildren();
     const report = await api("/api/opportunities", { resume, confirmed, extraction_token,
-      ...prefs, expanded: el("catalog").value === "expanded", skipped: [...skipped] });
+      ...prefs, strategy: el("question-order").value, expanded: el("catalog").value === "expanded", skipped: [...skipped] });
     if (generation !== current || version !== opportunityVersion) return;
     const {field, options} = report.question;
     if (field) {
@@ -253,7 +253,7 @@ el("sample").onclick = () => {
 
 el("clear").onclick = () => {
   el("inputs").reset();
-  for (const id of ["catalog", ...preferenceFields]) el(id).selectedIndex = 0;
+  for (const id of ["catalog", "question-order", ...preferenceFields]) el(id).selectedIndex = 0;
   el("resume-preview").open = false;
   el("job-preview").open = false;
   for (const kind of Object.keys(documents)) clearDocument(kind);

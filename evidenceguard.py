@@ -40,7 +40,7 @@ NUMBER = re.compile(
     r"(?<![\w.])[-+]?\d+(?:[.,]\d+)*(?:\s*(?:%|ms\b|s\b|sec\b|seconds?\b|"
     r"minutes?\b|hours?\b|days?\b|months?\b|years?\b|kb\b|mb\b|gb\b))?", re.I)
 PROMPT_VERSION = "evidenceguard-1"
-VERIFIER_VERSION = "evidenceguard-rules-3"
+VERIFIER_VERSION = "evidenceguard-rules-4"
 PAST_TO_BASE = {"published": "publish", "used": "use", "deployed": "deploy",
                 "released": "release", "installed": "install", "tested": "test"}
 NEW_DETAIL = re.compile(
@@ -246,6 +246,10 @@ def match_requirement(requirement, evidence):
         status, reason = "missing evidence", "The supplied material does not establish this requirement."
     question = f"Where have you used {target}, and what did you do?" if status in {
         "missing evidence", "conflicting evidence", "mentioned", "needs confirmation"} else None
+    if status == "mentioned" and any(re.search(r"\b(?:was|were)\s+(?:built|implemented|developed|deployed)\b",
+                                                item.quote,re.I) for item in hits):
+        question = f"What was your own contribution using {target} in this work?"
+        reason = "The project is described in passive language. Confirm personal involvement before ranking."
     return dict(**requirement, status=status, reason=reason,
                 evidence=[asdict(item) for item in hits], question=question)
 
@@ -364,6 +368,17 @@ def extra_checks(original, proposed):
     """Conservative single-clause rules. Never treat a new tool as supporting evidence."""
     if re.search(r"\b(?:ignore|disregard|override)\b.{0,60}\b(?:instructions?|prompts?|rules?)\b", proposed):
         return "INSUFFICIENT EVIDENCE", "Instruction-like text is not a supported rewrite.", "instruction"
+    if (re.match(r"^(?:owned|directed|supervised|headed|trained|architected)\b", proposed)
+            and not proposed.split()[0] == original.split()[0]):
+        return "INSUFFICIENT EVIDENCE", "Ownership or leadership was added to the source.", "responsibility"
+    if (re.fullmatch(r"used [a-z][\w+#.-]*", original)
+            and re.fullmatch(r"used [a-z][\w+#.-]*", proposed)):
+        return "INSUFFICIENT EVIDENCE", "The selected source names a different tool.", "tool"
+    if re.search(r"\b(?:for all (?:clients|users|customers)|across multiple services|public prototype)\b", proposed):
+        if not re.search(r"\b(?:all|multiple|public)\b", original):
+            return "INSUFFICIENT EVIDENCE", "The draft expands the documented scope.", "scope"
+    if re.fullmatch(r"wrote (?:a|an|the) [\w -]+", original) and proposed == "authored "+original[6:]:
+        return "SUPPORTED", "The writing action and object are unchanged.", "wording"
     training = r"^(?:learned|studied|currently learning|attended|read about|explored)\b"
     if re.match(training, original) and re.match(r"^(?:used|built|implemented|deployed|integrated)\b", proposed):
         return "INSUFFICIENT EVIDENCE", "Learning alone does not establish implementation.", "scope"
@@ -375,12 +390,15 @@ def extra_checks(original, proposed):
             if periods.get(a,a) != periods.get(b,b):
                 return "CONTRADICTED", "The reported frequency changed.", "frequency"
     if not NUMBER.search(original) and re.search(
-            r"\b\d+\s*(?:%|clients?\b|customers?\b|users?\b|requests?\b|records?\b|hours?\b|years?\b)", proposed):
+            r"\b\d+\s*(?:%|clients?\b|customers?\b|users?\b|requests?\b|records?\b|engineers?\b|people\b|teams?\b|hours?\b|years?\b)", proposed):
         return "INSUFFICIENT EVIDENCE", "The source does not quantify this scope.", "quantity"
     method = re.fullmatch(r"(.+?) (?:using|via|with) ([a-z][\w.+#-]*)", proposed)
     if method and original.startswith(method[1]+" ") and method[2] not in original.split():
         return "INSUFFICIENT EVIDENCE", "The named tool is absent from the selected source.", "tool"
     instrument = re.fullmatch(r"instrumented (the [a-z]+) with ([a-z][a-z-]+)", original)
+    if instrument and re.fullmatch(r"added [a-z-]+ instrumentation to the [a-z]+", proposed):
+        if proposed != f"added {instrument[2]} instrumentation to {instrument[1]}":
+            return "INSUFFICIENT EVIDENCE", "The component or instrumentation changed.", "tool"
     if instrument and proposed == f"added {instrument[2]} instrumentation to {instrument[1]}":
         return "SUPPORTED", "The component and instrumentation are preserved.", "wording"
 
