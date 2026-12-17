@@ -11,6 +11,7 @@
 - [Architecture](UNIFIED_ARCHITECTURE.md) and [portfolio diagram](evidenceguard-architecture.svg)
 - [Candidate Studio screenshot](../screenshots/candidate-desktop.png)
 - [Recruiter Studio screenshot](../screenshots/recruiter-studio.png)
+- [EvidenceGraph and qualification example](../screenshots/evidencegraph.png)
 - [Engineering Lab screenshot](../screenshots/engineering-lab-desktop.png)
 
 ## Two-minute demo

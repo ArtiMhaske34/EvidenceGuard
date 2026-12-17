@@ -5,7 +5,7 @@ from itertools import product
 from math import log2
 from statistics import mean
 
-from core.intelligence import FIELDS, opportunity_relevance, recommendations
+from .intelligence import FIELDS, opportunity_relevance, recommendations
 
 
 def answer_choices(jobs):

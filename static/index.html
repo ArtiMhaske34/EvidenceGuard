@@ -8,7 +8,7 @@
   <script src="/static/app.js" defer></script>
 </head>
 <body>
-  <header><a class="brand" href="/">evidenceguard<span>.</span></a><nav aria-label="Primary"><a class="current-page" aria-current="page" href="#inputs">Candidate workspace</a><a href="/lab">Engineering Lab</a><a href="/static/project-guide.html">Documentation ↗</a><a href="/recruiter">Recruiter Studio</a></nav></header>
+  <header><a class="brand" href="/">evidenceguard<span>.</span></a><nav aria-label="Primary"><a href="/overview">Overview</a><a class="current-page" aria-current="page" href="#inputs">Candidate workspace</a><a href="/lab">Engineering Lab</a><a href="/static/project-guide.html">Documentation ↗</a><a href="/recruiter">Recruiter Studio</a></nav></header>
   <main class="candidate">
     <section class="intro hero candidate-hero">
       <div>
@@ -108,8 +108,17 @@
     <footer><a href="/lab">Explore the Engineering Lab ↗</a><button class="secondary" id="delete">Delete my saved feedback</button></footer>
   <section class="panel" id="opportunities">
   <h2>Explore synthetic opportunities</h2>
-  <p>Compare the evidence in your current résumé and clarifications against three sample roles.</p>
+  <p>Compare the evidence in your current résumé and clarifications against synthetic roles.</p>
+  <label for="catalog">Role catalog</label>
+  <select id="catalog"><option value="samples">3 introductory roles</option><option value="expanded">60 BeyondMatch roles</option></select>
+  <p>Opportunity DNA combines documented skills and preferences. Salary, tenure and degree eligibility need separate review.</p>
+  <div class="measure-grid" id="preferences">
+    <label>Work mode<select id="mode"><option value="">Any</option><option>Remote</option><option>Hybrid</option><option>On-site</option></select></label>
+    <label>Location<select id="location"><option value="">Any</option><option>Pune</option><option>Mumbai</option><option>Bengaluru</option></select></label>
+    <label>Company stage<select id="stage"><option value="">Any</option><option>Startup</option><option>Enterprise</option><option>Scale-up</option></select></label>
+  </div>
   <button type="button" id="find-opportunities">Find sample matches</button>
+  <div id="next-preference" aria-live="polite"></div>
   <p id="opportunity-status" role="status"></p>
   <div id="opportunity-results"></div>
 </section>

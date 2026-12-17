@@ -36,3 +36,9 @@ Think through one score. With retrieval .40, evidence .80 and an evidence share 
 **What would you test at scale?** Recruiter agreement, rank stability across layout changes, latency with realistic volumes, and whether free text or stated requirements introduce unfair proxies.
 
 **What should I demo?** Load the recruiter sample, compare TF-IDF with evidence-aware ranking and open AWS evidence for each profile. In Candidate Studio, verify a rewrite that adds an unsupported tool. Finish with the Lab and explain which outcomes came from controlled cases.
+
+**Did the adaptive questions help?** In the 60-role Candidate Studio replay, asking all three questions was just as efficient as adapting their order. The earlier 91-profile experiment saved about 0.055 questions on average and slightly reduced exact top-five agreement. I would measure effort and satisfaction in a participant study before claiming a benefit.
+
+**Why keep code out of the résumé score?** A reviewer can inspect a FastAPI route and the matching source lines. I cannot tell who wrote it or whether it runs from that snippet. The graph shows the signal without changing what the résumé actually documents.
+
+**How do I show equivalence?** Load the recruiter example. Candidate B reports Information Technology. Compare the original Computer Science requirement with the alternative, then remove the alternative and rerun. The scenario changes while technical scores and open questions stay the same.

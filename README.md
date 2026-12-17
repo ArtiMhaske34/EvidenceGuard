@@ -6,15 +6,21 @@ EvidenceGuard is an independent research prototype for evidence-first applicatio
 
 **Live Gemini pilot.** Three of ten synthetic cases returned validated replies, including one correctly flagged contradiction. The other seven requests returned HTTP 503 or timed out. [Case results and limitations](docs/GEMINI_PILOT.md)
 
-## Related project
+## Shared recruitment engine
 
-[BeyondMatch](beyondmatch/README.md) is a companion Streamlit prototype for recruitment matching, evidence review, and adaptive onboarding. Its [benchmark report](beyondmatch/docs/local_improvements.md) summarizes the synthetic evaluation and local setup.
+[BeyondMatch](beyondmatch/README.md) supplies retrieval, qualification, preference, onboarding and static evidence checks to the FastAPI workspaces. The standalone Streamlit research app remains available. Its [benchmark report](beyondmatch/docs/local_improvements.md) summarizes the synthetic evaluation and local setup.
 
 ## Recruiter demo
 
-Start the app and open [Recruiter Studio](http://127.0.0.1:8765/recruiter). Load the synthetic example, compare TF-IDF with evidence-aware ranking, then open the AWS requirement to see the source. Candidate Studio also recommends three synthetic sample roles using the candidate's current evidence and clarifications. The Engineering Lab links to the integrated ranking experiment.
+Start the app and open [Recruiter Studio](http://127.0.0.1:8765/recruiter). Load the synthetic example, compare TF-IDF with evidence-aware ranking, then open the AWS requirement to see the source. Try the qualification alternative and inspect the FastAPI example in EvidenceGraph. Code signals leave résumé review flags intact.
 
-[Recruiter Studio screenshot](screenshots/recruiter-studio.png)
+- [Overview](http://127.0.0.1:8765/overview) introduces the workflow and its measured limitations.
+- [Candidate Studio](http://127.0.0.1:8765/#opportunities) compares your evidence with three example roles or 60 synthetic BeyondMatch roles. Answer or skip work mode, city and company stage questions.
+- [Engineering Lab](http://127.0.0.1:8765/lab) compares seven retrieval pipelines, separates technical and eligible relevance, and shows individual rankings and downloadable results.
+
+**Does adaptive questioning save questions?** In the [integrated replay](evaluation/workflow.json), both adaptive and fixed order asked all three questions across 108 scenarios. The [earlier BeyondMatch replay](beyondmatch/docs/local_improvements.md) used different profiles and a different ranking function.
+
+[Recruiter Studio screenshot](screenshots/recruiter-studio.png) · [EvidenceGraph example](screenshots/evidencegraph.png)
 
 **Integrated ranking experiment.** Across four controlled, author-labelled cases, the evidence-aware ONNX run achieved **0.927 mean NDCG@3** versus **0.567** for hybrid retrieval. It ranked the strongest documented candidate first in **3 of 4** cases. This small study measures behavior on designed evidence contrasts. [Measured results](evaluation/unified-ranking-onnx.json) · [System architecture and limitations](docs/UNIFIED_ARCHITECTURE.md)
 

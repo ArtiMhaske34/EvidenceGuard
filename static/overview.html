@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>EvidenceGuard · Overview</title>
+  <link rel="stylesheet" href="/static/style.css">
+
+</head>
+<body>
+  <header><a class="brand" href="/">evidenceguard<span>.</span></a><nav aria-label="Primary"><a aria-current="page" class="current-page" href="/overview">Overview</a><a href="/">Candidate Studio</a><a href="/recruiter">Recruiter Studio</a><a href="/lab">Engineering Lab</a></nav></header>
+  <main>
+    <section class="hero">
+      <div><h1>What supports a skill claim?</h1>
+        <p>Listing AWS, learning it and deploying a project with it can look alike to a keyword search. EvidenceGuard shows the source behind each match.</p>
+        <a class="button" href="/recruiter">Try the recruiter example →</a>
+      </div>
+      <ol><li>Extract a résumé and preserve its sources.</li><li>Match each requirement to the candidate’s words.</li><li>Compare retrieval methods and review uncertainty.</li></ol>
+    </section>
+    <div class="columns">
+      <section class="panel"><h2>Candidate Studio</h2><p>Clarify a gap or check a proposed rewrite before using it.</p><a href="/">Review a résumé</a> · <a href="/#opportunities">Explore 60 synthetic roles</a></section>
+      <section class="panel"><h2>Recruiter Studio</h2><p>Compare candidates, inspect code signals and test an alternative qualification.</p><a href="/recruiter">Open EvidenceGraph in a comparison</a></section>
+    </div>
+    <section class="panel"><h2>What the experiments show</h2>
+      <p>On 22 unsupported synthetic claims, detection misses fell from 13 to 5. Neither version approved an unsupported claim in that set.</p>
+      <p>On four author-labelled ranking cases, evidence-aware retrieval scored 0.927 mean NDCG@3 against 0.567 for hybrid retrieval with local MiniLM.</p>
+      <p>These controlled examples cannot establish hiring accuracy. Human review is required.</p>
+      <a href="/lab">Explore the Engineering Lab →</a>
+    </section>
+  </main>
+</body>
+</html>

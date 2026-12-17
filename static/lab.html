@@ -8,13 +8,18 @@
   <script src="/static/lab.js" defer></script>
 </head>
 <body>
-  <header><a class="brand" href="/">evidenceguard<span>.</span></a><nav aria-label="Primary"><a href="/">Candidate workspace</a><a aria-current="page" class="current-page" href="/lab">Engineering Lab</a><a href="/developer">Feedback</a><a href="/recruiter">Recruiter Studio</a></nav></header>
+  <header><a class="brand" href="/">evidenceguard<span>.</span></a><nav aria-label="Primary"><a href="/overview">Overview</a><a href="/">Candidate workspace</a><a aria-current="page" class="current-page" href="/lab">Engineering Lab</a><a href="/developer">Feedback</a><a href="/recruiter">Recruiter Studio</a></nav></header>
   <main>
     <div class="intro lab-intro">
       <div><h1>Engineering Lab</h1><p>Compare methods on the same synthetic cases, then inspect the evidence behind each result.</p></div>
       <a id="export" class="secondary button" href="/api/lab/results" download="evidenceguard-lab.json" hidden>Export results</a>
     </div>
-    <p><a href="/api/recruiter/experiment">Evidence-aware ranking experiment · JSON</a></p>
+    <details class="panel" id="recruitment-lab">
+      <summary>Recruitment research · ranking, eligibility and adaptive questions</summary>
+      <p>These experiments use synthetic profiles. The labels are provisional. The catalog benchmark and the four controlled résumé cases use different data and scoring methods.</p>
+      <p><a href="/api/recruiter/experiment" download="offline.json">Offline ranking</a> · <a href="/api/lab/recruitment/onnx" download="onnx.json">MiniLM ranking</a> · <a href="/api/lab/recruitment/catalog" download="catalog.json">BeyondMatch benchmark</a> · <a href="/api/lab/recruitment/workflow" download="workflow.json">Integrated workflow</a></p>
+      <div id="recruitment-data" aria-live="polite"></div>
+    </details>
     <p id="lab-status" role="status">Loading results…</p>
     <div id="lab-workspace" hidden>
       <nav class="lab-nav" aria-label="Lab sections"><a href="#overview">Overview</a><a href="#experiments">Experiments</a><a href="#explorer">Case Explorer</a><a href="#discoveries">Discoveries</a><a href="#datasets">Datasets &amp; versions</a><a href="#experiments" data-experiment="routing">Model Routing</a><a href="#experiments" data-experiment="forms-heldout">Form Intelligence</a><a href="#reports">Reports</a></nav>

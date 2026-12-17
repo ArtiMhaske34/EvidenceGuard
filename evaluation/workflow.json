@@ -1,0 +1,8127 @@
+{
+  "note": "Four synthetic résumés × 27 answer combinations. Agreement compares the displayed top three with all answers supplied. These scenarios are correlated and measure ranking stability, not user satisfaction.",
+  "strategies": [
+    {
+      "strategy": "adaptive",
+      "cases": 108,
+      "mean_questions": 3,
+      "agreement": 1
+    },
+    {
+      "strategy": "fixed",
+      "cases": 108,
+      "mean_questions": 3,
+      "agreement": 1
+    },
+    {
+      "strategy": "all",
+      "cases": 108,
+      "mean_questions": 3,
+      "agreement": 1
+    }
+  ],
+  "unique_calls": 428,
+  "mean_engine_ms": 35.50515397194508,
+  "cases": [
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ060",
+        "BJ015",
+        "BJ011"
+      ],
+      "predicted": [
+        "BJ060",
+        "BJ015",
+        "BJ011"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ060",
+        "BJ015",
+        "BJ011"
+      ],
+      "predicted": [
+        "BJ060",
+        "BJ015",
+        "BJ011"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ060",
+        "BJ015",
+        "BJ011"
+      ],
+      "predicted": [
+        "BJ060",
+        "BJ015",
+        "BJ011"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ002",
+        "BJ008",
+        "BJ028"
+      ],
+      "predicted": [
+        "BJ002",
+        "BJ008",
+        "BJ028"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ002",
+        "BJ008",
+        "BJ028"
+      ],
+      "predicted": [
+        "BJ002",
+        "BJ008",
+        "BJ028"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ002",
+        "BJ008",
+        "BJ028"
+      ],
+      "predicted": [
+        "BJ002",
+        "BJ008",
+        "BJ028"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ045",
+        "BJ006",
+        "BJ020"
+      ],
+      "predicted": [
+        "BJ045",
+        "BJ006",
+        "BJ020"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ045",
+        "BJ006",
+        "BJ020"
+      ],
+      "predicted": [
+        "BJ045",
+        "BJ006",
+        "BJ020"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ045",
+        "BJ006",
+        "BJ020"
+      ],
+      "predicted": [
+        "BJ045",
+        "BJ006",
+        "BJ020"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ035",
+        "BJ056",
+        "BJ057"
+      ],
+      "predicted": [
+        "BJ035",
+        "BJ056",
+        "BJ057"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ035",
+        "BJ056",
+        "BJ057"
+      ],
+      "predicted": [
+        "BJ035",
+        "BJ056",
+        "BJ057"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ035",
+        "BJ056",
+        "BJ057"
+      ],
+      "predicted": [
+        "BJ035",
+        "BJ056",
+        "BJ057"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ056",
+        "BJ025",
+        "BJ047"
+      ],
+      "predicted": [
+        "BJ056",
+        "BJ025",
+        "BJ047"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ056",
+        "BJ025",
+        "BJ047"
+      ],
+      "predicted": [
+        "BJ056",
+        "BJ025",
+        "BJ047"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ056",
+        "BJ025",
+        "BJ047"
+      ],
+      "predicted": [
+        "BJ056",
+        "BJ025",
+        "BJ047"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ005",
+        "BJ056",
+        "BJ026"
+      ],
+      "predicted": [
+        "BJ005",
+        "BJ056",
+        "BJ026"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ005",
+        "BJ056",
+        "BJ026"
+      ],
+      "predicted": [
+        "BJ005",
+        "BJ056",
+        "BJ026"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ005",
+        "BJ056",
+        "BJ026"
+      ],
+      "predicted": [
+        "BJ005",
+        "BJ056",
+        "BJ026"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ057",
+        "BJ059",
+        "BJ060"
+      ],
+      "predicted": [
+        "BJ057",
+        "BJ059",
+        "BJ060"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ057",
+        "BJ059",
+        "BJ060"
+      ],
+      "predicted": [
+        "BJ057",
+        "BJ059",
+        "BJ060"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ057",
+        "BJ059",
+        "BJ060"
+      ],
+      "predicted": [
+        "BJ057",
+        "BJ059",
+        "BJ060"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ056",
+        "BJ057",
+        "BJ034"
+      ],
+      "predicted": [
+        "BJ056",
+        "BJ057",
+        "BJ034"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ056",
+        "BJ057",
+        "BJ034"
+      ],
+      "predicted": [
+        "BJ056",
+        "BJ057",
+        "BJ034"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ056",
+        "BJ057",
+        "BJ034"
+      ],
+      "predicted": [
+        "BJ056",
+        "BJ057",
+        "BJ034"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ048",
+        "BJ007",
+        "BJ057"
+      ],
+      "predicted": [
+        "BJ048",
+        "BJ007",
+        "BJ057"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ048",
+        "BJ007",
+        "BJ057"
+      ],
+      "predicted": [
+        "BJ048",
+        "BJ007",
+        "BJ057"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ048",
+        "BJ007",
+        "BJ057"
+      ],
+      "predicted": [
+        "BJ048",
+        "BJ007",
+        "BJ057"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ010",
+        "BJ054"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ010",
+        "BJ054"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ010",
+        "BJ054"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ010",
+        "BJ054"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ010",
+        "BJ054"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ010",
+        "BJ054"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ053",
+        "BJ002",
+        "BJ008"
+      ],
+      "predicted": [
+        "BJ053",
+        "BJ002",
+        "BJ008"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ053",
+        "BJ002",
+        "BJ008"
+      ],
+      "predicted": [
+        "BJ053",
+        "BJ002",
+        "BJ008"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ053",
+        "BJ002",
+        "BJ008"
+      ],
+      "predicted": [
+        "BJ053",
+        "BJ002",
+        "BJ008"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ032",
+        "BJ052",
+        "BJ058"
+      ],
+      "predicted": [
+        "BJ032",
+        "BJ052",
+        "BJ058"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ032",
+        "BJ052",
+        "BJ058"
+      ],
+      "predicted": [
+        "BJ032",
+        "BJ052",
+        "BJ058"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ032",
+        "BJ052",
+        "BJ058"
+      ],
+      "predicted": [
+        "BJ032",
+        "BJ052",
+        "BJ058"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ042",
+        "BJ053",
+        "BJ012"
+      ],
+      "predicted": [
+        "BJ042",
+        "BJ053",
+        "BJ012"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ042",
+        "BJ053",
+        "BJ012"
+      ],
+      "predicted": [
+        "BJ042",
+        "BJ053",
+        "BJ012"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ042",
+        "BJ053",
+        "BJ012"
+      ],
+      "predicted": [
+        "BJ042",
+        "BJ053",
+        "BJ012"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ053",
+        "BJ022",
+        "BJ003"
+      ],
+      "predicted": [
+        "BJ053",
+        "BJ022",
+        "BJ003"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ053",
+        "BJ022",
+        "BJ003"
+      ],
+      "predicted": [
+        "BJ053",
+        "BJ022",
+        "BJ003"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ053",
+        "BJ022",
+        "BJ003"
+      ],
+      "predicted": [
+        "BJ053",
+        "BJ022",
+        "BJ003"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ004",
+        "BJ014",
+        "BJ053"
+      ],
+      "predicted": [
+        "BJ004",
+        "BJ014",
+        "BJ053"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ004",
+        "BJ014",
+        "BJ053"
+      ],
+      "predicted": [
+        "BJ004",
+        "BJ014",
+        "BJ053"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ004",
+        "BJ014",
+        "BJ053"
+      ],
+      "predicted": [
+        "BJ004",
+        "BJ014",
+        "BJ053"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ012",
+        "BJ057",
+        "BJ059"
+      ],
+      "predicted": [
+        "BJ012",
+        "BJ057",
+        "BJ059"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ012",
+        "BJ057",
+        "BJ059"
+      ],
+      "predicted": [
+        "BJ012",
+        "BJ057",
+        "BJ059"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ012",
+        "BJ057",
+        "BJ059"
+      ],
+      "predicted": [
+        "BJ012",
+        "BJ057",
+        "BJ059"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ009",
+        "BJ019",
+        "BJ053"
+      ],
+      "predicted": [
+        "BJ009",
+        "BJ019",
+        "BJ053"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ009",
+        "BJ019",
+        "BJ053"
+      ],
+      "predicted": [
+        "BJ009",
+        "BJ019",
+        "BJ053"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ009",
+        "BJ019",
+        "BJ053"
+      ],
+      "predicted": [
+        "BJ009",
+        "BJ019",
+        "BJ053"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ018",
+        "BJ012",
+        "BJ032"
+      ],
+      "predicted": [
+        "BJ018",
+        "BJ012",
+        "BJ032"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ018",
+        "BJ012",
+        "BJ032"
+      ],
+      "predicted": [
+        "BJ018",
+        "BJ012",
+        "BJ032"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ018",
+        "BJ012",
+        "BJ032"
+      ],
+      "predicted": [
+        "BJ018",
+        "BJ012",
+        "BJ032"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ054",
+        "BJ049",
+        "BJ059"
+      ],
+      "predicted": [
+        "BJ054",
+        "BJ049",
+        "BJ059"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ054",
+        "BJ049",
+        "BJ059"
+      ],
+      "predicted": [
+        "BJ054",
+        "BJ049",
+        "BJ059"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ054",
+        "BJ049",
+        "BJ059"
+      ],
+      "predicted": [
+        "BJ054",
+        "BJ049",
+        "BJ059"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ041",
+        "BJ043",
+        "BJ051"
+      ],
+      "predicted": [
+        "BJ041",
+        "BJ043",
+        "BJ051"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ041",
+        "BJ043",
+        "BJ051"
+      ],
+      "predicted": [
+        "BJ041",
+        "BJ043",
+        "BJ051"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ041",
+        "BJ043",
+        "BJ051"
+      ],
+      "predicted": [
+        "BJ041",
+        "BJ043",
+        "BJ051"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ054",
+        "BJ032",
+        "BJ045"
+      ],
+      "predicted": [
+        "BJ054",
+        "BJ032",
+        "BJ045"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ054",
+        "BJ032",
+        "BJ045"
+      ],
+      "predicted": [
+        "BJ054",
+        "BJ032",
+        "BJ045"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ054",
+        "BJ032",
+        "BJ045"
+      ],
+      "predicted": [
+        "BJ054",
+        "BJ032",
+        "BJ045"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ051",
+        "BJ054",
+        "BJ059"
+      ],
+      "predicted": [
+        "BJ051",
+        "BJ054",
+        "BJ059"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ051",
+        "BJ054",
+        "BJ059"
+      ],
+      "predicted": [
+        "BJ051",
+        "BJ054",
+        "BJ059"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ051",
+        "BJ054",
+        "BJ059"
+      ],
+      "predicted": [
+        "BJ051",
+        "BJ054",
+        "BJ059"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ051",
+        "BJ013",
+        "BJ053"
+      ],
+      "predicted": [
+        "BJ051",
+        "BJ013",
+        "BJ053"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ051",
+        "BJ013",
+        "BJ053"
+      ],
+      "predicted": [
+        "BJ051",
+        "BJ013",
+        "BJ053"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ051",
+        "BJ013",
+        "BJ053"
+      ],
+      "predicted": [
+        "BJ051",
+        "BJ013",
+        "BJ053"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ050",
+        "BJ051",
+        "BJ005"
+      ],
+      "predicted": [
+        "BJ050",
+        "BJ051",
+        "BJ005"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ050",
+        "BJ051",
+        "BJ005"
+      ],
+      "predicted": [
+        "BJ050",
+        "BJ051",
+        "BJ005"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ050",
+        "BJ051",
+        "BJ005"
+      ],
+      "predicted": [
+        "BJ050",
+        "BJ051",
+        "BJ005"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ059",
+        "BJ016",
+        "BJ054"
+      ],
+      "predicted": [
+        "BJ059",
+        "BJ016",
+        "BJ054"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ059",
+        "BJ016",
+        "BJ054"
+      ],
+      "predicted": [
+        "BJ059",
+        "BJ016",
+        "BJ054"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ059",
+        "BJ016",
+        "BJ054"
+      ],
+      "predicted": [
+        "BJ059",
+        "BJ016",
+        "BJ054"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ051",
+        "BJ059",
+        "BJ055"
+      ],
+      "predicted": [
+        "BJ051",
+        "BJ059",
+        "BJ055"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ051",
+        "BJ059",
+        "BJ055"
+      ],
+      "predicted": [
+        "BJ051",
+        "BJ059",
+        "BJ055"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ051",
+        "BJ059",
+        "BJ055"
+      ],
+      "predicted": [
+        "BJ051",
+        "BJ059",
+        "BJ055"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ055",
+        "BJ059",
+        "BJ024"
+      ],
+      "predicted": [
+        "BJ055",
+        "BJ059",
+        "BJ024"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ055",
+        "BJ059",
+        "BJ024"
+      ],
+      "predicted": [
+        "BJ055",
+        "BJ059",
+        "BJ024"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "skills",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ055",
+        "BJ059",
+        "BJ024"
+      ],
+      "predicted": [
+        "BJ055",
+        "BJ059",
+        "BJ024"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "location",
+        "mode",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ006",
+        "BJ010"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ006",
+        "BJ010"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ006",
+        "BJ010"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ006",
+        "BJ010"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ006",
+        "BJ010"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ006",
+        "BJ010"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "location",
+        "mode",
+        "stage"
+      ],
+      "expected": [
+        "BJ006",
+        "BJ002",
+        "BJ008"
+      ],
+      "predicted": [
+        "BJ006",
+        "BJ002",
+        "BJ008"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ006",
+        "BJ002",
+        "BJ008"
+      ],
+      "predicted": [
+        "BJ006",
+        "BJ002",
+        "BJ008"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ006",
+        "BJ002",
+        "BJ008"
+      ],
+      "predicted": [
+        "BJ006",
+        "BJ002",
+        "BJ008"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "location",
+        "mode",
+        "stage"
+      ],
+      "expected": [
+        "BJ006",
+        "BJ007",
+        "BJ045"
+      ],
+      "predicted": [
+        "BJ006",
+        "BJ007",
+        "BJ045"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ006",
+        "BJ007",
+        "BJ045"
+      ],
+      "predicted": [
+        "BJ006",
+        "BJ007",
+        "BJ045"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ006",
+        "BJ007",
+        "BJ045"
+      ],
+      "predicted": [
+        "BJ006",
+        "BJ007",
+        "BJ045"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "location",
+        "stage",
+        "mode"
+      ],
+      "expected": [
+        "BJ035",
+        "BJ001",
+        "BJ003"
+      ],
+      "predicted": [
+        "BJ035",
+        "BJ001",
+        "BJ003"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ035",
+        "BJ001",
+        "BJ003"
+      ],
+      "predicted": [
+        "BJ035",
+        "BJ001",
+        "BJ003"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ035",
+        "BJ001",
+        "BJ003"
+      ],
+      "predicted": [
+        "BJ035",
+        "BJ001",
+        "BJ003"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "location",
+        "stage",
+        "mode"
+      ],
+      "expected": [
+        "BJ003",
+        "BJ025",
+        "BJ004"
+      ],
+      "predicted": [
+        "BJ003",
+        "BJ025",
+        "BJ004"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ003",
+        "BJ025",
+        "BJ004"
+      ],
+      "predicted": [
+        "BJ003",
+        "BJ025",
+        "BJ004"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ003",
+        "BJ025",
+        "BJ004"
+      ],
+      "predicted": [
+        "BJ003",
+        "BJ025",
+        "BJ004"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "location",
+        "stage",
+        "mode"
+      ],
+      "expected": [
+        "BJ004",
+        "BJ006",
+        "BJ007"
+      ],
+      "predicted": [
+        "BJ004",
+        "BJ006",
+        "BJ007"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ004",
+        "BJ006",
+        "BJ007"
+      ],
+      "predicted": [
+        "BJ004",
+        "BJ006",
+        "BJ007"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ004",
+        "BJ006",
+        "BJ007"
+      ],
+      "predicted": [
+        "BJ004",
+        "BJ006",
+        "BJ007"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "location",
+        "mode",
+        "stage"
+      ],
+      "expected": [
+        "BJ007",
+        "BJ001",
+        "BJ006"
+      ],
+      "predicted": [
+        "BJ007",
+        "BJ001",
+        "BJ006"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ007",
+        "BJ001",
+        "BJ006"
+      ],
+      "predicted": [
+        "BJ007",
+        "BJ001",
+        "BJ006"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ007",
+        "BJ001",
+        "BJ006"
+      ],
+      "predicted": [
+        "BJ007",
+        "BJ001",
+        "BJ006"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "location",
+        "mode",
+        "stage"
+      ],
+      "expected": [
+        "BJ007",
+        "BJ009",
+        "BJ003"
+      ],
+      "predicted": [
+        "BJ007",
+        "BJ009",
+        "BJ003"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ007",
+        "BJ009",
+        "BJ003"
+      ],
+      "predicted": [
+        "BJ007",
+        "BJ009",
+        "BJ003"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ007",
+        "BJ009",
+        "BJ003"
+      ],
+      "predicted": [
+        "BJ007",
+        "BJ009",
+        "BJ003"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "location",
+        "mode",
+        "stage"
+      ],
+      "expected": [
+        "BJ007",
+        "BJ006",
+        "BJ048"
+      ],
+      "predicted": [
+        "BJ007",
+        "BJ006",
+        "BJ048"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ007",
+        "BJ006",
+        "BJ048"
+      ],
+      "predicted": [
+        "BJ007",
+        "BJ006",
+        "BJ048"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ007",
+        "BJ006",
+        "BJ048"
+      ],
+      "predicted": [
+        "BJ007",
+        "BJ006",
+        "BJ048"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "location",
+        "mode",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ010",
+        "BJ003"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ010",
+        "BJ003"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ010",
+        "BJ003"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ010",
+        "BJ003"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ010",
+        "BJ003"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ010",
+        "BJ003"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "location",
+        "mode",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ003",
+        "BJ009"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ003",
+        "BJ009"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ003",
+        "BJ009"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ003",
+        "BJ009"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ003",
+        "BJ009"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ003",
+        "BJ009"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "location",
+        "mode",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ004",
+        "BJ006"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ004",
+        "BJ006"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ004",
+        "BJ006"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ004",
+        "BJ006"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ004",
+        "BJ006"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ004",
+        "BJ006"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "location",
+        "stage",
+        "mode"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ003",
+        "BJ004"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ003",
+        "BJ004"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ003",
+        "BJ004"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ003",
+        "BJ004"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ003",
+        "BJ004"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ003",
+        "BJ004"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "location",
+        "stage",
+        "mode"
+      ],
+      "expected": [
+        "BJ003",
+        "BJ004",
+        "BJ009"
+      ],
+      "predicted": [
+        "BJ003",
+        "BJ004",
+        "BJ009"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ003",
+        "BJ004",
+        "BJ009"
+      ],
+      "predicted": [
+        "BJ003",
+        "BJ004",
+        "BJ009"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ003",
+        "BJ004",
+        "BJ009"
+      ],
+      "predicted": [
+        "BJ003",
+        "BJ004",
+        "BJ009"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "location",
+        "stage",
+        "mode"
+      ],
+      "expected": [
+        "BJ004",
+        "BJ003",
+        "BJ001"
+      ],
+      "predicted": [
+        "BJ004",
+        "BJ003",
+        "BJ001"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ004",
+        "BJ003",
+        "BJ001"
+      ],
+      "predicted": [
+        "BJ004",
+        "BJ003",
+        "BJ001"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ004",
+        "BJ003",
+        "BJ001"
+      ],
+      "predicted": [
+        "BJ004",
+        "BJ003",
+        "BJ001"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "location",
+        "mode",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ009",
+        "BJ010"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ009",
+        "BJ010"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ009",
+        "BJ010"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ009",
+        "BJ010"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ009",
+        "BJ010"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ009",
+        "BJ010"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "location",
+        "mode",
+        "stage"
+      ],
+      "expected": [
+        "BJ009",
+        "BJ003",
+        "BJ001"
+      ],
+      "predicted": [
+        "BJ009",
+        "BJ003",
+        "BJ001"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ009",
+        "BJ003",
+        "BJ001"
+      ],
+      "predicted": [
+        "BJ009",
+        "BJ003",
+        "BJ001"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ009",
+        "BJ003",
+        "BJ001"
+      ],
+      "predicted": [
+        "BJ009",
+        "BJ003",
+        "BJ001"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "location",
+        "mode",
+        "stage"
+      ],
+      "expected": [
+        "BJ004",
+        "BJ007",
+        "BJ009"
+      ],
+      "predicted": [
+        "BJ004",
+        "BJ007",
+        "BJ009"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ004",
+        "BJ007",
+        "BJ009"
+      ],
+      "predicted": [
+        "BJ004",
+        "BJ007",
+        "BJ009"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ004",
+        "BJ007",
+        "BJ009"
+      ],
+      "predicted": [
+        "BJ004",
+        "BJ007",
+        "BJ009"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "location",
+        "mode",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ010",
+        "BJ006"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ010",
+        "BJ006"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ010",
+        "BJ006"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ010",
+        "BJ006"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ010",
+        "BJ006"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ010",
+        "BJ006"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "location",
+        "mode",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ003",
+        "BJ006"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ003",
+        "BJ006"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ003",
+        "BJ006"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ003",
+        "BJ006"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ003",
+        "BJ006"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ003",
+        "BJ006"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "location",
+        "mode",
+        "stage"
+      ],
+      "expected": [
+        "BJ006",
+        "BJ001",
+        "BJ004"
+      ],
+      "predicted": [
+        "BJ006",
+        "BJ001",
+        "BJ004"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ006",
+        "BJ001",
+        "BJ004"
+      ],
+      "predicted": [
+        "BJ006",
+        "BJ001",
+        "BJ004"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ006",
+        "BJ001",
+        "BJ004"
+      ],
+      "predicted": [
+        "BJ006",
+        "BJ001",
+        "BJ004"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "location",
+        "stage",
+        "mode"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ003",
+        "BJ004"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ003",
+        "BJ004"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ003",
+        "BJ004"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ003",
+        "BJ004"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ003",
+        "BJ004"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ003",
+        "BJ004"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "location",
+        "stage",
+        "mode"
+      ],
+      "expected": [
+        "BJ003",
+        "BJ004",
+        "BJ009"
+      ],
+      "predicted": [
+        "BJ003",
+        "BJ004",
+        "BJ009"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ003",
+        "BJ004",
+        "BJ009"
+      ],
+      "predicted": [
+        "BJ003",
+        "BJ004",
+        "BJ009"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ003",
+        "BJ004",
+        "BJ009"
+      ],
+      "predicted": [
+        "BJ003",
+        "BJ004",
+        "BJ009"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "location",
+        "stage",
+        "mode"
+      ],
+      "expected": [
+        "BJ004",
+        "BJ003",
+        "BJ006"
+      ],
+      "predicted": [
+        "BJ004",
+        "BJ003",
+        "BJ006"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ004",
+        "BJ003",
+        "BJ006"
+      ],
+      "predicted": [
+        "BJ004",
+        "BJ003",
+        "BJ006"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ004",
+        "BJ003",
+        "BJ006"
+      ],
+      "predicted": [
+        "BJ004",
+        "BJ003",
+        "BJ006"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "location",
+        "mode",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ007",
+        "BJ009"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ007",
+        "BJ009"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ007",
+        "BJ009"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ007",
+        "BJ009"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ007",
+        "BJ009"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ007",
+        "BJ009"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "location",
+        "mode",
+        "stage"
+      ],
+      "expected": [
+        "BJ009",
+        "BJ003",
+        "BJ007"
+      ],
+      "predicted": [
+        "BJ009",
+        "BJ003",
+        "BJ007"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ009",
+        "BJ003",
+        "BJ007"
+      ],
+      "predicted": [
+        "BJ009",
+        "BJ003",
+        "BJ007"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ009",
+        "BJ003",
+        "BJ007"
+      ],
+      "predicted": [
+        "BJ009",
+        "BJ003",
+        "BJ007"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "location",
+        "mode",
+        "stage"
+      ],
+      "expected": [
+        "BJ007",
+        "BJ055",
+        "BJ004"
+      ],
+      "predicted": [
+        "BJ007",
+        "BJ055",
+        "BJ004"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ007",
+        "BJ055",
+        "BJ004"
+      ],
+      "predicted": [
+        "BJ007",
+        "BJ055",
+        "BJ004"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "projects",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ007",
+        "BJ055",
+        "BJ004"
+      ],
+      "predicted": [
+        "BJ007",
+        "BJ055",
+        "BJ004"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ011",
+        "BJ017",
+        "BJ060"
+      ],
+      "predicted": [
+        "BJ011",
+        "BJ017",
+        "BJ060"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ011",
+        "BJ017",
+        "BJ060"
+      ],
+      "predicted": [
+        "BJ011",
+        "BJ017",
+        "BJ060"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ011",
+        "BJ017",
+        "BJ060"
+      ],
+      "predicted": [
+        "BJ011",
+        "BJ017",
+        "BJ060"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ011",
+        "BJ017",
+        "BJ020"
+      ],
+      "predicted": [
+        "BJ011",
+        "BJ017",
+        "BJ020"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ011",
+        "BJ017",
+        "BJ020"
+      ],
+      "predicted": [
+        "BJ011",
+        "BJ017",
+        "BJ020"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ011",
+        "BJ017",
+        "BJ020"
+      ],
+      "predicted": [
+        "BJ011",
+        "BJ017",
+        "BJ020"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ020",
+        "BJ011",
+        "BJ017"
+      ],
+      "predicted": [
+        "BJ020",
+        "BJ011",
+        "BJ017"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ020",
+        "BJ011",
+        "BJ017"
+      ],
+      "predicted": [
+        "BJ020",
+        "BJ011",
+        "BJ017"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ020",
+        "BJ011",
+        "BJ017"
+      ],
+      "predicted": [
+        "BJ020",
+        "BJ011",
+        "BJ017"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ011",
+        "BJ017",
+        "BJ056"
+      ],
+      "predicted": [
+        "BJ011",
+        "BJ017",
+        "BJ056"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ011",
+        "BJ017",
+        "BJ056"
+      ],
+      "predicted": [
+        "BJ011",
+        "BJ017",
+        "BJ056"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ011",
+        "BJ017",
+        "BJ056"
+      ],
+      "predicted": [
+        "BJ011",
+        "BJ017",
+        "BJ056"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ056",
+        "BJ013",
+        "BJ051"
+      ],
+      "predicted": [
+        "BJ056",
+        "BJ013",
+        "BJ051"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ056",
+        "BJ013",
+        "BJ051"
+      ],
+      "predicted": [
+        "BJ056",
+        "BJ013",
+        "BJ051"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ056",
+        "BJ013",
+        "BJ051"
+      ],
+      "predicted": [
+        "BJ056",
+        "BJ013",
+        "BJ051"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ014",
+        "BJ020",
+        "BJ056"
+      ],
+      "predicted": [
+        "BJ014",
+        "BJ020",
+        "BJ056"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ014",
+        "BJ020",
+        "BJ056"
+      ],
+      "predicted": [
+        "BJ014",
+        "BJ020",
+        "BJ056"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ014",
+        "BJ020",
+        "BJ056"
+      ],
+      "predicted": [
+        "BJ014",
+        "BJ020",
+        "BJ056"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ057",
+        "BJ011",
+        "BJ016"
+      ],
+      "predicted": [
+        "BJ057",
+        "BJ011",
+        "BJ016"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ057",
+        "BJ011",
+        "BJ016"
+      ],
+      "predicted": [
+        "BJ057",
+        "BJ011",
+        "BJ016"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ057",
+        "BJ011",
+        "BJ016"
+      ],
+      "predicted": [
+        "BJ057",
+        "BJ011",
+        "BJ016"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ019",
+        "BJ056",
+        "BJ057"
+      ],
+      "predicted": [
+        "BJ019",
+        "BJ056",
+        "BJ057"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ019",
+        "BJ056",
+        "BJ057"
+      ],
+      "predicted": [
+        "BJ019",
+        "BJ056",
+        "BJ057"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ019",
+        "BJ056",
+        "BJ057"
+      ],
+      "predicted": [
+        "BJ019",
+        "BJ056",
+        "BJ057"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ020",
+        "BJ057",
+        "BJ011"
+      ],
+      "predicted": [
+        "BJ020",
+        "BJ057",
+        "BJ011"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ020",
+        "BJ057",
+        "BJ011"
+      ],
+      "predicted": [
+        "BJ020",
+        "BJ057",
+        "BJ011"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ020",
+        "BJ057",
+        "BJ011"
+      ],
+      "predicted": [
+        "BJ020",
+        "BJ057",
+        "BJ011"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ011",
+        "BJ017",
+        "BJ054"
+      ],
+      "predicted": [
+        "BJ011",
+        "BJ017",
+        "BJ054"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ011",
+        "BJ017",
+        "BJ054"
+      ],
+      "predicted": [
+        "BJ011",
+        "BJ017",
+        "BJ054"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ011",
+        "BJ017",
+        "BJ054"
+      ],
+      "predicted": [
+        "BJ011",
+        "BJ017",
+        "BJ054"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ019",
+        "BJ053",
+        "BJ011"
+      ],
+      "predicted": [
+        "BJ019",
+        "BJ053",
+        "BJ011"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ019",
+        "BJ053",
+        "BJ011"
+      ],
+      "predicted": [
+        "BJ019",
+        "BJ053",
+        "BJ011"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ019",
+        "BJ053",
+        "BJ011"
+      ],
+      "predicted": [
+        "BJ019",
+        "BJ053",
+        "BJ011"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ014",
+        "BJ020",
+        "BJ011"
+      ],
+      "predicted": [
+        "BJ014",
+        "BJ020",
+        "BJ011"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ014",
+        "BJ020",
+        "BJ011"
+      ],
+      "predicted": [
+        "BJ014",
+        "BJ020",
+        "BJ011"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ014",
+        "BJ020",
+        "BJ011"
+      ],
+      "predicted": [
+        "BJ014",
+        "BJ020",
+        "BJ011"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ014",
+        "BJ053",
+        "BJ011"
+      ],
+      "predicted": [
+        "BJ014",
+        "BJ053",
+        "BJ011"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ014",
+        "BJ053",
+        "BJ011"
+      ],
+      "predicted": [
+        "BJ014",
+        "BJ053",
+        "BJ011"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ014",
+        "BJ053",
+        "BJ011"
+      ],
+      "predicted": [
+        "BJ014",
+        "BJ053",
+        "BJ011"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ053",
+        "BJ013",
+        "BJ014"
+      ],
+      "predicted": [
+        "BJ053",
+        "BJ013",
+        "BJ014"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ053",
+        "BJ013",
+        "BJ014"
+      ],
+      "predicted": [
+        "BJ053",
+        "BJ013",
+        "BJ014"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ053",
+        "BJ013",
+        "BJ014"
+      ],
+      "predicted": [
+        "BJ053",
+        "BJ013",
+        "BJ014"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ014",
+        "BJ053",
+        "BJ013"
+      ],
+      "predicted": [
+        "BJ014",
+        "BJ053",
+        "BJ013"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ014",
+        "BJ053",
+        "BJ013"
+      ],
+      "predicted": [
+        "BJ014",
+        "BJ053",
+        "BJ013"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ014",
+        "BJ053",
+        "BJ013"
+      ],
+      "predicted": [
+        "BJ014",
+        "BJ053",
+        "BJ013"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ016",
+        "BJ019",
+        "BJ057"
+      ],
+      "predicted": [
+        "BJ016",
+        "BJ019",
+        "BJ057"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ016",
+        "BJ019",
+        "BJ057"
+      ],
+      "predicted": [
+        "BJ016",
+        "BJ019",
+        "BJ057"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ016",
+        "BJ019",
+        "BJ057"
+      ],
+      "predicted": [
+        "BJ016",
+        "BJ019",
+        "BJ057"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ019",
+        "BJ053",
+        "BJ013"
+      ],
+      "predicted": [
+        "BJ019",
+        "BJ053",
+        "BJ013"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ019",
+        "BJ053",
+        "BJ013"
+      ],
+      "predicted": [
+        "BJ019",
+        "BJ053",
+        "BJ013"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ019",
+        "BJ053",
+        "BJ013"
+      ],
+      "predicted": [
+        "BJ019",
+        "BJ053",
+        "BJ013"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ014",
+        "BJ019",
+        "BJ016"
+      ],
+      "predicted": [
+        "BJ014",
+        "BJ019",
+        "BJ016"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ014",
+        "BJ019",
+        "BJ016"
+      ],
+      "predicted": [
+        "BJ014",
+        "BJ019",
+        "BJ016"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ014",
+        "BJ019",
+        "BJ016"
+      ],
+      "predicted": [
+        "BJ014",
+        "BJ019",
+        "BJ016"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ054",
+        "BJ011",
+        "BJ016"
+      ],
+      "predicted": [
+        "BJ054",
+        "BJ011",
+        "BJ016"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ054",
+        "BJ011",
+        "BJ016"
+      ],
+      "predicted": [
+        "BJ054",
+        "BJ011",
+        "BJ016"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ054",
+        "BJ011",
+        "BJ016"
+      ],
+      "predicted": [
+        "BJ054",
+        "BJ011",
+        "BJ016"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ013",
+        "BJ051",
+        "BJ054"
+      ],
+      "predicted": [
+        "BJ013",
+        "BJ051",
+        "BJ054"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ013",
+        "BJ051",
+        "BJ054"
+      ],
+      "predicted": [
+        "BJ013",
+        "BJ051",
+        "BJ054"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ013",
+        "BJ051",
+        "BJ054"
+      ],
+      "predicted": [
+        "BJ013",
+        "BJ051",
+        "BJ054"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ020",
+        "BJ054",
+        "BJ011"
+      ],
+      "predicted": [
+        "BJ020",
+        "BJ054",
+        "BJ011"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ020",
+        "BJ054",
+        "BJ011"
+      ],
+      "predicted": [
+        "BJ020",
+        "BJ054",
+        "BJ011"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ020",
+        "BJ054",
+        "BJ011"
+      ],
+      "predicted": [
+        "BJ020",
+        "BJ054",
+        "BJ011"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ013",
+        "BJ016",
+        "BJ051"
+      ],
+      "predicted": [
+        "BJ013",
+        "BJ016",
+        "BJ051"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ013",
+        "BJ016",
+        "BJ051"
+      ],
+      "predicted": [
+        "BJ013",
+        "BJ016",
+        "BJ051"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ013",
+        "BJ016",
+        "BJ051"
+      ],
+      "predicted": [
+        "BJ013",
+        "BJ016",
+        "BJ051"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ013",
+        "BJ051",
+        "BJ053"
+      ],
+      "predicted": [
+        "BJ013",
+        "BJ051",
+        "BJ053"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ013",
+        "BJ051",
+        "BJ053"
+      ],
+      "predicted": [
+        "BJ013",
+        "BJ051",
+        "BJ053"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ013",
+        "BJ051",
+        "BJ053"
+      ],
+      "predicted": [
+        "BJ013",
+        "BJ051",
+        "BJ053"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ013",
+        "BJ014",
+        "BJ051"
+      ],
+      "predicted": [
+        "BJ013",
+        "BJ014",
+        "BJ051"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ013",
+        "BJ014",
+        "BJ051"
+      ],
+      "predicted": [
+        "BJ013",
+        "BJ014",
+        "BJ051"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ013",
+        "BJ014",
+        "BJ051"
+      ],
+      "predicted": [
+        "BJ013",
+        "BJ014",
+        "BJ051"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ016",
+        "BJ059",
+        "BJ054"
+      ],
+      "predicted": [
+        "BJ016",
+        "BJ059",
+        "BJ054"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ016",
+        "BJ059",
+        "BJ054"
+      ],
+      "predicted": [
+        "BJ016",
+        "BJ059",
+        "BJ054"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ016",
+        "BJ059",
+        "BJ054"
+      ],
+      "predicted": [
+        "BJ016",
+        "BJ059",
+        "BJ054"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ013",
+        "BJ016",
+        "BJ019"
+      ],
+      "predicted": [
+        "BJ013",
+        "BJ016",
+        "BJ019"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ013",
+        "BJ016",
+        "BJ019"
+      ],
+      "predicted": [
+        "BJ013",
+        "BJ016",
+        "BJ019"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ013",
+        "BJ016",
+        "BJ019"
+      ],
+      "predicted": [
+        "BJ013",
+        "BJ016",
+        "BJ019"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ016",
+        "BJ059",
+        "BJ013"
+      ],
+      "predicted": [
+        "BJ016",
+        "BJ059",
+        "BJ013"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ016",
+        "BJ059",
+        "BJ013"
+      ],
+      "predicted": [
+        "BJ016",
+        "BJ059",
+        "BJ013"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "mixed",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ016",
+        "BJ059",
+        "BJ013"
+      ],
+      "predicted": [
+        "BJ016",
+        "BJ059",
+        "BJ013"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ011",
+        "BJ015",
+        "BJ017"
+      ],
+      "predicted": [
+        "BJ011",
+        "BJ015",
+        "BJ017"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ011",
+        "BJ015",
+        "BJ017"
+      ],
+      "predicted": [
+        "BJ011",
+        "BJ015",
+        "BJ017"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ011",
+        "BJ015",
+        "BJ017"
+      ],
+      "predicted": [
+        "BJ011",
+        "BJ015",
+        "BJ017"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ002",
+        "BJ008",
+        "BJ028"
+      ],
+      "predicted": [
+        "BJ002",
+        "BJ008",
+        "BJ028"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ002",
+        "BJ008",
+        "BJ028"
+      ],
+      "predicted": [
+        "BJ002",
+        "BJ008",
+        "BJ028"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ002",
+        "BJ008",
+        "BJ028"
+      ],
+      "predicted": [
+        "BJ002",
+        "BJ008",
+        "BJ028"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ006",
+        "BJ020",
+        "BJ029"
+      ],
+      "predicted": [
+        "BJ006",
+        "BJ020",
+        "BJ029"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ006",
+        "BJ020",
+        "BJ029"
+      ],
+      "predicted": [
+        "BJ006",
+        "BJ020",
+        "BJ029"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ006",
+        "BJ020",
+        "BJ029"
+      ],
+      "predicted": [
+        "BJ006",
+        "BJ020",
+        "BJ029"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ035",
+        "BJ005",
+        "BJ011"
+      ],
+      "predicted": [
+        "BJ035",
+        "BJ005",
+        "BJ011"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ035",
+        "BJ005",
+        "BJ011"
+      ],
+      "predicted": [
+        "BJ035",
+        "BJ005",
+        "BJ011"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ035",
+        "BJ005",
+        "BJ011"
+      ],
+      "predicted": [
+        "BJ035",
+        "BJ005",
+        "BJ011"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ025",
+        "BJ031",
+        "BJ047"
+      ],
+      "predicted": [
+        "BJ025",
+        "BJ031",
+        "BJ047"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ025",
+        "BJ031",
+        "BJ047"
+      ],
+      "predicted": [
+        "BJ025",
+        "BJ031",
+        "BJ047"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ025",
+        "BJ031",
+        "BJ047"
+      ],
+      "predicted": [
+        "BJ025",
+        "BJ031",
+        "BJ047"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ005",
+        "BJ026",
+        "BJ030"
+      ],
+      "predicted": [
+        "BJ005",
+        "BJ026",
+        "BJ030"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ005",
+        "BJ026",
+        "BJ030"
+      ],
+      "predicted": [
+        "BJ005",
+        "BJ026",
+        "BJ030"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ005",
+        "BJ026",
+        "BJ030"
+      ],
+      "predicted": [
+        "BJ005",
+        "BJ026",
+        "BJ030"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ057",
+        "BJ007",
+        "BJ011"
+      ],
+      "predicted": [
+        "BJ057",
+        "BJ007",
+        "BJ011"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ057",
+        "BJ007",
+        "BJ011"
+      ],
+      "predicted": [
+        "BJ057",
+        "BJ007",
+        "BJ011"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ057",
+        "BJ007",
+        "BJ011"
+      ],
+      "predicted": [
+        "BJ057",
+        "BJ007",
+        "BJ011"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ034",
+        "BJ002",
+        "BJ007"
+      ],
+      "predicted": [
+        "BJ034",
+        "BJ002",
+        "BJ007"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ034",
+        "BJ002",
+        "BJ007"
+      ],
+      "predicted": [
+        "BJ034",
+        "BJ002",
+        "BJ007"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ034",
+        "BJ002",
+        "BJ007"
+      ],
+      "predicted": [
+        "BJ034",
+        "BJ002",
+        "BJ007"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ007",
+        "BJ036",
+        "BJ048"
+      ],
+      "predicted": [
+        "BJ007",
+        "BJ036",
+        "BJ048"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ007",
+        "BJ036",
+        "BJ048"
+      ],
+      "predicted": [
+        "BJ007",
+        "BJ036",
+        "BJ048"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Hybrid",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ007",
+        "BJ036",
+        "BJ048"
+      ],
+      "predicted": [
+        "BJ007",
+        "BJ036",
+        "BJ048"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ010",
+        "BJ011"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ010",
+        "BJ011"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ010",
+        "BJ011"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ010",
+        "BJ011"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ010",
+        "BJ011"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ010",
+        "BJ011"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ002",
+        "BJ003"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ002",
+        "BJ003"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ002",
+        "BJ003"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ002",
+        "BJ003"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ001",
+        "BJ002",
+        "BJ003"
+      ],
+      "predicted": [
+        "BJ001",
+        "BJ002",
+        "BJ003"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ021",
+        "BJ032",
+        "BJ037"
+      ],
+      "predicted": [
+        "BJ021",
+        "BJ032",
+        "BJ037"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ021",
+        "BJ032",
+        "BJ037"
+      ],
+      "predicted": [
+        "BJ021",
+        "BJ032",
+        "BJ037"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "On-site",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ021",
+        "BJ032",
+        "BJ037"
+      ],
+      "predicted": [
+        "BJ021",
+        "BJ032",
+        "BJ037"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ042",
+        "BJ001",
+        "BJ003"
+      ],
+      "predicted": [
+        "BJ042",
+        "BJ001",
+        "BJ003"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ042",
+        "BJ001",
+        "BJ003"
+      ],
+      "predicted": [
+        "BJ042",
+        "BJ001",
+        "BJ003"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ042",
+        "BJ001",
+        "BJ003"
+      ],
+      "predicted": [
+        "BJ042",
+        "BJ001",
+        "BJ003"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ003",
+        "BJ022",
+        "BJ040"
+      ],
+      "predicted": [
+        "BJ003",
+        "BJ022",
+        "BJ040"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ003",
+        "BJ022",
+        "BJ040"
+      ],
+      "predicted": [
+        "BJ003",
+        "BJ022",
+        "BJ040"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ003",
+        "BJ022",
+        "BJ040"
+      ],
+      "predicted": [
+        "BJ003",
+        "BJ022",
+        "BJ040"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ004",
+        "BJ014",
+        "BJ027"
+      ],
+      "predicted": [
+        "BJ004",
+        "BJ014",
+        "BJ027"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ004",
+        "BJ014",
+        "BJ027"
+      ],
+      "predicted": [
+        "BJ004",
+        "BJ014",
+        "BJ027"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "On-site",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ004",
+        "BJ014",
+        "BJ027"
+      ],
+      "predicted": [
+        "BJ004",
+        "BJ014",
+        "BJ027"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ012",
+        "BJ039",
+        "BJ001"
+      ],
+      "predicted": [
+        "BJ012",
+        "BJ039",
+        "BJ001"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ012",
+        "BJ039",
+        "BJ001"
+      ],
+      "predicted": [
+        "BJ012",
+        "BJ039",
+        "BJ001"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ012",
+        "BJ039",
+        "BJ001"
+      ],
+      "predicted": [
+        "BJ012",
+        "BJ039",
+        "BJ001"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ009",
+        "BJ019",
+        "BJ003"
+      ],
+      "predicted": [
+        "BJ009",
+        "BJ019",
+        "BJ003"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ009",
+        "BJ019",
+        "BJ003"
+      ],
+      "predicted": [
+        "BJ009",
+        "BJ019",
+        "BJ003"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ009",
+        "BJ019",
+        "BJ003"
+      ],
+      "predicted": [
+        "BJ009",
+        "BJ019",
+        "BJ003"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ018",
+        "BJ004",
+        "BJ007"
+      ],
+      "predicted": [
+        "BJ018",
+        "BJ004",
+        "BJ007"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ018",
+        "BJ004",
+        "BJ007"
+      ],
+      "predicted": [
+        "BJ018",
+        "BJ004",
+        "BJ007"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "On-site",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ018",
+        "BJ004",
+        "BJ007"
+      ],
+      "predicted": [
+        "BJ018",
+        "BJ004",
+        "BJ007"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ049",
+        "BJ054",
+        "BJ001"
+      ],
+      "predicted": [
+        "BJ049",
+        "BJ054",
+        "BJ001"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ049",
+        "BJ054",
+        "BJ001"
+      ],
+      "predicted": [
+        "BJ049",
+        "BJ054",
+        "BJ001"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ049",
+        "BJ054",
+        "BJ001"
+      ],
+      "predicted": [
+        "BJ049",
+        "BJ054",
+        "BJ001"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ033",
+        "BJ041",
+        "BJ043"
+      ],
+      "predicted": [
+        "BJ033",
+        "BJ041",
+        "BJ043"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ033",
+        "BJ041",
+        "BJ043"
+      ],
+      "predicted": [
+        "BJ033",
+        "BJ041",
+        "BJ043"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ033",
+        "BJ041",
+        "BJ043"
+      ],
+      "predicted": [
+        "BJ033",
+        "BJ041",
+        "BJ043"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ006",
+        "BJ020",
+        "BJ021"
+      ],
+      "predicted": [
+        "BJ006",
+        "BJ020",
+        "BJ021"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ006",
+        "BJ020",
+        "BJ021"
+      ],
+      "predicted": [
+        "BJ006",
+        "BJ020",
+        "BJ021"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Remote",
+        "location": "Bengaluru",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ006",
+        "BJ020",
+        "BJ021"
+      ],
+      "predicted": [
+        "BJ006",
+        "BJ020",
+        "BJ021"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ013",
+        "BJ016",
+        "BJ023"
+      ],
+      "predicted": [
+        "BJ013",
+        "BJ016",
+        "BJ023"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ013",
+        "BJ016",
+        "BJ023"
+      ],
+      "predicted": [
+        "BJ013",
+        "BJ016",
+        "BJ023"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ013",
+        "BJ016",
+        "BJ023"
+      ],
+      "predicted": [
+        "BJ013",
+        "BJ016",
+        "BJ023"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ013",
+        "BJ023",
+        "BJ051"
+      ],
+      "predicted": [
+        "BJ013",
+        "BJ023",
+        "BJ051"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ013",
+        "BJ023",
+        "BJ051"
+      ],
+      "predicted": [
+        "BJ013",
+        "BJ023",
+        "BJ051"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ013",
+        "BJ023",
+        "BJ051"
+      ],
+      "predicted": [
+        "BJ013",
+        "BJ023",
+        "BJ051"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ050",
+        "BJ004",
+        "BJ005"
+      ],
+      "predicted": [
+        "BJ050",
+        "BJ004",
+        "BJ005"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ050",
+        "BJ004",
+        "BJ005"
+      ],
+      "predicted": [
+        "BJ050",
+        "BJ004",
+        "BJ005"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Remote",
+        "location": "Mumbai",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ050",
+        "BJ004",
+        "BJ005"
+      ],
+      "predicted": [
+        "BJ050",
+        "BJ004",
+        "BJ005"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ016",
+        "BJ059",
+        "BJ012"
+      ],
+      "predicted": [
+        "BJ016",
+        "BJ059",
+        "BJ012"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ016",
+        "BJ059",
+        "BJ012"
+      ],
+      "predicted": [
+        "BJ016",
+        "BJ059",
+        "BJ012"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Enterprise"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ016",
+        "BJ059",
+        "BJ012"
+      ],
+      "predicted": [
+        "BJ016",
+        "BJ059",
+        "BJ012"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ009",
+        "BJ013",
+        "BJ016"
+      ],
+      "predicted": [
+        "BJ009",
+        "BJ013",
+        "BJ016"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ009",
+        "BJ013",
+        "BJ016"
+      ],
+      "predicted": [
+        "BJ009",
+        "BJ013",
+        "BJ016"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Scale-up"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ009",
+        "BJ013",
+        "BJ016"
+      ],
+      "predicted": [
+        "BJ009",
+        "BJ013",
+        "BJ016"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "adaptive",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ024",
+        "BJ055",
+        "BJ007"
+      ],
+      "predicted": [
+        "BJ024",
+        "BJ055",
+        "BJ007"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "fixed",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ024",
+        "BJ055",
+        "BJ007"
+      ],
+      "predicted": [
+        "BJ024",
+        "BJ055",
+        "BJ007"
+      ],
+      "exact": true
+    },
+    {
+      "profile": "unrelated",
+      "answers": {
+        "mode": "Remote",
+        "location": "Pune",
+        "stage": "Startup"
+      },
+      "strategy": "all",
+      "asked": [
+        "mode",
+        "location",
+        "stage"
+      ],
+      "expected": [
+        "BJ024",
+        "BJ055",
+        "BJ007"
+      ],
+      "predicted": [
+        "BJ024",
+        "BJ055",
+        "BJ007"
+      ],
+      "exact": true
+    }
+  ]
+}

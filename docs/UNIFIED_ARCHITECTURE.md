@@ -87,6 +87,32 @@ flowchart LR
 
 The four ranking cases are controlled examples with author-assigned grades. They test documentation context, required versus preferred criteria, and contradictory evidence. Run `python evaluate_recruitment.py` to reproduce the offline comparison. With the local model configured, route the output to a separate report before comparing with committed data.
 
-The unified candidate sample-role catalog uses the same requirement findings. BeyondMatch's preference, adaptive onboarding, EvidenceGraph artifact ingestion and qualification-equivalence research remain in the companion application. The unified API has no equivalent qualification override. Candidate Studio and Recruiter Studio share API logic without sharing a candidate database.
+## Preferences, code and qualifications
 
-The beta audit found three weaknesses worth tracking. Résumé section aliases and action rules can miss valid paraphrases or misread claims wrapped across lines. The evidence experiment uses four constructed scenarios and has no independent recruiter judgments. Soft preferences and qualification equivalence need their own explicit user inputs before they can be integrated into this ranking. Test each change against the preserved experiments and the recovery branch `recovery/pre-unified-evidenceguard`.
+```mermaid
+flowchart TD
+  Sources[Résumé and clarifications] --> Findings[Requirement findings]
+  Findings --> Fit[Weighted technical coverage]
+  Fit --> Planner[Preference planner and recommendations]
+  Catalog[Three examples or 60 synthetic roles] --> Planner
+  Answers[Optional answers and skips] --> Planner
+  Planner --> Studio[Candidate Studio]
+  Findings --> Graph[EvidenceGraph by requirement ID]
+  Snippet[Python sample and line numbers] --> Graph
+  Graph --> Review[Recruiter review]
+  Qualification[Original and alternative degree labels] --> Review
+```
+
+POST /api/opportunities projects each role onto its skills and three preference fields. Candidate Studio combines 75% technical evidence with 25% preference fit. Fit is the fraction of answered fields that agree, or 0.5 without answers. These are design weights. The full catalog contains additional eligibility conditions. This projection makes no eligibility claim and keeps every role visible.
+
+The planner enumerates combinations of unanswered catalog values, assumes equal likelihood and prioritizes the question with least expected remaining uncertainty about the ordered top three. It stops when one ranking occurs in at least 80% of completions or there are no remaining questions. The screen shows actual scores given current answers. The planner's modal forecast can differ from that order. Skipped fields are excluded from subsequent questions.
+
+POST /api/recruiter/rank accepts an optional reported qualification per person, plus required and alternative labels for one scenario. BeyondMatch checks exact case-insensitive matches. Missing inputs stay unknown. This scenario never overrides extracted requirements. The optional Python excerpt is capped at 12,000 characters. Static symbol checks connect job criteria to résumé source IDs and Python line numbers without executing the sample. A code signal cannot prove authorship, professional experience or correctness. Neither scenario labels nor snippets change the score or authorize a rewrite. The standalone research app retains multi-file input and broader budget and experience scenarios.
+
+## Reproducibility and limitations
+
+Run `python evaluate_workflow.py` for the [Candidate Studio replay](../evaluation/workflow.json). Four authored résumés each receive 27 answer combinations across 60 roles. Adaptive order, fixed order with the same stopping rule, and asking everything all used three questions and recovered the full-answer order every time. This shows no question savings. Timing covers uncached engine calls on one machine.
+
+For the original benchmark, follow the [local MiniLM setup](../beyondmatch/docs/local_improvements.md) and run `python -m core.run_benchmark --out ../replay --require-semantic` from beyondmatch/. A fresh ONNX run matched the seven published technical NDCG@5 scores and historical onboarding summary. Semantic eligible NDCG@5 was 0.059549 versus the archived 0.059146. Some candidate orders differed, including BJ012. The cause has not been isolated. The Lab serves the unchanged [historical report](../beyondmatch/data/expanded/experiment.json).
+
+Section parsing and paraphrase recognition can miss evidence. Independent recruiter judgments, participant testing and fairness validation are outstanding. The workspaces share logic without maintaining a candidate database.

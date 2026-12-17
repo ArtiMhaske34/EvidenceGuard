@@ -209,3 +209,58 @@ for (const control of document.querySelectorAll("[data-experiment]")) {
   };
 }
 initialize();
+
+
+$("recruitment-lab").ontoggle = async function () {
+  const panel = $("recruitment-data");
+  if (!this.open || panel.hasChildNodes()) return;
+  panel.textContent = "Reading published experiments…";
+  try {
+    const [catalog, ranking, workflow] = await Promise.all(["catalog", "onnx", "workflow"].map(async name => {
+      const response = await fetch("/api/lab/recruitment/" + name);
+      if (!response.ok) throw Error();
+      return response.json();
+    }));
+    panel.replaceChildren();
+    node(panel, "h3", "Integrated ranking · local MiniLM");
+    for (const [name, result] of Object.entries(ranking.methods)) {
+      const group = node(panel, "details");
+      node(group, "summary", name + " · mean NDCG@3 " + result.mean_ndcg_at_3.toFixed(3));
+      for (const item of result.cases) {
+        node(group, "p", item.case + " · " + item.order.join(" → ") +
+          " · grades " + item.order.map(id => item.grades[id]).join(", ") +
+          " · NDCG@3 " + item.ndcg_at_3.toFixed(3));
+      }
+    }
+    node(panel, "h3", "BeyondMatch · 300 profiles × 60 roles");
+    for (const row of catalog.summary) {
+      node(panel, "p", row.pipeline + " · technical NDCG@5 " + row.ndcg.toFixed(3) +
+        " · eligible NDCG@5 " + row.eligible_ndcg.toFixed(3) + " · p95 " + row.p95_ms.toFixed(1) + " ms");
+    }
+    const picker = node(panel, "select");
+    picker.setAttribute("aria-label", "Inspect a synthetic role");
+    for (const job of new Set(catalog.results.map(row => row.job))) node(picker, "option", job);
+    const cases = node(panel, "div");
+    picker.onchange = () => {
+      cases.replaceChildren();
+      for (const row of catalog.results.filter(row => row.job === picker.value && row.position === 1)) {
+        node(cases, "p", row.pipeline + " · first " + row.id + " · technical grade " + row.grade +
+          " · eligible grade " + row.eligible_grade + " · constraints flagged " + (row.failures.join(", ") || "none"));
+      }
+    };
+    picker.onchange();
+    node(panel, "h3", "Historical onboarding replay");
+    for (const row of catalog.onboarding.summary) {
+      node(panel, "p", row.strategy + " · " + row.profiles + " profiles · mean questions " +
+        row["mean questions"].toFixed(3) + " · exact top five " + (100 * row["exact top K"]).toFixed(1) + "%");
+    }
+    node(panel, "h3", "Candidate Studio · 60-role replay");
+    node(panel, "p", workflow.note);
+    for (const row of workflow.strategies) {
+      node(panel, "p", row.strategy + " · " + row.cases + " scenarios · mean questions " +
+        row.mean_questions.toFixed(3) + " · exact top three " + (100 * row.agreement).toFixed(1) + "%");
+    }
+  } catch {
+    panel.textContent = "Could not read the recruitment reports. Check the JSON links above.";
+  }
+};
