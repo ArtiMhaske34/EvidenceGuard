@@ -1,0 +1,157 @@
+{
+  "backend": "Tesseract",
+  "native": {
+    "metrics": {
+      "Character error rate": {
+        "value": 0.25,
+        "numerator": 357,
+        "denominator": 1428
+      },
+      "Word error rate": {
+        "value": 0.25,
+        "numerator": 47,
+        "denominator": 188
+      },
+      "Fact precision": {
+        "value": 1.0,
+        "numerator": 27,
+        "denominator": 27
+      },
+      "Fact recall": {
+        "value": 0.75,
+        "numerator": 27,
+        "denominator": 36
+      },
+      "Fact F1": {
+        "value": 0.8571428571428571,
+        "numerator": 54,
+        "denominator": 63
+      },
+      "Section accuracy": {
+        "value": 0.75,
+        "numerator": 27,
+        "denominator": 36
+      },
+      "Cross-format consistency": {
+        "value": 0.5,
+        "numerator": 9,
+        "denominator": 18
+      }
+    },
+    "scans": [
+      {
+        "id": "A08-scan",
+        "category": "scan",
+        "source": "Academic Projects\nBuilt a compiler using Rust.\nSkills\nLinux and Git.\nEducation\nGraduated in 2024.",
+        "expected": "{\"Built a compiler using Rust.\": \"academic-project\", \"Linux and Git.\": \"self-reported\", \"Graduated in 2024.\": \"education\"}",
+        "actual": "",
+        "reason": "No readable text was found. Paste resume text or upload a text-based document.",
+        "evidence": [],
+        "latency_ms": 9.680600021965802
+      },
+      {
+        "id": "A09-scan",
+        "category": "scan",
+        "source": "Employment\nMaintained Linux infrastructure.\nIndustry Projects\nDesigned an inventory dashboard.\nEducation\nGraduated in 2021.",
+        "expected": "{\"Maintained Linux infrastructure.\": \"employment\", \"Designed an inventory dashboard.\": \"industry-project\", \"Graduated in 2021.\": \"education\"}",
+        "actual": "",
+        "reason": "No readable text was found. Paste resume text or upload a text-based document.",
+        "evidence": [],
+        "latency_ms": 3.093999985139817
+      },
+      {
+        "id": "A10-scan",
+        "category": "scan",
+        "source": "Internships\nTested browser flows using Playwright.\nPersonal Projects\nBuilt a garden tracker using SQLite.\nSkills\nCurrently learning Rust.",
+        "expected": "{\"Tested browser flows using Playwright.\": \"internship\", \"Built a garden tracker using SQLite.\": \"personal-project\", \"Currently learning Rust.\": \"learning\"}",
+        "actual": "",
+        "reason": "No readable text was found. Paste resume text or upload a text-based document.",
+        "evidence": [],
+        "latency_ms": 3.03719996009022
+      }
+    ]
+  },
+  "ocr": {
+    "metrics": {
+      "Character error rate": {
+        "value": 0.0035014005602240898,
+        "numerator": 5,
+        "denominator": 1428
+      },
+      "Word error rate": {
+        "value": 0.0425531914893617,
+        "numerator": 8,
+        "denominator": 188
+      },
+      "Fact precision": {
+        "value": 0.8888888888888888,
+        "numerator": 32,
+        "denominator": 36
+      },
+      "Fact recall": {
+        "value": 0.8888888888888888,
+        "numerator": 32,
+        "denominator": 36
+      },
+      "Fact F1": {
+        "value": 0.8888888888888888,
+        "numerator": 64,
+        "denominator": 72
+      },
+      "Section accuracy": {
+        "value": 0.8888888888888888,
+        "numerator": 32,
+        "denominator": 36
+      },
+      "Cross-format consistency": {
+        "value": 0.6666666666666666,
+        "numerator": 12,
+        "denominator": 18
+      }
+    },
+    "scans": [
+      {
+        "id": "A08-scan",
+        "category": "scan",
+        "source": "Academic Projects\nBuilt a compiler using Rust.\nSkills\nLinux and Git.\nEducation\nGraduated in 2024.",
+        "expected": "{\"Built a compiler using Rust.\": \"academic-project\", \"Linux and Git.\": \"self-reported\", \"Graduated in 2024.\": \"education\"}",
+        "actual": "Academic Projects\nBuilta compiler using Rust.\nSkills\nLinuxand Git\nEducation\nGraduated in 2024.",
+        "reason": "Page 1 used OCR. Check every word, number and heading before use.",
+        "evidence": [
+          "academic-project \u00b7 Builta compiler using Rust. \u00b7 {'page': 1, 'ocr_line': 3}",
+          "self-reported \u00b7 Linuxand Git \u00b7 {'page': 1, 'ocr_line': 6}",
+          "education \u00b7 Graduated in 2024. \u00b7 {'page': 1, 'ocr_line': 10}"
+        ],
+        "latency_ms": 2765.1763999601826
+      },
+      {
+        "id": "A09-scan",
+        "category": "scan",
+        "source": "Employment\nMaintained Linux infrastructure.\nIndustry Projects\nDesigned an inventory dashboard.\nEducation\nGraduated in 2021.",
+        "expected": "{\"Maintained Linux infrastructure.\": \"employment\", \"Designed an inventory dashboard.\": \"industry-project\", \"Graduated in 2021.\": \"education\"}",
+        "actual": "Employment\nMaintained Linux infrastructure.\nIndustry Projects\nDesigned an inventory dashboard.\nEducation\nGraduated in 2021.",
+        "reason": "Page 1 used OCR. Check every word, number and heading before use.",
+        "evidence": [
+          "employment \u00b7 Maintained Linux infrastructure. \u00b7 {'page': 1, 'ocr_line': 3}",
+          "industry-project \u00b7 Designed an inventory dashboard. \u00b7 {'page': 1, 'ocr_line': 6}",
+          "education \u00b7 Graduated in 2021. \u00b7 {'page': 1, 'ocr_line': 9}"
+        ],
+        "latency_ms": 2068.229699973017
+      },
+      {
+        "id": "A10-scan",
+        "category": "scan",
+        "source": "Internships\nTested browser flows using Playwright.\nPersonal Projects\nBuilt a garden tracker using SQLite.\nSkills\nCurrently learning Rust.",
+        "expected": "{\"Tested browser flows using Playwright.\": \"internship\", \"Built a garden tracker using SQLite.\": \"personal-project\", \"Currently learning Rust.\": \"learning\"}",
+        "actual": "Internships\nTested browser flows using Playwright.\nPersonal Projects\nBuilta garden tracker using SQLite.\nSkills\nCurrently learning Rust",
+        "reason": "Page 1 used OCR. Check every word, number and heading before use.",
+        "evidence": [
+          "internship \u00b7 Tested browser flows using Playwright. \u00b7 {'page': 1, 'ocr_line': 3}",
+          "personal-project \u00b7 Builta garden tracker using SQLite. \u00b7 {'page': 1, 'ocr_line': 6}",
+          "learning \u00b7 Currently learning Rust \u00b7 {'page': 1, 'ocr_line': 9}"
+        ],
+        "latency_ms": 2099.123399995733
+      }
+    ]
+  }
+}

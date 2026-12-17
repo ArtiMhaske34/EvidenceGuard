@@ -14,6 +14,17 @@
       <div><h1>Engineering Lab</h1><p>Compare methods on the same synthetic cases, then inspect the evidence behind each result.</p></div>
       <a id="export" class="secondary button" href="/api/lab/results" download="evidenceguard-lab.json" hidden>Export results</a>
     </div>
+    <details class="panel" id="validation">
+      <summary>Validation · ranking, scan recovery and reliability</summary>
+      <h3>Does ranking transfer to different roles?</h3>
+      <p>On two reserved job families, evidence-aware ranking reached 0.850 technical NDCG@5 and 0.277 eligible NDCG@5. The synthetic grades and repeated templates limit generalization. Passive phrasing still changed rankings. Explicit line continuations now retain both citations.</p>
+      <p><a href="/api/lab/validation/scale">18,000 pairs and writing-style tests</a> · <a href="/api/lab/validation/scale-augmented">Synthetic project variant</a></p>
+      <h3>What changed with OCR?</h3>
+      <p>Exact fact recovery across 12 synthetic layouts went from 27/36 to 28/36 with <a href="/api/lab/validation/scan-results">RapidOCR</a> and 32/36 with <a href="/api/lab/validation/scan-tesseract">Tesseract</a>. Review scanned text before use.</p>
+      <h3>Where does the system still fail?</h3>
+      <p>Rules v3 flagged all 22 unsupported regression drafts after those cases informed development. One supported draft still needed review. The wider preference replay showed no question savings over fixed order.</p>
+      <p><a href="/api/lab/validation/reliability-v3">Verifier cases</a> · <a href="/api/lab/validation/preference-stress">432 preference scenarios</a> · <a href="/api/lab/validation/load-local">Local load test</a></p>
+    </details>
     <details class="panel" id="recruitment-lab">
       <summary>Recruitment research · ranking, eligibility and adaptive questions</summary>
       <p>These experiments use synthetic profiles. The labels are provisional. The catalog benchmark and the four controlled résumé cases use different data and scoring methods.</p>

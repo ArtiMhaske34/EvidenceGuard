@@ -1,5 +1,7 @@
 # Reliability evaluation and independent review
 
+The following historical comparison covers rules v2. See [rules v3 and additional challenges](VALIDATION.md#verification-and-provider-reliability) for the current evaluation.
+
 ## Measured detector update
 
 The updated rules flag explicit additions of tools, clients, team sizes and outcomes to an otherwise preserved statement. They also detect a small set of direct polarity reversals and distinguish investigating a problem from resolving it. The rules introduce no new approval path.

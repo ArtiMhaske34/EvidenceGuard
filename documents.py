@@ -1,5 +1,6 @@
 """In-memory extractors. References map editable text lines to source locations."""
 import io
+import os
 import re
 import zipfile
 
@@ -12,11 +13,12 @@ MAX_FILE = 4 * 1024 * 1024
 MAX_TEXT = 32_000
 
 
-def pdf_rows(data, warnings):
+def pdf_rows(data, warnings, ocr=False):
     document = PdfReader(io.BytesIO(data))
     if document.is_encrypted or len(document.pages) > 20:
         raise ValueError("Use an unlocked PDF of at most 20 pages.")
     page_rows = []
+    scans = 0
     original_pages = []
     for number, page in enumerate(document.pages, 1):
         content = page.get_contents()
@@ -37,8 +39,21 @@ def pdf_rows(data, warnings):
         else:
             page_rows.extend((line, dict(page=number, layout_line=i), True)
                              for i, line in enumerate(lines, 1) if line.strip())
-        if not rows:
-            warnings.append(f"Page {number} has no extractable text. OCR is unavailable.")
+        if not rows and ocr:
+            from scan_reader import read_page
+            scans += 1
+            if scans > 5:
+                raise ValueError("Split the PDF into documents with at most five scanned pages.")
+            try:
+                recognized = read_page(data, number)
+            except ImportError as exc:
+                raise ValueError("Install requirements-ocr.txt to enable scan recognition.") from exc
+            page_rows.extend(recognized)
+            original_pages[-1] = "\n".join(line for line, _, _ in recognized)
+            warnings.append(f"Page {number} used OCR. Check every word, number and heading before use."
+                            if recognized else f"Page {number} could not be read. Check the original.")
+        elif not rows:
+            warnings.append(f"Page {number} has no extractable text. OCR is disabled.")
     return page_rows, "\n\f\n".join(original_pages)
 
 
@@ -67,13 +82,13 @@ def docx_rows(data, warnings):
     return rows
 
 
-def extract(filename, data):
+def extract(filename, data, *, ocr=None):
     suffix = filename.rsplit(".", 1)[-1].casefold() if "." in filename else ""
     if not data or len(data) > MAX_FILE:
         raise ValueError("Upload a nonempty file of at most 4 MB.")
     warnings = []
     if suffix == "pdf" and data.startswith(b"%PDF-"):
-        rows, original = pdf_rows(data, warnings)
+        rows, original = pdf_rows(data, warnings, os.getenv('EVIDENCEGUARD_OCR') == '1' if ocr is None else ocr)
     elif suffix == "docx" and data.startswith(b"PK\x03\x04"):
         rows = docx_rows(data, warnings)
         original = "\n".join(line for line, _, _ in rows)

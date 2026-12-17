@@ -88,14 +88,14 @@ def layout_scores(reference, expected, text, profile):
     }, sorted((fact, actual[fact]) for fact in facts)
 
 
-def layout_arm(cases, aware):
+def layout_arm(cases, aware, *, ocr=False):
     rows, aggregate, signatures = [], {}, []
     for case in cases:
         filename, data = document_case(case)
         if aware:
             def extraction_result():
                 try:
-                    return extract(filename, data)
+                    return extract(filename, data, ocr=ocr)
                 except ValueError as error:
                     return {"text": "", "references": {}, "warnings": [str(error)]}
             result, elapsed = timed(extraction_result)

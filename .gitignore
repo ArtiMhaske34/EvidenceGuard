@@ -6,3 +6,7 @@ __pycache__/
 *.sqlite3*
 evaluation/live*.jsonl
 evaluation/live*.json
+
+node_modules/
+*.traineddata
+review-private/

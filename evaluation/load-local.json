@@ -1,0 +1,8 @@
+{
+  "environment": "In-process TestClient, synthetic 3-profile lexical ranking, one warmup",
+  "workers": 4,
+  "completed": 100,
+  "p95_ms": 77.54490000661463,
+  "mean_ms": 59.18503600405529,
+  "seconds": 1.5003881999873556
+}

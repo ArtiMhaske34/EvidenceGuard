@@ -42,3 +42,9 @@ Think through one score. With retrieval .40, evidence .80 and an evidence share 
 **Why keep code out of the résumé score?** A reviewer can inspect a FastAPI route and the matching source lines. I cannot tell who wrote it or whether it runs from that snippet. The graph shows the signal without changing what the résumé actually documents.
 
 **How do I show equivalence?** Load the recruiter example. Candidate B reports Information Technology. Compare the original Computer Science requirement with the alternative, then remove the alternative and rerun. The scenario changes while technical scores and open questions stay the same.
+
+**Why did you keep the default weighting?** Several weight pairs tied on development data. Giving mentions more credit improved one synthetic variant’s technical score but lowered eligible relevance on reserved roles. I kept the default and published the trade-off. The results depend on how the résumés were generated.
+
+**What went wrong when you scaled up?** Many profiles listed tools outside their project descriptions. The first evaluation also rewarded arbitrary ID order when scores tied. Averaging tied gains and testing a separate, explicitly synthetic project variant made both weaknesses visible. I would next ask independent reviewers to grade real, consented examples.
+
+**Can you trust a zero-miss verifier?** I can only claim that result for previously inspected regression cases. On the additional challenges, two unsupported drafts still needed human review. I would show those cases during an interview. See [the full validation report](VALIDATION.md).

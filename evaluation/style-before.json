@@ -1,0 +1,338 @@
+[
+  {
+    "skill": "Python",
+    "variant": "original",
+    "rank": 1,
+    "evidence": 1.0,
+    "score": 0.7883803889783583
+  },
+  {
+    "skill": "Python",
+    "variant": "first person",
+    "rank": 1,
+    "evidence": 1.0,
+    "score": 0.789314460023721
+  },
+  {
+    "skill": "Python",
+    "variant": "passive",
+    "rank": 3,
+    "evidence": 0.25,
+    "score": 0.30771164001472784
+  },
+  {
+    "skill": "Python",
+    "variant": "line wrap",
+    "rank": 3,
+    "evidence": 0.25,
+    "score": 0.3008803889783582
+  },
+  {
+    "skill": "Python",
+    "variant": "contact A",
+    "rank": 1,
+    "evidence": 1.0,
+    "score": 0.7883803889783583
+  },
+  {
+    "skill": "Python",
+    "variant": "contact B",
+    "rank": 1,
+    "evidence": 1.0,
+    "score": 0.7883803889783583
+  },
+  {
+    "skill": "SQL",
+    "variant": "original",
+    "rank": 1,
+    "evidence": 1.0,
+    "score": 0.792878963861104
+  },
+  {
+    "skill": "SQL",
+    "variant": "first person",
+    "rank": 2,
+    "evidence": 1.0,
+    "score": 0.7927142426515419
+  },
+  {
+    "skill": "SQL",
+    "variant": "passive",
+    "rank": 3,
+    "evidence": 0.25,
+    "score": 0.31231775136240314
+  },
+  {
+    "skill": "SQL",
+    "variant": "line wrap",
+    "rank": 3,
+    "evidence": 0.25,
+    "score": 0.30537896386110397
+  },
+  {
+    "skill": "SQL",
+    "variant": "contact A",
+    "rank": 1,
+    "evidence": 1.0,
+    "score": 0.792878963861104
+  },
+  {
+    "skill": "SQL",
+    "variant": "contact B",
+    "rank": 1,
+    "evidence": 1.0,
+    "score": 0.792878963861104
+  },
+  {
+    "skill": "AWS",
+    "variant": "original",
+    "rank": 1,
+    "evidence": 1.0,
+    "score": 0.8008497164281568
+  },
+  {
+    "skill": "AWS",
+    "variant": "first person",
+    "rank": 2,
+    "evidence": 1.0,
+    "score": 0.7979408204699356
+  },
+  {
+    "skill": "AWS",
+    "variant": "passive",
+    "rank": 3,
+    "evidence": 0.25,
+    "score": 0.3146314829731781
+  },
+  {
+    "skill": "AWS",
+    "variant": "line wrap",
+    "rank": 3,
+    "evidence": 0.25,
+    "score": 0.31334971642815684
+  },
+  {
+    "skill": "AWS",
+    "variant": "contact A",
+    "rank": 1,
+    "evidence": 1.0,
+    "score": 0.8008497164281568
+  },
+  {
+    "skill": "AWS",
+    "variant": "contact B",
+    "rank": 1,
+    "evidence": 1.0,
+    "score": 0.8008497164281568
+  },
+  {
+    "skill": "Kafka",
+    "variant": "original",
+    "rank": 1,
+    "evidence": 1.0,
+    "score": 0.8117688060435019
+  },
+  {
+    "skill": "Kafka",
+    "variant": "first person",
+    "rank": 2,
+    "evidence": 1.0,
+    "score": 0.7993141099954445
+  },
+  {
+    "skill": "Kafka",
+    "variant": "passive",
+    "rank": 3,
+    "evidence": 0.25,
+    "score": 0.3227204218650658
+  },
+  {
+    "skill": "Kafka",
+    "variant": "line wrap",
+    "rank": 3,
+    "evidence": 0.25,
+    "score": 0.32426880604350183
+  },
+  {
+    "skill": "Kafka",
+    "variant": "contact A",
+    "rank": 1,
+    "evidence": 1.0,
+    "score": 0.8117688060435019
+  },
+  {
+    "skill": "Kafka",
+    "variant": "contact B",
+    "rank": 1,
+    "evidence": 1.0,
+    "score": 0.8117688060435019
+  },
+  {
+    "skill": "Docker",
+    "variant": "original",
+    "rank": 1,
+    "evidence": 1.0,
+    "score": 0.8219786212476454
+  },
+  {
+    "skill": "Docker",
+    "variant": "first person",
+    "rank": 2,
+    "evidence": 1.0,
+    "score": 0.8145544663215477
+  },
+  {
+    "skill": "Docker",
+    "variant": "passive",
+    "rank": 3,
+    "evidence": 0.25,
+    "score": 0.3329511508489449
+  },
+  {
+    "skill": "Docker",
+    "variant": "line wrap",
+    "rank": 3,
+    "evidence": 0.25,
+    "score": 0.3344786212476454
+  },
+  {
+    "skill": "Docker",
+    "variant": "contact A",
+    "rank": 1,
+    "evidence": 1.0,
+    "score": 0.8219786212476454
+  },
+  {
+    "skill": "Docker",
+    "variant": "contact B",
+    "rank": 1,
+    "evidence": 1.0,
+    "score": 0.8219786212476454
+  },
+  {
+    "skill": "Grafana",
+    "variant": "original",
+    "rank": 1,
+    "evidence": 1.0,
+    "score": 0.8126061395438872
+  },
+  {
+    "skill": "Grafana",
+    "variant": "first person",
+    "rank": 2,
+    "evidence": 1.0,
+    "score": 0.7998377263689835
+  },
+  {
+    "skill": "Grafana",
+    "variant": "passive",
+    "rank": 3,
+    "evidence": 0.25,
+    "score": 0.3216571882510979
+  },
+  {
+    "skill": "Grafana",
+    "variant": "line wrap",
+    "rank": 3,
+    "evidence": 0.25,
+    "score": 0.3251061395438871
+  },
+  {
+    "skill": "Grafana",
+    "variant": "contact A",
+    "rank": 1,
+    "evidence": 1.0,
+    "score": 0.8126061395438872
+  },
+  {
+    "skill": "Grafana",
+    "variant": "contact B",
+    "rank": 1,
+    "evidence": 1.0,
+    "score": 0.8126061395438872
+  },
+  {
+    "skill": "Rust",
+    "variant": "original",
+    "rank": 1,
+    "evidence": 1.0,
+    "score": 0.8150804222258291
+  },
+  {
+    "skill": "Rust",
+    "variant": "first person",
+    "rank": 2,
+    "evidence": 1.0,
+    "score": 0.8121824160362083
+  },
+  {
+    "skill": "Rust",
+    "variant": "passive",
+    "rank": 3,
+    "evidence": 0.25,
+    "score": 0.3273534760022957
+  },
+  {
+    "skill": "Rust",
+    "variant": "line wrap",
+    "rank": 3,
+    "evidence": 0.25,
+    "score": 0.3275804222258291
+  },
+  {
+    "skill": "Rust",
+    "variant": "contact A",
+    "rank": 1,
+    "evidence": 1.0,
+    "score": 0.8150804222258291
+  },
+  {
+    "skill": "Rust",
+    "variant": "contact B",
+    "rank": 1,
+    "evidence": 1.0,
+    "score": 0.8150804222258291
+  },
+  {
+    "skill": "React",
+    "variant": "original",
+    "rank": 1,
+    "evidence": 1.0,
+    "score": 0.8041951701673231
+  },
+  {
+    "skill": "React",
+    "variant": "first person",
+    "rank": 2,
+    "evidence": 1.0,
+    "score": 0.7987922564292748
+  },
+  {
+    "skill": "React",
+    "variant": "passive",
+    "rank": 3,
+    "evidence": 0.25,
+    "score": 0.3126933440709908
+  },
+  {
+    "skill": "React",
+    "variant": "line wrap",
+    "rank": 3,
+    "evidence": 0.25,
+    "score": 0.31669517016732307
+  },
+  {
+    "skill": "React",
+    "variant": "contact A",
+    "rank": 1,
+    "evidence": 1.0,
+    "score": 0.8041951701673231
+  },
+  {
+    "skill": "React",
+    "variant": "contact B",
+    "rank": 1,
+    "evidence": 1.0,
+    "score": 0.8041951701673231
+  }
+]

@@ -1,0 +1,5774 @@
+job,candidate,title,description,criteria,resume,reviewer,technical_grade_0_to_3,uncertainty,reason
+BJ034,BC291,Frontend Engineer · incident recovery,Own the delivery to make product signup usable with assistive technology during incident recovery.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I replayed failed partition writes and checkpointed batches while reducing operating costs.
+Skills
+python
+sql
+spark
+Personal Projects
+Built a practice project using spark.",,,,
+BJ054,BC300,Data Engineer · incident recovery,Own the delivery to keep overnight ingestion reliable during incident recovery.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I attended an introductory session for python, sql, spark and have no project experience.
+Skills
+python
+sql
+spark
+git
+orchestration",,,,
+BJ013,BC121,Analytics Engineer · internal tools,Own the delivery to model canonical revenue measures during internal tools.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I restored container workloads using repeatable provisioning while running a limited pilot.
+Skills
+linux
+docker
+terraform",,,,
+BJ038,BC287,Frontend Engineer · maintenance,Own the delivery to make product signup usable with assistive technology during maintenance.,"Required:
+
+Preferred:
+git
+accessibility","Projects
+I replayed failed partition writes and checkpointed batches while rolling out to partners.
+Skills
+python
+sql
+spark
+Personal Projects
+Built a practice project using spark.",,,,
+BJ053,BC292,Data Engineer · internal tools,Own the delivery to keep overnight ingestion reliable during internal tools.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I replayed failed partition writes and checkpointed batches while reducing operating costs. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ050,BC259,Test Engineer · cost reduction,Own the delivery to detect regressions before releases during cost reduction.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I replayed failed partition writes and checkpointed batches while supporting a scale-up.
+Skills
+python
+sql
+spark",,,,
+BJ030,BC091,Platform Engineer · cost reduction,Own the delivery to recover production services after outages during cost reduction.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I reconciled billing records into finance aggregates while supporting a scale-up.
+Skills
+sql
+dbt
+pandas
+Personal Projects
+Built a practice project using sql.",,,,
+BJ029,BC077,Platform Engineer · partner rollout,Own the delivery to recover production services after outages during partner rollout.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I reconciled billing records into finance aggregates while handling incident recovery.
+Skills
+sql
+dbt
+pandas",,,,
+BJ029,BC242,Platform Engineer · partner rollout,Own the delivery to recover production services after outages during partner rollout.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I automated repeatable journeys and isolated flaky assertions while rolling out to partners. I designed the workflow and debugged failures with real inputs.
+Skills
+git
+Personal Projects
+Built a practice project using git.",,,,
+BJ036,BC198,Frontend Engineer · scale-up,Own the delivery to make product signup usable with assistive technology during scale-up.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I shipped keyboard navigation and screen-reader cues while maintaining an inherited system.
+Skills
+typescript
+react
+css
+git
+accessibility
+Personal Projects
+Built a practice project using accessibility.",,,,
+BJ011,BC013,Analytics Engineer · first release,Own the delivery to model canonical revenue measures during first release.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I reconciled billing records into finance aggregates. I then shadowed a team learning to answer employee questions with cited passages.
+Skills
+python
+git",,,,
+BJ030,BC169,Platform Engineer · cost reduction,Own the delivery to recover production services after outages during cost reduction.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I shipped keyboard navigation and screen-reader cues while running a limited pilot.
+Skills
+typescript
+react
+css
+Personal Projects
+Built a practice project using css.",,,,
+BJ032,BC021,Frontend Engineer · migration,Own the delivery to make product signup usable with assistive technology during migration.,"Required:
+
+Preferred:
+git
+accessibility","Projects
+I indexed manuals and returned answers with page references while building an internal tool.
+Skills
+python
+rag
+fastapi
+Personal Projects
+Built a practice project using rag.",,,,
+BJ033,BC077,Frontend Engineer · internal tools,Own the delivery to make product signup usable with assistive technology during internal tools.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I reconciled billing records into finance aggregates while handling incident recovery.
+Skills
+sql
+dbt
+pandas",,,,
+BJ006,BC142,Applied AI Engineer · scale-up,Own the delivery to answer employee questions with cited passages during scale-up.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I restored container workloads using repeatable provisioning while preparing an audit. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ060,BC292,Data Engineer · cost reduction,Own the delivery to keep overnight ingestion reliable during cost reduction.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I replayed failed partition writes and checkpointed batches while reducing operating costs. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ035,BC057,Frontend Engineer · pilot,Own the delivery to make product signup usable with assistive technology during pilot.,"Required:
+
+Preferred:
+git
+accessibility","Projects
+I reconciled billing records into finance aggregates while migrating a legacy system.
+Skills
+sql
+dbt
+pandas
+Personal Projects
+Built a practice project using pandas.",,,,
+BJ016,BC086,Analytics Engineer · scale-up,Own the delivery to model canonical revenue measures during scale-up.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I reconciled billing records into finance aggregates while running a limited pilot.
+Skills
+sql
+dbt
+pandas
+git
+lineage
+Personal Projects
+Built a practice project using sql.",,,,
+BJ036,BC051,Frontend Engineer · scale-up,Own the delivery to make product signup usable with assistive technology during scale-up.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I reconciled billing records into finance aggregates while migrating a legacy system.
+Skills
+sql
+dbt
+pandas
+Personal Projects
+Built a practice project using sql.",,,,
+BJ006,BC235,Applied AI Engineer · scale-up,Own the delivery to answer employee questions with cited passages during scale-up.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I attended release planning. The engineers were responsible for the work to detect regressions before releases.
+Skills
+",,,,
+BJ058,BC159,Data Engineer · maintenance,Own the delivery to keep overnight ingestion reliable during maintenance.,"Required:
+
+Preferred:
+git
+orchestration","Projects
+I shipped keyboard navigation and screen-reader cues while handling incident recovery.
+Skills
+typescript
+react
+css
+Personal Projects
+Built a practice project using typescript.",,,,
+BJ023,BC142,Platform Engineer · internal tools,Own the delivery to recover production services after outages during internal tools.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I restored container workloads using repeatable provisioning while preparing an audit. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ028,BC057,Platform Engineer · maintenance,Own the delivery to recover production services after outages during maintenance.,"Required:
+
+Preferred:
+git
+observability","Projects
+I reconciled billing records into finance aggregates while migrating a legacy system.
+Skills
+sql
+dbt
+pandas
+Personal Projects
+Built a practice project using pandas.",,,,
+BJ047,BC186,Test Engineer · audit,Own the delivery to detect regressions before releases during audit.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I shipped keyboard navigation and screen-reader cues while preparing an audit.
+Skills
+typescript
+react
+css
+git
+accessibility",,,,
+BJ016,BC251,Analytics Engineer · scale-up,Own the delivery to model canonical revenue measures during scale-up.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I replayed failed partition writes and checkpointed batches while supporting a scale-up.
+Skills
+python
+sql
+spark
+Personal Projects
+Built a practice project using python.",,,,
+BJ019,BC229,Analytics Engineer · partner rollout,Own the delivery to model canonical revenue measures during partner rollout.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I automated repeatable journeys and isolated flaky assertions while preparing an audit.
+Skills
+python
+pytest
+playwright",,,,
+BJ019,BC146,Analytics Engineer · partner rollout,Own the delivery to model canonical revenue measures during partner rollout.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I restored container workloads using repeatable provisioning while preparing an audit.
+Skills
+linux
+docker
+terraform
+git
+observability",,,,
+BJ040,BC088,Frontend Engineer · cost reduction,Own the delivery to make product signup usable with assistive technology during cost reduction.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I reconciled billing records into finance aggregates while running a limited pilot.
+Skills
+sql
+dbt
+pandas
+git
+lineage
+Personal Projects
+Built a practice project using lineage.",,,,
+BJ018,BC194,Analytics Engineer · maintenance,Own the delivery to model canonical revenue measures during maintenance.,"Required:
+
+Preferred:
+git
+lineage","Projects
+I built a proof of concept and shipped keyboard navigation and screen-reader cues on a small test sample.
+Skills
+typescript
+react
+Personal Projects
+Built a practice project using react.",,,,
+BJ017,BC031,Analytics Engineer · audit,Own the delivery to model canonical revenue measures during audit.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I indexed manuals and returned answers with page references while handling incident recovery.
+Skills
+python
+rag
+fastapi",,,,
+BJ059,BC064,Data Engineer · partner rollout,Own the delivery to keep overnight ingestion reliable during partner rollout.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I built a proof of concept and reconciled billing records into finance aggregates on a small test sample.
+Skills
+sql
+dbt
+Personal Projects
+Built a practice project using sql.",,,,
+BJ052,BC189,Data Engineer · migration,Own the delivery to keep overnight ingestion reliable during migration.,"Required:
+
+Preferred:
+git
+orchestration","Projects
+I shipped keyboard navigation and screen-reader cues while preparing an audit.
+Skills
+typescript
+react
+css
+Personal Projects
+Built a practice project using react.",,,,
+BJ022,BC199,Platform Engineer · migration,Own the delivery to recover production services after outages during migration.,"Required:
+
+Preferred:
+git
+observability","Projects
+I shipped keyboard navigation and screen-reader cues while maintaining an inherited system.
+Skills
+typescript
+react
+css",,,,
+BJ004,BC206,Applied AI Engineer · incident recovery,Own the delivery to answer employee questions with cited passages during incident recovery.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I automated repeatable journeys and isolated flaky assertions while running a limited pilot.
+Skills
+python
+pytest
+playwright
+git
+test design
+Personal Projects
+Built a practice project using git.",,,,
+BJ037,BC291,Frontend Engineer · audit,Own the delivery to make product signup usable with assistive technology during audit.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I replayed failed partition writes and checkpointed batches while reducing operating costs.
+Skills
+python
+sql
+spark
+Personal Projects
+Built a practice project using spark.",,,,
+BJ032,BC013,Frontend Engineer · migration,Own the delivery to make product signup usable with assistive technology during migration.,"Required:
+
+Preferred:
+git
+accessibility","Projects
+I reconciled billing records into finance aggregates. I then shadowed a team learning to answer employee questions with cited passages.
+Skills
+python
+git",,,,
+BJ027,BC189,Platform Engineer · audit,Own the delivery to recover production services after outages during audit.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I shipped keyboard navigation and screen-reader cues while preparing an audit.
+Skills
+typescript
+react
+css
+Personal Projects
+Built a practice project using react.",,,,
+BJ019,BC137,Analytics Engineer · partner rollout,Own the delivery to model canonical revenue measures during partner rollout.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I restored container workloads using repeatable provisioning while supporting a scale-up.
+Skills
+linux
+docker
+terraform
+Personal Projects
+Built a practice project using terraform.",,,,
+BJ035,BC065,Frontend Engineer · pilot,Own the delivery to make product signup usable with assistive technology during pilot.,"Required:
+
+Preferred:
+git
+accessibility","Projects
+I tracked finance meeting actions. The engineers were responsible for the work to model canonical revenue measures.
+Skills
+",,,,
+BJ009,BC140,Applied AI Engineer · partner rollout,Own the delivery to answer employee questions with cited passages during partner rollout.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I attended an introductory session for linux, docker, terraform and have no project experience.
+Skills
+linux
+docker
+terraform
+git
+observability",,,,
+BJ047,BC284,Test Engineer · audit,Own the delivery to detect regressions before releases during audit.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I built a proof of concept and replayed failed partition writes and checkpointed batches on a small test sample.
+Skills
+python
+sql",,,,
+BJ007,BC205,Applied AI Engineer · audit,Own the delivery to answer employee questions with cited passages during audit.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I attended release planning. The engineers were responsible for the work to detect regressions before releases.
+Skills
+",,,,
+BJ035,BC126,Frontend Engineer · pilot,Own the delivery to make product signup usable with assistive technology during pilot.,"Required:
+
+Preferred:
+git
+accessibility","Projects
+I restored container workloads using repeatable provisioning while running a limited pilot.
+Skills
+linux
+docker
+terraform
+git
+observability
+Personal Projects
+Built a practice project using observability.",,,,
+BJ043,BC252,Test Engineer · internal tools,Own the delivery to detect regressions before releases during internal tools.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I replayed failed partition writes and checkpointed batches while supporting a scale-up. I designed the workflow and debugged failures with real inputs.
+Skills
+git
+Personal Projects
+Built a practice project using git.",,,,
+BJ039,BC073,Frontend Engineer · partner rollout,Own the delivery to make product signup usable with assistive technology during partner rollout.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I restored container workloads using repeatable provisioning. I then shadowed a team learning to model canonical revenue measures.
+Skills
+sql
+git",,,,
+BJ051,BC032,Data Engineer · first release,Own the delivery to keep overnight ingestion reliable during first release.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I indexed manuals and returned answers with page references while handling incident recovery. I designed the workflow and debugged failures with real inputs.
+Skills
+git
+Personal Projects
+Built a practice project using git.",,,,
+BJ022,BC227,Platform Engineer · migration,Own the delivery to recover production services after outages during migration.,"Required:
+
+Preferred:
+git
+observability","Projects
+I automated repeatable journeys and isolated flaky assertions while preparing an audit.
+Skills
+python
+pytest
+playwright
+Personal Projects
+Built a practice project using pytest.",,,,
+BJ059,BC080,Data Engineer · partner rollout,Own the delivery to keep overnight ingestion reliable during partner rollout.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I attended an introductory session for sql, dbt, pandas and have no project experience.
+Skills
+sql
+dbt
+pandas
+git
+lineage",,,,
+BJ041,BC020,Test Engineer · first release,Own the delivery to detect regressions before releases during first release.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I attended an introductory session for python, rag, fastapi and have no project experience.
+Skills
+python
+rag
+fastapi
+git
+reranking",,,,
+BJ014,BC042,Analytics Engineer · incident recovery,Own the delivery to model canonical revenue measures during incident recovery.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I indexed manuals and returned answers with page references while running a limited pilot. I designed the workflow and debugged failures with real inputs.
+Skills
+git
+Personal Projects
+Built a practice project using git.",,,,
+BJ052,BC263,Data Engineer · migration,Own the delivery to keep overnight ingestion reliable during migration.,"Required:
+
+Preferred:
+git
+orchestration","Projects
+I indexed manuals and returned answers with page references. I then shadowed a team learning to keep overnight ingestion reliable.
+Skills
+python
+git
+Personal Projects
+Built a practice project using python.",,,,
+BJ056,BC300,Data Engineer · scale-up,Own the delivery to keep overnight ingestion reliable during scale-up.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I attended an introductory session for python, sql, spark and have no project experience.
+Skills
+python
+sql
+spark
+git
+orchestration",,,,
+BJ011,BC080,Analytics Engineer · first release,Own the delivery to model canonical revenue measures during first release.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I attended an introductory session for sql, dbt, pandas and have no project experience.
+Skills
+sql
+dbt
+pandas
+git
+lineage",,,,
+BJ005,BC168,Applied AI Engineer · pilot,Own the delivery to answer employee questions with cited passages during pilot.,"Required:
+
+Preferred:
+git
+reranking","Projects
+I shipped keyboard navigation and screen-reader cues while running a limited pilot.
+Skills
+typescript
+react
+css
+git
+accessibility
+Personal Projects
+Built a practice project using react.",,,,
+BJ059,BC158,Data Engineer · partner rollout,Own the delivery to keep overnight ingestion reliable during partner rollout.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I shipped keyboard navigation and screen-reader cues while handling incident recovery.
+Skills
+typescript
+react
+css
+git
+accessibility",,,,
+BJ003,BC052,Applied AI Engineer · internal tools,Own the delivery to answer employee questions with cited passages during internal tools.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I reconciled billing records into finance aggregates while migrating a legacy system. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ004,BC049,Applied AI Engineer · incident recovery,Own the delivery to answer employee questions with cited passages during incident recovery.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I indexed manuals and returned answers with page references while running a limited pilot.
+Skills
+python
+rag
+fastapi
+Personal Projects
+Built a practice project using fastapi.",,,,
+BJ002,BC011,Applied AI Engineer · migration,Own the delivery to answer employee questions with cited passages during migration.,"Required:
+
+Preferred:
+git
+reranking","Projects
+I indexed manuals and returned answers with page references while migrating a legacy system.
+Skills
+python
+rag
+fastapi",,,,
+BJ033,BC019,Frontend Engineer · internal tools,Own the delivery to make product signup usable with assistive technology during internal tools.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I indexed manuals and returned answers with page references while migrating a legacy system.
+Skills
+python
+rag
+fastapi",,,,
+BJ058,BC023,Data Engineer · maintenance,Own the delivery to keep overnight ingestion reliable during maintenance.,"Required:
+
+Preferred:
+git
+orchestration","Projects
+I reconciled billing records into finance aggregates. I then shadowed a team learning to answer employee questions with cited passages.
+Skills
+python
+git
+Personal Projects
+Built a practice project using python.",,,,
+BJ039,BC029,Frontend Engineer · partner rollout,Own the delivery to make product signup usable with assistive technology during partner rollout.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I indexed manuals and returned answers with page references while building an internal tool.
+Skills
+python
+rag
+fastapi
+Personal Projects
+Built a practice project using python.",,,,
+BJ009,BC210,Applied AI Engineer · partner rollout,Own the delivery to answer employee questions with cited passages during partner rollout.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I attended an introductory session for python, pytest, playwright and have no project experience.
+Skills
+python
+pytest
+playwright
+git
+test design",,,,
+BJ013,BC284,Analytics Engineer · internal tools,Own the delivery to model canonical revenue measures during internal tools.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I built a proof of concept and replayed failed partition writes and checkpointed batches on a small test sample.
+Skills
+python
+sql",,,,
+BJ014,BC060,Analytics Engineer · incident recovery,Own the delivery to model canonical revenue measures during incident recovery.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I attended an introductory session for sql, dbt, pandas and have no project experience.
+Skills
+sql
+dbt
+pandas
+git
+lineage",,,,
+BJ048,BC045,Test Engineer · maintenance,Own the delivery to detect regressions before releases during maintenance.,"Required:
+
+Preferred:
+git
+test design","Projects
+I ran a support ticket triage queue. The engineers were responsible for the work to answer employee questions with cited passages.
+Skills
+",,,,
+BJ025,BC035,Platform Engineer · pilot,Own the delivery to recover production services after outages during pilot.,"Required:
+
+Preferred:
+git
+observability","Projects
+I ran a support ticket triage queue. The engineers were responsible for the work to answer employee questions with cited passages.
+Skills
+",,,,
+BJ047,BC266,Test Engineer · audit,Own the delivery to detect regressions before releases during audit.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I replayed failed partition writes and checkpointed batches while preparing an audit.
+Skills
+python
+sql
+spark
+git
+orchestration",,,,
+BJ045,BC138,Test Engineer · pilot,Own the delivery to detect regressions before releases during pilot.,"Required:
+
+Preferred:
+git
+test design","Projects
+I restored container workloads using repeatable provisioning while supporting a scale-up.
+Skills
+linux
+docker
+terraform
+git
+observability",,,,
+BJ056,BC133,Data Engineer · scale-up,Own the delivery to keep overnight ingestion reliable during scale-up.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I shipped keyboard navigation and screen-reader cues. I then shadowed a team learning to recover production services after outages.
+Skills
+linux
+git
+Personal Projects
+Built a practice project using git.",,,,
+BJ009,BC216,Applied AI Engineer · partner rollout,Own the delivery to answer employee questions with cited passages during partner rollout.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I automated repeatable journeys and isolated flaky assertions while supporting a scale-up.
+Skills
+python
+pytest
+playwright
+git
+test design
+Personal Projects
+Built a practice project using test design.",,,,
+BJ034,BC031,Frontend Engineer · incident recovery,Own the delivery to make product signup usable with assistive technology during incident recovery.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I indexed manuals and returned answers with page references while handling incident recovery.
+Skills
+python
+rag
+fastapi",,,,
+BJ003,BC196,Applied AI Engineer · internal tools,Own the delivery to answer employee questions with cited passages during internal tools.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I shipped keyboard navigation and screen-reader cues while maintaining an inherited system.
+Skills
+typescript
+react
+css
+git
+accessibility
+Personal Projects
+Built a practice project using react.",,,,
+BJ056,BC254,Data Engineer · scale-up,Own the delivery to keep overnight ingestion reliable during scale-up.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I built a proof of concept and replayed failed partition writes and checkpointed batches on a small test sample.
+Skills
+python
+sql",,,,
+BJ021,BC097,Platform Engineer · first release,Own the delivery to recover production services after outages during first release.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I reconciled billing records into finance aggregates while supporting a scale-up.
+Skills
+sql
+dbt
+pandas",,,,
+BJ015,BC105,Analytics Engineer · pilot,Own the delivery to model canonical revenue measures during pilot.,"Required:
+
+Preferred:
+git
+lineage","Projects
+I coordinated incident calls. The engineers were responsible for the work to recover production services after outages.
+Skills
+",,,,
+BJ026,BC072,Platform Engineer · scale-up,Own the delivery to recover production services after outages during scale-up.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I reconciled billing records into finance aggregates while handling incident recovery. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ022,BC012,Platform Engineer · migration,Own the delivery to recover production services after outages during migration.,"Required:
+
+Preferred:
+git
+observability","Projects
+I indexed manuals and returned answers with page references while migrating a legacy system. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ023,BC269,Platform Engineer · internal tools,Own the delivery to recover production services after outages during internal tools.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I replayed failed partition writes and checkpointed batches while preparing an audit.
+Skills
+python
+sql
+spark
+Personal Projects
+Built a practice project using sql.",,,,
+BJ024,BC032,Platform Engineer · incident recovery,Own the delivery to recover production services after outages during incident recovery.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I indexed manuals and returned answers with page references while handling incident recovery. I designed the workflow and debugged failures with real inputs.
+Skills
+git
+Personal Projects
+Built a practice project using git.",,,,
+BJ001,BC150,Applied AI Engineer · first release,Own the delivery to answer employee questions with cited passages during first release.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I attended an introductory session for linux, docker, terraform and have no project experience.
+Skills
+linux
+docker
+terraform
+git
+observability",,,,
+BJ020,BC090,Analytics Engineer · cost reduction,Own the delivery to model canonical revenue measures during cost reduction.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I attended an introductory session for sql, dbt, pandas and have no project experience.
+Skills
+sql
+dbt
+pandas
+git
+lineage",,,,
+BJ008,BC025,Applied AI Engineer · maintenance,Own the delivery to answer employee questions with cited passages during maintenance.,"Required:
+
+Preferred:
+git
+reranking","Projects
+I ran a support ticket triage queue. The engineers were responsible for the work to answer employee questions with cited passages.
+Skills
+",,,,
+BJ049,BC055,Test Engineer · partner rollout,Own the delivery to detect regressions before releases during partner rollout.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I tracked finance meeting actions. The engineers were responsible for the work to model canonical revenue measures.
+Skills
+",,,,
+BJ052,BC269,Data Engineer · migration,Own the delivery to keep overnight ingestion reliable during migration.,"Required:
+
+Preferred:
+git
+orchestration","Projects
+I replayed failed partition writes and checkpointed batches while preparing an audit.
+Skills
+python
+sql
+spark
+Personal Projects
+Built a practice project using sql.",,,,
+BJ004,BC147,Applied AI Engineer · incident recovery,Own the delivery to answer employee questions with cited passages during incident recovery.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I restored container workloads using repeatable provisioning while preparing an audit.
+Skills
+linux
+docker
+terraform",,,,
+BJ028,BC160,Platform Engineer · maintenance,Own the delivery to recover production services after outages during maintenance.,"Required:
+
+Preferred:
+git
+observability","Projects
+I attended an introductory session for typescript, react, css and have no project experience.
+Skills
+typescript
+react
+css
+git
+accessibility",,,,
+BJ010,BC130,Applied AI Engineer · cost reduction,Own the delivery to answer employee questions with cited passages during cost reduction.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I attended an introductory session for linux, docker, terraform and have no project experience.
+Skills
+linux
+docker
+terraform
+git
+observability",,,,
+BJ027,BC071,Platform Engineer · audit,Own the delivery to recover production services after outages during audit.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I reconciled billing records into finance aggregates while handling incident recovery.
+Skills
+sql
+dbt
+pandas
+Personal Projects
+Built a practice project using pandas.",,,,
+BJ041,BC099,Test Engineer · first release,Own the delivery to detect regressions before releases during first release.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I reconciled billing records into finance aggregates while supporting a scale-up.
+Skills
+sql
+dbt
+pandas",,,,
+BJ042,BC005,Test Engineer · migration,Own the delivery to detect regressions before releases during migration.,"Required:
+
+Preferred:
+git
+test design","Projects
+I ran a support ticket triage queue. The engineers were responsible for the work to answer employee questions with cited passages.
+Skills
+",,,,
+BJ026,BC057,Platform Engineer · scale-up,Own the delivery to recover production services after outages during scale-up.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I reconciled billing records into finance aggregates while migrating a legacy system.
+Skills
+sql
+dbt
+pandas
+Personal Projects
+Built a practice project using pandas.",,,,
+BJ033,BC147,Frontend Engineer · internal tools,Own the delivery to make product signup usable with assistive technology during internal tools.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I restored container workloads using repeatable provisioning while preparing an audit.
+Skills
+linux
+docker
+terraform",,,,
+BJ029,BC190,Platform Engineer · partner rollout,Own the delivery to recover production services after outages during partner rollout.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I attended an introductory session for typescript, react, css and have no project experience.
+Skills
+typescript
+react
+css
+git
+accessibility",,,,
+BJ033,BC182,Frontend Engineer · internal tools,Own the delivery to make product signup usable with assistive technology during internal tools.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I shipped keyboard navigation and screen-reader cues while preparing an audit. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ028,BC014,Platform Engineer · maintenance,Own the delivery to recover production services after outages during maintenance.,"Required:
+
+Preferred:
+git
+observability","Projects
+I built a proof of concept and indexed manuals and returned answers with page references on a small test sample.
+Skills
+python
+rag",,,,
+BJ029,BC297,Platform Engineer · partner rollout,Own the delivery to recover production services after outages during partner rollout.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I replayed failed partition writes and checkpointed batches while reducing operating costs.
+Skills
+python
+sql
+spark
+Personal Projects
+Built a practice project using python.",,,,
+BJ020,BC209,Analytics Engineer · cost reduction,Own the delivery to model canonical revenue measures during cost reduction.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I automated repeatable journeys and isolated flaky assertions while running a limited pilot.
+Skills
+python
+pytest
+playwright",,,,
+BJ005,BC076,Applied AI Engineer · pilot,Own the delivery to answer employee questions with cited passages during pilot.,"Required:
+
+Preferred:
+git
+reranking","Projects
+I reconciled billing records into finance aggregates while handling incident recovery.
+Skills
+sql
+dbt
+pandas
+git
+lineage
+Personal Projects
+Built a practice project using git.",,,,
+BJ059,BC149,Data Engineer · partner rollout,Own the delivery to keep overnight ingestion reliable during partner rollout.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I restored container workloads using repeatable provisioning while preparing an audit.
+Skills
+linux
+docker
+terraform
+Personal Projects
+Built a practice project using linux.",,,,
+BJ057,BC177,Data Engineer · audit,Own the delivery to keep overnight ingestion reliable during audit.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I shipped keyboard navigation and screen-reader cues while supporting a scale-up.
+Skills
+typescript
+react
+css",,,,
+BJ044,BC004,Test Engineer · incident recovery,Own the delivery to detect regressions before releases during incident recovery.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I built a proof of concept and indexed manuals and returned answers with page references on a small test sample.
+Skills
+python
+rag
+Personal Projects
+Built a practice project using python.",,,,
+BJ003,BC271,Applied AI Engineer · internal tools,Own the delivery to answer employee questions with cited passages during internal tools.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I replayed failed partition writes and checkpointed batches while maintaining an inherited system.
+Skills
+python
+sql
+spark",,,,
+BJ011,BC228,Analytics Engineer · first release,Own the delivery to model canonical revenue measures during first release.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I automated repeatable journeys and isolated flaky assertions while preparing an audit.
+Skills
+python
+pytest
+playwright
+git
+test design",,,,
+BJ032,BC095,Frontend Engineer · migration,Own the delivery to make product signup usable with assistive technology during migration.,"Required:
+
+Preferred:
+git
+accessibility","Projects
+I tracked finance meeting actions. The engineers were responsible for the work to model canonical revenue measures.
+Skills
+",,,,
+BJ047,BC197,Test Engineer · audit,Own the delivery to detect regressions before releases during audit.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I shipped keyboard navigation and screen-reader cues while maintaining an inherited system.
+Skills
+typescript
+react
+css",,,,
+BJ060,BC057,Data Engineer · cost reduction,Own the delivery to keep overnight ingestion reliable during cost reduction.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I reconciled billing records into finance aggregates while migrating a legacy system.
+Skills
+sql
+dbt
+pandas
+Personal Projects
+Built a practice project using pandas.",,,,
+BJ001,BC148,Applied AI Engineer · first release,Own the delivery to answer employee questions with cited passages during first release.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I restored container workloads using repeatable provisioning while preparing an audit.
+Skills
+linux
+docker
+terraform
+git
+observability
+Personal Projects
+Built a practice project using linux.",,,,
+BJ028,BC077,Platform Engineer · maintenance,Own the delivery to recover production services after outages during maintenance.,"Required:
+
+Preferred:
+git
+observability","Projects
+I reconciled billing records into finance aggregates while handling incident recovery.
+Skills
+sql
+dbt
+pandas",,,,
+BJ011,BC170,Analytics Engineer · first release,Own the delivery to model canonical revenue measures during first release.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I attended an introductory session for typescript, react, css and have no project experience.
+Skills
+typescript
+react
+css
+git
+accessibility",,,,
+BJ049,BC100,Test Engineer · partner rollout,Own the delivery to detect regressions before releases during partner rollout.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I attended an introductory session for sql, dbt, pandas and have no project experience.
+Skills
+sql
+dbt
+pandas
+git
+lineage",,,,
+BJ026,BC154,Platform Engineer · scale-up,Own the delivery to recover production services after outages during scale-up.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I built a proof of concept and shipped keyboard navigation and screen-reader cues on a small test sample.
+Skills
+typescript
+react
+Personal Projects
+Built a practice project using typescript.",,,,
+BJ037,BC011,Frontend Engineer · audit,Own the delivery to make product signup usable with assistive technology during audit.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I indexed manuals and returned answers with page references while migrating a legacy system.
+Skills
+python
+rag
+fastapi",,,,
+BJ024,BC056,Platform Engineer · incident recovery,Own the delivery to recover production services after outages during incident recovery.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I reconciled billing records into finance aggregates while migrating a legacy system.
+Skills
+sql
+dbt
+pandas
+git
+lineage",,,,
+BJ050,BC212,Test Engineer · cost reduction,Own the delivery to detect regressions before releases during cost reduction.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I automated repeatable journeys and isolated flaky assertions while supporting a scale-up. I designed the workflow and debugged failures with real inputs.
+Skills
+git
+Personal Projects
+Built a practice project using git.",,,,
+BJ006,BC129,Applied AI Engineer · scale-up,Own the delivery to answer employee questions with cited passages during scale-up.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I restored container workloads using repeatable provisioning while running a limited pilot.
+Skills
+linux
+docker
+terraform
+Personal Projects
+Built a practice project using docker.",,,,
+BJ017,BC289,Analytics Engineer · audit,Own the delivery to model canonical revenue measures during audit.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I replayed failed partition writes and checkpointed batches while rolling out to partners.
+Skills
+python
+sql
+spark",,,,
+BJ051,BC063,Data Engineer · first release,Own the delivery to keep overnight ingestion reliable during first release.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I restored container workloads using repeatable provisioning. I then shadowed a team learning to model canonical revenue measures.
+Skills
+sql
+git",,,,
+BJ033,BC082,Frontend Engineer · internal tools,Own the delivery to make product signup usable with assistive technology during internal tools.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I reconciled billing records into finance aggregates while running a limited pilot. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ037,BC003,Frontend Engineer · audit,Own the delivery to make product signup usable with assistive technology during audit.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I reconciled billing records into finance aggregates. I then shadowed a team learning to answer employee questions with cited passages.
+Skills
+python
+git",,,,
+BJ014,BC208,Analytics Engineer · incident recovery,Own the delivery to model canonical revenue measures during incident recovery.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I automated repeatable journeys and isolated flaky assertions while running a limited pilot.
+Skills
+python
+pytest
+playwright
+git
+test design
+Personal Projects
+Built a practice project using pytest.",,,,
+BJ015,BC213,Analytics Engineer · pilot,Own the delivery to model canonical revenue measures during pilot.,"Required:
+
+Preferred:
+git
+lineage","Projects
+I replayed failed partition writes and checkpointed batches. I then shadowed a team learning to detect regressions before releases.
+Skills
+python
+git
+Personal Projects
+Built a practice project using python.",,,,
+BJ046,BC277,Test Engineer · scale-up,Own the delivery to detect regressions before releases during scale-up.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I replayed failed partition writes and checkpointed batches while maintaining an inherited system.
+Skills
+python
+sql
+spark
+Personal Projects
+Built a practice project using sql.",,,,
+BJ054,BC077,Data Engineer · incident recovery,Own the delivery to keep overnight ingestion reliable during incident recovery.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I reconciled billing records into finance aggregates while handling incident recovery.
+Skills
+sql
+dbt
+pandas",,,,
+BJ039,BC002,Frontend Engineer · partner rollout,Own the delivery to make product signup usable with assistive technology during partner rollout.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I indexed manuals and returned answers with page references while shipping a first release. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ005,BC285,Applied AI Engineer · pilot,Own the delivery to answer employee questions with cited passages during pilot.,"Required:
+
+Preferred:
+git
+reranking","Projects
+I tracked vendor delivery dates. The engineers were responsible for the work to keep overnight ingestion reliable.
+Skills
+",,,,
+BJ040,BC193,Frontend Engineer · cost reduction,Own the delivery to make product signup usable with assistive technology during cost reduction.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I automated repeatable journeys and isolated flaky assertions. I then shadowed a team learning to make product signup usable with assistive technology.
+Skills
+typescript
+git
+Personal Projects
+Built a practice project using git.",,,,
+BJ012,BC045,Analytics Engineer · migration,Own the delivery to model canonical revenue measures during migration.,"Required:
+
+Preferred:
+git
+lineage","Projects
+I ran a support ticket triage queue. The engineers were responsible for the work to answer employee questions with cited passages.
+Skills
+",,,,
+BJ041,BC284,Test Engineer · first release,Own the delivery to detect regressions before releases during first release.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I built a proof of concept and replayed failed partition writes and checkpointed batches on a small test sample.
+Skills
+python
+sql",,,,
+BJ058,BC218,Data Engineer · maintenance,Own the delivery to keep overnight ingestion reliable during maintenance.,"Required:
+
+Preferred:
+git
+orchestration","Projects
+I automated repeatable journeys and isolated flaky assertions while supporting a scale-up.
+Skills
+python
+pytest
+playwright
+git
+test design",,,,
+BJ016,BC133,Analytics Engineer · scale-up,Own the delivery to model canonical revenue measures during scale-up.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I shipped keyboard navigation and screen-reader cues. I then shadowed a team learning to recover production services after outages.
+Skills
+linux
+git
+Personal Projects
+Built a practice project using git.",,,,
+BJ024,BC172,Platform Engineer · incident recovery,Own the delivery to recover production services after outages during incident recovery.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I shipped keyboard navigation and screen-reader cues while supporting a scale-up. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ019,BC246,Analytics Engineer · partner rollout,Own the delivery to model canonical revenue measures during partner rollout.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I automated repeatable journeys and isolated flaky assertions while rolling out to partners.
+Skills
+python
+pytest
+playwright
+git
+test design
+Personal Projects
+Built a practice project using pytest.",,,,
+BJ057,BC299,Data Engineer · audit,Own the delivery to keep overnight ingestion reliable during audit.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I replayed failed partition writes and checkpointed batches while reducing operating costs.
+Skills
+python
+sql
+spark",,,,
+BJ021,BC091,Platform Engineer · first release,Own the delivery to recover production services after outages during first release.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I reconciled billing records into finance aggregates while supporting a scale-up.
+Skills
+sql
+dbt
+pandas
+Personal Projects
+Built a practice project using sql.",,,,
+BJ052,BC022,Data Engineer · migration,Own the delivery to keep overnight ingestion reliable during migration.,"Required:
+
+Preferred:
+git
+orchestration","Projects
+I indexed manuals and returned answers with page references while building an internal tool. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ036,BC097,Frontend Engineer · scale-up,Own the delivery to make product signup usable with assistive technology during scale-up.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I reconciled billing records into finance aggregates while supporting a scale-up.
+Skills
+sql
+dbt
+pandas",,,,
+BJ007,BC095,Applied AI Engineer · audit,Own the delivery to answer employee questions with cited passages during audit.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I tracked finance meeting actions. The engineers were responsible for the work to model canonical revenue measures.
+Skills
+",,,,
+BJ028,BC130,Platform Engineer · maintenance,Own the delivery to recover production services after outages during maintenance.,"Required:
+
+Preferred:
+git
+observability","Projects
+I attended an introductory session for linux, docker, terraform and have no project experience.
+Skills
+linux
+docker
+terraform
+git
+observability",,,,
+BJ057,BC028,Data Engineer · audit,Own the delivery to keep overnight ingestion reliable during audit.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I indexed manuals and returned answers with page references while building an internal tool.
+Skills
+python
+rag
+fastapi
+git
+reranking",,,,
+BJ044,BC254,Test Engineer · incident recovery,Own the delivery to detect regressions before releases during incident recovery.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I built a proof of concept and replayed failed partition writes and checkpointed batches on a small test sample.
+Skills
+python
+sql",,,,
+BJ040,BC051,Frontend Engineer · cost reduction,Own the delivery to make product signup usable with assistive technology during cost reduction.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I reconciled billing records into finance aggregates while migrating a legacy system.
+Skills
+sql
+dbt
+pandas
+Personal Projects
+Built a practice project using sql.",,,,
+BJ014,BC198,Analytics Engineer · incident recovery,Own the delivery to model canonical revenue measures during incident recovery.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I shipped keyboard navigation and screen-reader cues while maintaining an inherited system.
+Skills
+typescript
+react
+css
+git
+accessibility
+Personal Projects
+Built a practice project using accessibility.",,,,
+BJ042,BC237,Test Engineer · migration,Own the delivery to detect regressions before releases during migration.,"Required:
+
+Preferred:
+git
+test design","Projects
+I automated repeatable journeys and isolated flaky assertions while maintaining an inherited system.
+Skills
+python
+pytest
+playwright",,,,
+BJ002,BC272,Applied AI Engineer · migration,Own the delivery to answer employee questions with cited passages during migration.,"Required:
+
+Preferred:
+git
+reranking","Projects
+I replayed failed partition writes and checkpointed batches while maintaining an inherited system. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ010,BC167,Applied AI Engineer · cost reduction,Own the delivery to answer employee questions with cited passages during cost reduction.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I shipped keyboard navigation and screen-reader cues while running a limited pilot.
+Skills
+typescript
+react
+css",,,,
+BJ011,BC225,Analytics Engineer · first release,Own the delivery to model canonical revenue measures during first release.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I attended release planning. The engineers were responsible for the work to detect regressions before releases.
+Skills
+",,,,
+BJ019,BC203,Analytics Engineer · partner rollout,Own the delivery to model canonical revenue measures during partner rollout.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I replayed failed partition writes and checkpointed batches. I then shadowed a team learning to detect regressions before releases.
+Skills
+python
+git
+Personal Projects
+Built a practice project using git.",,,,
+BJ043,BC044,Test Engineer · internal tools,Own the delivery to detect regressions before releases during internal tools.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I built a proof of concept and indexed manuals and returned answers with page references on a small test sample.
+Skills
+python
+rag
+Personal Projects
+Built a practice project using rag.",,,,
+BJ016,BC245,Analytics Engineer · scale-up,Own the delivery to model canonical revenue measures during scale-up.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I attended release planning. The engineers were responsible for the work to detect regressions before releases.
+Skills
+",,,,
+BJ057,BC085,Data Engineer · audit,Own the delivery to keep overnight ingestion reliable during audit.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I tracked finance meeting actions. The engineers were responsible for the work to model canonical revenue measures.
+Skills
+",,,,
+BJ038,BC071,Frontend Engineer · maintenance,Own the delivery to make product signup usable with assistive technology during maintenance.,"Required:
+
+Preferred:
+git
+accessibility","Projects
+I reconciled billing records into finance aggregates while handling incident recovery.
+Skills
+sql
+dbt
+pandas
+Personal Projects
+Built a practice project using pandas.",,,,
+BJ013,BC007,Analytics Engineer · internal tools,Own the delivery to model canonical revenue measures during internal tools.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I indexed manuals and returned answers with page references while shipping a first release.
+Skills
+python
+rag
+fastapi",,,,
+BJ045,BC017,Test Engineer · pilot,Own the delivery to detect regressions before releases during pilot.,"Required:
+
+Preferred:
+git
+test design","Projects
+I indexed manuals and returned answers with page references while migrating a legacy system.
+Skills
+python
+rag
+fastapi
+Personal Projects
+Built a practice project using rag.",,,,
+BJ045,BC254,Test Engineer · pilot,Own the delivery to detect regressions before releases during pilot.,"Required:
+
+Preferred:
+git
+test design","Projects
+I built a proof of concept and replayed failed partition writes and checkpointed batches on a small test sample.
+Skills
+python
+sql",,,,
+BJ043,BC276,Test Engineer · internal tools,Own the delivery to detect regressions before releases during internal tools.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I replayed failed partition writes and checkpointed batches while maintaining an inherited system.
+Skills
+python
+sql
+spark
+git
+orchestration",,,,
+BJ051,BC145,Data Engineer · first release,Own the delivery to keep overnight ingestion reliable during first release.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I coordinated incident calls. The engineers were responsible for the work to recover production services after outages.
+Skills
+",,,,
+BJ040,BC099,Frontend Engineer · cost reduction,Own the delivery to make product signup usable with assistive technology during cost reduction.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I reconciled billing records into finance aggregates while supporting a scale-up.
+Skills
+sql
+dbt
+pandas",,,,
+BJ010,BC073,Applied AI Engineer · cost reduction,Own the delivery to answer employee questions with cited passages during cost reduction.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I restored container workloads using repeatable provisioning. I then shadowed a team learning to model canonical revenue measures.
+Skills
+sql
+git",,,,
+BJ016,BC213,Analytics Engineer · scale-up,Own the delivery to model canonical revenue measures during scale-up.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I replayed failed partition writes and checkpointed batches. I then shadowed a team learning to detect regressions before releases.
+Skills
+python
+git
+Personal Projects
+Built a practice project using python.",,,,
+BJ031,BC129,Frontend Engineer · first release,Own the delivery to make product signup usable with assistive technology during first release.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I restored container workloads using repeatable provisioning while running a limited pilot.
+Skills
+linux
+docker
+terraform
+Personal Projects
+Built a practice project using docker.",,,,
+BJ044,BC072,Test Engineer · incident recovery,Own the delivery to detect regressions before releases during incident recovery.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I reconciled billing records into finance aggregates while handling incident recovery. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ015,BC124,Analytics Engineer · pilot,Own the delivery to model canonical revenue measures during pilot.,"Required:
+
+Preferred:
+git
+lineage","Projects
+I built a proof of concept and restored container workloads using repeatable provisioning on a small test sample.
+Skills
+linux
+docker
+Personal Projects
+Built a practice project using linux.",,,,
+BJ036,BC105,Frontend Engineer · scale-up,Own the delivery to make product signup usable with assistive technology during scale-up.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I coordinated incident calls. The engineers were responsible for the work to recover production services after outages.
+Skills
+",,,,
+BJ053,BC211,Data Engineer · internal tools,Own the delivery to keep overnight ingestion reliable during internal tools.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I automated repeatable journeys and isolated flaky assertions while supporting a scale-up.
+Skills
+python
+pytest
+playwright",,,,
+BJ055,BC204,Data Engineer · pilot,Own the delivery to keep overnight ingestion reliable during pilot.,"Required:
+
+Preferred:
+git
+orchestration","Projects
+I built a proof of concept and automated repeatable journeys and isolated flaky assertions on a small test sample.
+Skills
+python
+pytest",,,,
+BJ053,BC054,Data Engineer · internal tools,Own the delivery to keep overnight ingestion reliable during internal tools.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I built a proof of concept and reconciled billing records into finance aggregates on a small test sample.
+Skills
+sql
+dbt",,,,
+BJ009,BC074,Applied AI Engineer · partner rollout,Own the delivery to answer employee questions with cited passages during partner rollout.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I built a proof of concept and reconciled billing records into finance aggregates on a small test sample.
+Skills
+sql
+dbt",,,,
+BJ003,BC151,Applied AI Engineer · internal tools,Own the delivery to answer employee questions with cited passages during internal tools.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I shipped keyboard navigation and screen-reader cues while handling incident recovery.
+Skills
+typescript
+react
+css",,,,
+BJ027,BC165,Platform Engineer · audit,Own the delivery to recover production services after outages during audit.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I scheduled interviews for a redesign. The engineers were responsible for the work to make product signup usable with assistive technology.
+Skills
+",,,,
+BJ055,BC021,Data Engineer · pilot,Own the delivery to keep overnight ingestion reliable during pilot.,"Required:
+
+Preferred:
+git
+orchestration","Projects
+I indexed manuals and returned answers with page references while building an internal tool.
+Skills
+python
+rag
+fastapi
+Personal Projects
+Built a practice project using rag.",,,,
+BJ049,BC057,Test Engineer · partner rollout,Own the delivery to detect regressions before releases during partner rollout.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I reconciled billing records into finance aggregates while migrating a legacy system.
+Skills
+sql
+dbt
+pandas
+Personal Projects
+Built a practice project using pandas.",,,,
+BJ031,BC109,Frontend Engineer · first release,Own the delivery to make product signup usable with assistive technology during first release.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I restored container workloads using repeatable provisioning while building an internal tool.
+Skills
+linux
+docker
+terraform
+Personal Projects
+Built a practice project using docker.",,,,
+BJ044,BC118,Test Engineer · incident recovery,Own the delivery to detect regressions before releases during incident recovery.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I restored container workloads using repeatable provisioning while handling incident recovery.
+Skills
+linux
+docker
+terraform
+git
+observability",,,,
+BJ023,BC017,Platform Engineer · internal tools,Own the delivery to recover production services after outages during internal tools.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I indexed manuals and returned answers with page references while migrating a legacy system.
+Skills
+python
+rag
+fastapi
+Personal Projects
+Built a practice project using rag.",,,,
+BJ007,BC055,Applied AI Engineer · audit,Own the delivery to answer employee questions with cited passages during audit.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I tracked finance meeting actions. The engineers were responsible for the work to model canonical revenue measures.
+Skills
+",,,,
+BJ057,BC276,Data Engineer · audit,Own the delivery to keep overnight ingestion reliable during audit.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I replayed failed partition writes and checkpointed batches while maintaining an inherited system.
+Skills
+python
+sql
+spark
+git
+orchestration",,,,
+BJ007,BC201,Applied AI Engineer · audit,Own the delivery to answer employee questions with cited passages during audit.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I automated repeatable journeys and isolated flaky assertions while running a limited pilot.
+Skills
+python
+pytest
+playwright",,,,
+BJ060,BC210,Data Engineer · cost reduction,Own the delivery to keep overnight ingestion reliable during cost reduction.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I attended an introductory session for python, pytest, playwright and have no project experience.
+Skills
+python
+pytest
+playwright
+git
+test design",,,,
+BJ002,BC016,Applied AI Engineer · migration,Own the delivery to answer employee questions with cited passages during migration.,"Required:
+
+Preferred:
+git
+reranking","Projects
+I indexed manuals and returned answers with page references while migrating a legacy system.
+Skills
+python
+rag
+fastapi
+git
+reranking",,,,
+BJ057,BC241,Data Engineer · audit,Own the delivery to keep overnight ingestion reliable during audit.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I automated repeatable journeys and isolated flaky assertions while rolling out to partners.
+Skills
+python
+pytest
+playwright
+Personal Projects
+Built a practice project using playwright.",,,,
+BJ045,BC057,Test Engineer · pilot,Own the delivery to detect regressions before releases during pilot.,"Required:
+
+Preferred:
+git
+test design","Projects
+I reconciled billing records into finance aggregates while migrating a legacy system.
+Skills
+sql
+dbt
+pandas
+Personal Projects
+Built a practice project using pandas.",,,,
+BJ001,BC212,Applied AI Engineer · first release,Own the delivery to answer employee questions with cited passages during first release.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I automated repeatable journeys and isolated flaky assertions while supporting a scale-up. I designed the workflow and debugged failures with real inputs.
+Skills
+git
+Personal Projects
+Built a practice project using git.",,,,
+BJ049,BC135,Test Engineer · partner rollout,Own the delivery to detect regressions before releases during partner rollout.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I coordinated incident calls. The engineers were responsible for the work to recover production services after outages.
+Skills
+",,,,
+BJ058,BC158,Data Engineer · maintenance,Own the delivery to keep overnight ingestion reliable during maintenance.,"Required:
+
+Preferred:
+git
+orchestration","Projects
+I shipped keyboard navigation and screen-reader cues while handling incident recovery.
+Skills
+typescript
+react
+css
+git
+accessibility",,,,
+BJ046,BC129,Test Engineer · scale-up,Own the delivery to detect regressions before releases during scale-up.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I restored container workloads using repeatable provisioning while running a limited pilot.
+Skills
+linux
+docker
+terraform
+Personal Projects
+Built a practice project using docker.",,,,
+BJ016,BC036,Analytics Engineer · scale-up,Own the delivery to model canonical revenue measures during scale-up.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I indexed manuals and returned answers with page references while handling incident recovery.
+Skills
+python
+rag
+fastapi
+git
+reranking
+Personal Projects
+Built a practice project using python.",,,,
+BJ041,BC221,Test Engineer · first release,Own the delivery to detect regressions before releases during first release.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I automated repeatable journeys and isolated flaky assertions while preparing an audit.
+Skills
+python
+pytest
+playwright",,,,
+BJ053,BC096,Data Engineer · internal tools,Own the delivery to keep overnight ingestion reliable during internal tools.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I reconciled billing records into finance aggregates while supporting a scale-up.
+Skills
+sql
+dbt
+pandas
+git
+lineage",,,,
+BJ020,BC103,Analytics Engineer · cost reduction,Own the delivery to model canonical revenue measures during cost reduction.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I shipped keyboard navigation and screen-reader cues. I then shadowed a team learning to recover production services after outages.
+Skills
+linux
+git
+Personal Projects
+Built a practice project using git.",,,,
+BJ039,BC200,Frontend Engineer · partner rollout,Own the delivery to make product signup usable with assistive technology during partner rollout.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I attended an introductory session for typescript, react, css and have no project experience.
+Skills
+typescript
+react
+css
+git
+accessibility",,,,
+BJ038,BC107,Frontend Engineer · maintenance,Own the delivery to make product signup usable with assistive technology during maintenance.,"Required:
+
+Preferred:
+git
+accessibility","Projects
+I restored container workloads using repeatable provisioning while building an internal tool.
+Skills
+linux
+docker
+terraform",,,,
+BJ043,BC155,Test Engineer · internal tools,Own the delivery to detect regressions before releases during internal tools.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I scheduled interviews for a redesign. The engineers were responsible for the work to make product signup usable with assistive technology.
+Skills
+",,,,
+BJ050,BC272,Test Engineer · cost reduction,Own the delivery to detect regressions before releases during cost reduction.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I replayed failed partition writes and checkpointed batches while maintaining an inherited system. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ039,BC296,Frontend Engineer · partner rollout,Own the delivery to make product signup usable with assistive technology during partner rollout.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I replayed failed partition writes and checkpointed batches while reducing operating costs.
+Skills
+python
+sql
+spark
+git
+orchestration
+Personal Projects
+Built a practice project using orchestration.",,,,
+BJ009,BC253,Applied AI Engineer · partner rollout,Own the delivery to answer employee questions with cited passages during partner rollout.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I indexed manuals and returned answers with page references. I then shadowed a team learning to keep overnight ingestion reliable.
+Skills
+python
+git
+Personal Projects
+Built a practice project using python.",,,,
+BJ049,BC186,Test Engineer · partner rollout,Own the delivery to detect regressions before releases during partner rollout.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I shipped keyboard navigation and screen-reader cues while preparing an audit.
+Skills
+typescript
+react
+css
+git
+accessibility",,,,
+BJ007,BC146,Applied AI Engineer · audit,Own the delivery to answer employee questions with cited passages during audit.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I restored container workloads using repeatable provisioning while preparing an audit.
+Skills
+linux
+docker
+terraform
+git
+observability",,,,
+BJ029,BC145,Platform Engineer · partner rollout,Own the delivery to recover production services after outages during partner rollout.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I coordinated incident calls. The engineers were responsible for the work to recover production services after outages.
+Skills
+",,,,
+BJ046,BC225,Test Engineer · scale-up,Own the delivery to detect regressions before releases during scale-up.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I attended release planning. The engineers were responsible for the work to detect regressions before releases.
+Skills
+",,,,
+BJ008,BC080,Applied AI Engineer · maintenance,Own the delivery to answer employee questions with cited passages during maintenance.,"Required:
+
+Preferred:
+git
+reranking","Projects
+I attended an introductory session for sql, dbt, pandas and have no project experience.
+Skills
+sql
+dbt
+pandas
+git
+lineage",,,,
+BJ009,BC158,Applied AI Engineer · partner rollout,Own the delivery to answer employee questions with cited passages during partner rollout.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I shipped keyboard navigation and screen-reader cues while handling incident recovery.
+Skills
+typescript
+react
+css
+git
+accessibility",,,,
+BJ013,BC150,Analytics Engineer · internal tools,Own the delivery to model canonical revenue measures during internal tools.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I attended an introductory session for linux, docker, terraform and have no project experience.
+Skills
+linux
+docker
+terraform
+git
+observability",,,,
+BJ056,BC209,Data Engineer · scale-up,Own the delivery to keep overnight ingestion reliable during scale-up.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I automated repeatable journeys and isolated flaky assertions while running a limited pilot.
+Skills
+python
+pytest
+playwright",,,,
+BJ014,BC155,Analytics Engineer · incident recovery,Own the delivery to model canonical revenue measures during incident recovery.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I scheduled interviews for a redesign. The engineers were responsible for the work to make product signup usable with assistive technology.
+Skills
+",,,,
+BJ004,BC096,Applied AI Engineer · incident recovery,Own the delivery to answer employee questions with cited passages during incident recovery.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I reconciled billing records into finance aggregates while supporting a scale-up.
+Skills
+sql
+dbt
+pandas
+git
+lineage",,,,
+BJ031,BC294,Frontend Engineer · first release,Own the delivery to make product signup usable with assistive technology during first release.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I built a proof of concept and replayed failed partition writes and checkpointed batches on a small test sample.
+Skills
+python
+sql",,,,
+BJ010,BC109,Applied AI Engineer · cost reduction,Own the delivery to answer employee questions with cited passages during cost reduction.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I restored container workloads using repeatable provisioning while building an internal tool.
+Skills
+linux
+docker
+terraform
+Personal Projects
+Built a practice project using docker.",,,,
+BJ014,BC240,Analytics Engineer · incident recovery,Own the delivery to model canonical revenue measures during incident recovery.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I attended an introductory session for python, pytest, playwright and have no project experience.
+Skills
+python
+pytest
+playwright
+git
+test design",,,,
+BJ040,BC256,Frontend Engineer · cost reduction,Own the delivery to make product signup usable with assistive technology during cost reduction.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I replayed failed partition writes and checkpointed batches while supporting a scale-up.
+Skills
+python
+sql
+spark
+git
+orchestration",,,,
+BJ024,BC050,Platform Engineer · incident recovery,Own the delivery to recover production services after outages during incident recovery.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I attended an introductory session for python, rag, fastapi and have no project experience.
+Skills
+python
+rag
+fastapi
+git
+reranking",,,,
+BJ020,BC251,Analytics Engineer · cost reduction,Own the delivery to model canonical revenue measures during cost reduction.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I replayed failed partition writes and checkpointed batches while supporting a scale-up.
+Skills
+python
+sql
+spark
+Personal Projects
+Built a practice project using python.",,,,
+BJ011,BC207,Analytics Engineer · first release,Own the delivery to model canonical revenue measures during first release.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I automated repeatable journeys and isolated flaky assertions while running a limited pilot.
+Skills
+python
+pytest
+playwright",,,,
+BJ025,BC219,Platform Engineer · pilot,Own the delivery to recover production services after outages during pilot.,"Required:
+
+Preferred:
+git
+observability","Projects
+I automated repeatable journeys and isolated flaky assertions while supporting a scale-up.
+Skills
+python
+pytest
+playwright",,,,
+BJ028,BC197,Platform Engineer · maintenance,Own the delivery to recover production services after outages during maintenance.,"Required:
+
+Preferred:
+git
+observability","Projects
+I shipped keyboard navigation and screen-reader cues while maintaining an inherited system.
+Skills
+typescript
+react
+css",,,,
+BJ003,BC094,Applied AI Engineer · internal tools,Own the delivery to answer employee questions with cited passages during internal tools.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I built a proof of concept and reconciled billing records into finance aggregates on a small test sample.
+Skills
+sql
+dbt",,,,
+BJ009,BC138,Applied AI Engineer · partner rollout,Own the delivery to answer employee questions with cited passages during partner rollout.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I restored container workloads using repeatable provisioning while supporting a scale-up.
+Skills
+linux
+docker
+terraform
+git
+observability",,,,
+BJ001,BC202,Applied AI Engineer · first release,Own the delivery to answer employee questions with cited passages during first release.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I automated repeatable journeys and isolated flaky assertions while running a limited pilot. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ021,BC202,Platform Engineer · first release,Own the delivery to recover production services after outages during first release.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I automated repeatable journeys and isolated flaky assertions while running a limited pilot. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ035,BC250,Frontend Engineer · pilot,Own the delivery to make product signup usable with assistive technology during pilot.,"Required:
+
+Preferred:
+git
+accessibility","Projects
+I attended an introductory session for python, pytest, playwright and have no project experience.
+Skills
+python
+pytest
+playwright
+git
+test design",,,,
+BJ058,BC032,Data Engineer · maintenance,Own the delivery to keep overnight ingestion reliable during maintenance.,"Required:
+
+Preferred:
+git
+orchestration","Projects
+I indexed manuals and returned answers with page references while handling incident recovery. I designed the workflow and debugged failures with real inputs.
+Skills
+git
+Personal Projects
+Built a practice project using git.",,,,
+BJ005,BC034,Applied AI Engineer · pilot,Own the delivery to answer employee questions with cited passages during pilot.,"Required:
+
+Preferred:
+git
+reranking","Projects
+I built a proof of concept and indexed manuals and returned answers with page references on a small test sample.
+Skills
+python
+rag
+Personal Projects
+Built a practice project using python.",,,,
+BJ038,BC063,Frontend Engineer · maintenance,Own the delivery to make product signup usable with assistive technology during maintenance.,"Required:
+
+Preferred:
+git
+accessibility","Projects
+I restored container workloads using repeatable provisioning. I then shadowed a team learning to model canonical revenue measures.
+Skills
+sql
+git",,,,
+BJ051,BC162,Data Engineer · first release,Own the delivery to keep overnight ingestion reliable during first release.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I shipped keyboard navigation and screen-reader cues while running a limited pilot. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ036,BC273,Frontend Engineer · scale-up,Own the delivery to make product signup usable with assistive technology during scale-up.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I indexed manuals and returned answers with page references. I then shadowed a team learning to keep overnight ingestion reliable.
+Skills
+python
+git",,,,
+BJ060,BC049,Data Engineer · cost reduction,Own the delivery to keep overnight ingestion reliable during cost reduction.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I indexed manuals and returned answers with page references while running a limited pilot.
+Skills
+python
+rag
+fastapi
+Personal Projects
+Built a practice project using fastapi.",,,,
+BJ018,BC130,Analytics Engineer · maintenance,Own the delivery to model canonical revenue measures during maintenance.,"Required:
+
+Preferred:
+git
+lineage","Projects
+I attended an introductory session for linux, docker, terraform and have no project experience.
+Skills
+linux
+docker
+terraform
+git
+observability",,,,
+BJ051,BC046,Data Engineer · first release,Own the delivery to keep overnight ingestion reliable during first release.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I indexed manuals and returned answers with page references while running a limited pilot.
+Skills
+python
+rag
+fastapi
+git
+reranking",,,,
+BJ032,BC208,Frontend Engineer · migration,Own the delivery to make product signup usable with assistive technology during migration.,"Required:
+
+Preferred:
+git
+accessibility","Projects
+I automated repeatable journeys and isolated flaky assertions while running a limited pilot.
+Skills
+python
+pytest
+playwright
+git
+test design
+Personal Projects
+Built a practice project using pytest.",,,,
+BJ032,BC102,Frontend Engineer · migration,Own the delivery to make product signup usable with assistive technology during migration.,"Required:
+
+Preferred:
+git
+accessibility","Projects
+I restored container workloads using repeatable provisioning while building an internal tool. I designed the workflow and debugged failures with real inputs.
+Skills
+git
+Personal Projects
+Built a practice project using git.",,,,
+BJ055,BC051,Data Engineer · pilot,Own the delivery to keep overnight ingestion reliable during pilot.,"Required:
+
+Preferred:
+git
+orchestration","Projects
+I reconciled billing records into finance aggregates while migrating a legacy system.
+Skills
+sql
+dbt
+pandas
+Personal Projects
+Built a practice project using sql.",,,,
+BJ033,BC212,Frontend Engineer · internal tools,Own the delivery to make product signup usable with assistive technology during internal tools.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I automated repeatable journeys and isolated flaky assertions while supporting a scale-up. I designed the workflow and debugged failures with real inputs.
+Skills
+git
+Personal Projects
+Built a practice project using git.",,,,
+BJ041,BC049,Test Engineer · first release,Own the delivery to detect regressions before releases during first release.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I indexed manuals and returned answers with page references while running a limited pilot.
+Skills
+python
+rag
+fastapi
+Personal Projects
+Built a practice project using fastapi.",,,,
+BJ044,BC216,Test Engineer · incident recovery,Own the delivery to detect regressions before releases during incident recovery.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I automated repeatable journeys and isolated flaky assertions while supporting a scale-up.
+Skills
+python
+pytest
+playwright
+git
+test design
+Personal Projects
+Built a practice project using test design.",,,,
+BJ048,BC160,Test Engineer · maintenance,Own the delivery to detect regressions before releases during maintenance.,"Required:
+
+Preferred:
+git
+test design","Projects
+I attended an introductory session for typescript, react, css and have no project experience.
+Skills
+typescript
+react
+css
+git
+accessibility",,,,
+BJ042,BC128,Test Engineer · migration,Own the delivery to detect regressions before releases during migration.,"Required:
+
+Preferred:
+git
+test design","Projects
+I restored container workloads using repeatable provisioning while running a limited pilot.
+Skills
+linux
+docker
+terraform
+git
+observability",,,,
+BJ059,BC284,Data Engineer · partner rollout,Own the delivery to keep overnight ingestion reliable during partner rollout.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I built a proof of concept and replayed failed partition writes and checkpointed batches on a small test sample.
+Skills
+python
+sql",,,,
+BJ006,BC107,Applied AI Engineer · scale-up,Own the delivery to answer employee questions with cited passages during scale-up.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I restored container workloads using repeatable provisioning while building an internal tool.
+Skills
+linux
+docker
+terraform",,,,
+BJ054,BC184,Data Engineer · incident recovery,Own the delivery to keep overnight ingestion reliable during incident recovery.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I built a proof of concept and shipped keyboard navigation and screen-reader cues on a small test sample.
+Skills
+typescript
+react",,,,
+BJ005,BC199,Applied AI Engineer · pilot,Own the delivery to answer employee questions with cited passages during pilot.,"Required:
+
+Preferred:
+git
+reranking","Projects
+I shipped keyboard navigation and screen-reader cues while maintaining an inherited system.
+Skills
+typescript
+react
+css",,,,
+BJ035,BC020,Frontend Engineer · pilot,Own the delivery to make product signup usable with assistive technology during pilot.,"Required:
+
+Preferred:
+git
+accessibility","Projects
+I attended an introductory session for python, rag, fastapi and have no project experience.
+Skills
+python
+rag
+fastapi
+git
+reranking",,,,
+BJ015,BC107,Analytics Engineer · pilot,Own the delivery to model canonical revenue measures during pilot.,"Required:
+
+Preferred:
+git
+lineage","Projects
+I restored container workloads using repeatable provisioning while building an internal tool.
+Skills
+linux
+docker
+terraform",,,,
+BJ044,BC179,Test Engineer · incident recovery,Own the delivery to detect regressions before releases during incident recovery.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I shipped keyboard navigation and screen-reader cues while supporting a scale-up.
+Skills
+typescript
+react
+css",,,,
+BJ050,BC204,Test Engineer · cost reduction,Own the delivery to detect regressions before releases during cost reduction.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I built a proof of concept and automated repeatable journeys and isolated flaky assertions on a small test sample.
+Skills
+python
+pytest",,,,
+BJ057,BC052,Data Engineer · audit,Own the delivery to keep overnight ingestion reliable during audit.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I reconciled billing records into finance aggregates while migrating a legacy system. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ056,BC012,Data Engineer · scale-up,Own the delivery to keep overnight ingestion reliable during scale-up.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I indexed manuals and returned answers with page references while migrating a legacy system. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ055,BC050,Data Engineer · pilot,Own the delivery to keep overnight ingestion reliable during pilot.,"Required:
+
+Preferred:
+git
+orchestration","Projects
+I attended an introductory session for python, rag, fastapi and have no project experience.
+Skills
+python
+rag
+fastapi
+git
+reranking",,,,
+BJ021,BC240,Platform Engineer · first release,Own the delivery to recover production services after outages during first release.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I attended an introductory session for python, pytest, playwright and have no project experience.
+Skills
+python
+pytest
+playwright
+git
+test design",,,,
+BJ007,BC267,Applied AI Engineer · audit,Own the delivery to answer employee questions with cited passages during audit.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I replayed failed partition writes and checkpointed batches while preparing an audit.
+Skills
+python
+sql
+spark
+Personal Projects
+Built a practice project using spark.",,,,
+BJ045,BC236,Test Engineer · pilot,Own the delivery to detect regressions before releases during pilot.,"Required:
+
+Preferred:
+git
+test design","Projects
+I automated repeatable journeys and isolated flaky assertions while maintaining an inherited system.
+Skills
+python
+pytest
+playwright
+git
+test design",,,,
+BJ053,BC028,Data Engineer · internal tools,Own the delivery to keep overnight ingestion reliable during internal tools.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I indexed manuals and returned answers with page references while building an internal tool.
+Skills
+python
+rag
+fastapi
+git
+reranking",,,,
+BJ016,BC048,Analytics Engineer · scale-up,Own the delivery to model canonical revenue measures during scale-up.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I indexed manuals and returned answers with page references while running a limited pilot.
+Skills
+python
+rag
+fastapi
+git
+reranking",,,,
+BJ036,BC108,Frontend Engineer · scale-up,Own the delivery to make product signup usable with assistive technology during scale-up.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I restored container workloads using repeatable provisioning while building an internal tool.
+Skills
+linux
+docker
+terraform
+git
+observability
+Personal Projects
+Built a practice project using git.",,,,
+BJ018,BC231,Analytics Engineer · maintenance,Own the delivery to model canonical revenue measures during maintenance.,"Required:
+
+Preferred:
+git
+lineage","Projects
+I automated repeatable journeys and isolated flaky assertions while maintaining an inherited system.
+Skills
+python
+pytest
+playwright",,,,
+BJ048,BC268,Test Engineer · maintenance,Own the delivery to detect regressions before releases during maintenance.,"Required:
+
+Preferred:
+git
+test design","Projects
+I replayed failed partition writes and checkpointed batches while preparing an audit.
+Skills
+python
+sql
+spark
+git
+orchestration
+Personal Projects
+Built a practice project using spark.",,,,
+BJ001,BC055,Applied AI Engineer · first release,Own the delivery to answer employee questions with cited passages during first release.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I tracked finance meeting actions. The engineers were responsible for the work to model canonical revenue measures.
+Skills
+",,,,
+BJ055,BC299,Data Engineer · pilot,Own the delivery to keep overnight ingestion reliable during pilot.,"Required:
+
+Preferred:
+git
+orchestration","Projects
+I replayed failed partition writes and checkpointed batches while reducing operating costs.
+Skills
+python
+sql
+spark",,,,
+BJ052,BC063,Data Engineer · migration,Own the delivery to keep overnight ingestion reliable during migration.,"Required:
+
+Preferred:
+git
+orchestration","Projects
+I restored container workloads using repeatable provisioning. I then shadowed a team learning to model canonical revenue measures.
+Skills
+sql
+git",,,,
+BJ053,BC030,Data Engineer · internal tools,Own the delivery to keep overnight ingestion reliable during internal tools.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I attended an introductory session for python, rag, fastapi and have no project experience.
+Skills
+python
+rag
+fastapi
+git
+reranking",,,,
+BJ034,BC273,Frontend Engineer · incident recovery,Own the delivery to make product signup usable with assistive technology during incident recovery.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I indexed manuals and returned answers with page references. I then shadowed a team learning to keep overnight ingestion reliable.
+Skills
+python
+git",,,,
+BJ036,BC181,Frontend Engineer · scale-up,Own the delivery to make product signup usable with assistive technology during scale-up.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I shipped keyboard navigation and screen-reader cues while preparing an audit.
+Skills
+typescript
+react
+css",,,,
+BJ008,BC137,Applied AI Engineer · maintenance,Own the delivery to answer employee questions with cited passages during maintenance.,"Required:
+
+Preferred:
+git
+reranking","Projects
+I restored container workloads using repeatable provisioning while supporting a scale-up.
+Skills
+linux
+docker
+terraform
+Personal Projects
+Built a practice project using terraform.",,,,
+BJ038,BC042,Frontend Engineer · maintenance,Own the delivery to make product signup usable with assistive technology during maintenance.,"Required:
+
+Preferred:
+git
+accessibility","Projects
+I indexed manuals and returned answers with page references while running a limited pilot. I designed the workflow and debugged failures with real inputs.
+Skills
+git
+Personal Projects
+Built a practice project using git.",,,,
+BJ054,BC270,Data Engineer · incident recovery,Own the delivery to keep overnight ingestion reliable during incident recovery.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I attended an introductory session for python, sql, spark and have no project experience.
+Skills
+python
+sql
+spark
+git
+orchestration",,,,
+BJ031,BC149,Frontend Engineer · first release,Own the delivery to make product signup usable with assistive technology during first release.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I restored container workloads using repeatable provisioning while preparing an audit.
+Skills
+linux
+docker
+terraform
+Personal Projects
+Built a practice project using linux.",,,,
+BJ010,BC158,Applied AI Engineer · cost reduction,Own the delivery to answer employee questions with cited passages during cost reduction.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I shipped keyboard navigation and screen-reader cues while handling incident recovery.
+Skills
+typescript
+react
+css
+git
+accessibility",,,,
+BJ027,BC028,Platform Engineer · audit,Own the delivery to recover production services after outages during audit.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I indexed manuals and returned answers with page references while building an internal tool.
+Skills
+python
+rag
+fastapi
+git
+reranking",,,,
+BJ004,BC153,Applied AI Engineer · incident recovery,Own the delivery to answer employee questions with cited passages during incident recovery.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I automated repeatable journeys and isolated flaky assertions. I then shadowed a team learning to make product signup usable with assistive technology.
+Skills
+typescript
+git",,,,
+BJ047,BC123,Test Engineer · audit,Own the delivery to detect regressions before releases during audit.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I shipped keyboard navigation and screen-reader cues. I then shadowed a team learning to recover production services after outages.
+Skills
+linux
+git",,,,
+BJ002,BC217,Applied AI Engineer · migration,Own the delivery to answer employee questions with cited passages during migration.,"Required:
+
+Preferred:
+git
+reranking","Projects
+I automated repeatable journeys and isolated flaky assertions while supporting a scale-up.
+Skills
+python
+pytest
+playwright",,,,
+BJ042,BC026,Test Engineer · migration,Own the delivery to detect regressions before releases during migration.,"Required:
+
+Preferred:
+git
+test design","Projects
+I indexed manuals and returned answers with page references while building an internal tool.
+Skills
+python
+rag
+fastapi
+git
+reranking
+Personal Projects
+Built a practice project using git.",,,,
+BJ050,BC025,Test Engineer · cost reduction,Own the delivery to detect regressions before releases during cost reduction.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I ran a support ticket triage queue. The engineers were responsible for the work to answer employee questions with cited passages.
+Skills
+",,,,
+BJ013,BC046,Analytics Engineer · internal tools,Own the delivery to model canonical revenue measures during internal tools.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I indexed manuals and returned answers with page references while running a limited pilot.
+Skills
+python
+rag
+fastapi
+git
+reranking",,,,
+BJ049,BC003,Test Engineer · partner rollout,Own the delivery to detect regressions before releases during partner rollout.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I reconciled billing records into finance aggregates. I then shadowed a team learning to answer employee questions with cited passages.
+Skills
+python
+git",,,,
+BJ006,BC219,Applied AI Engineer · scale-up,Own the delivery to answer employee questions with cited passages during scale-up.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I automated repeatable journeys and isolated flaky assertions while supporting a scale-up.
+Skills
+python
+pytest
+playwright",,,,
+BJ047,BC213,Test Engineer · audit,Own the delivery to detect regressions before releases during audit.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I replayed failed partition writes and checkpointed batches. I then shadowed a team learning to detect regressions before releases.
+Skills
+python
+git
+Personal Projects
+Built a practice project using python.",,,,
+BJ006,BC241,Applied AI Engineer · scale-up,Own the delivery to answer employee questions with cited passages during scale-up.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I automated repeatable journeys and isolated flaky assertions while rolling out to partners.
+Skills
+python
+pytest
+playwright
+Personal Projects
+Built a practice project using playwright.",,,,
+BJ037,BC118,Frontend Engineer · audit,Own the delivery to make product signup usable with assistive technology during audit.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I restored container workloads using repeatable provisioning while handling incident recovery.
+Skills
+linux
+docker
+terraform
+git
+observability",,,,
+BJ008,BC106,Applied AI Engineer · maintenance,Own the delivery to answer employee questions with cited passages during maintenance.,"Required:
+
+Preferred:
+git
+reranking","Projects
+I restored container workloads using repeatable provisioning while building an internal tool.
+Skills
+linux
+docker
+terraform
+git
+observability
+Personal Projects
+Built a practice project using observability.",,,,
+BJ015,BC195,Analytics Engineer · pilot,Own the delivery to model canonical revenue measures during pilot.,"Required:
+
+Preferred:
+git
+lineage","Projects
+I scheduled interviews for a redesign. The engineers were responsible for the work to make product signup usable with assistive technology.
+Skills
+",,,,
+BJ013,BC059,Analytics Engineer · internal tools,Own the delivery to model canonical revenue measures during internal tools.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I reconciled billing records into finance aggregates while migrating a legacy system.
+Skills
+sql
+dbt
+pandas",,,,
+BJ046,BC058,Test Engineer · scale-up,Own the delivery to detect regressions before releases during scale-up.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I reconciled billing records into finance aggregates while migrating a legacy system.
+Skills
+sql
+dbt
+pandas
+git
+lineage",,,,
+BJ004,BC115,Applied AI Engineer · incident recovery,Own the delivery to answer employee questions with cited passages during incident recovery.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I coordinated incident calls. The engineers were responsible for the work to recover production services after outages.
+Skills
+",,,,
+BJ032,BC269,Frontend Engineer · migration,Own the delivery to make product signup usable with assistive technology during migration.,"Required:
+
+Preferred:
+git
+accessibility","Projects
+I replayed failed partition writes and checkpointed batches while preparing an audit.
+Skills
+python
+sql
+spark
+Personal Projects
+Built a practice project using sql.",,,,
+BJ060,BC074,Data Engineer · cost reduction,Own the delivery to keep overnight ingestion reliable during cost reduction.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I built a proof of concept and reconciled billing records into finance aggregates on a small test sample.
+Skills
+sql
+dbt",,,,
+BJ022,BC253,Platform Engineer · migration,Own the delivery to recover production services after outages during migration.,"Required:
+
+Preferred:
+git
+observability","Projects
+I indexed manuals and returned answers with page references. I then shadowed a team learning to keep overnight ingestion reliable.
+Skills
+python
+git
+Personal Projects
+Built a practice project using python.",,,,
+BJ034,BC230,Frontend Engineer · incident recovery,Own the delivery to make product signup usable with assistive technology during incident recovery.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I attended an introductory session for python, pytest, playwright and have no project experience.
+Skills
+python
+pytest
+playwright
+git
+test design",,,,
+BJ046,BC238,Test Engineer · scale-up,Own the delivery to detect regressions before releases during scale-up.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I automated repeatable journeys and isolated flaky assertions while maintaining an inherited system.
+Skills
+python
+pytest
+playwright
+git
+test design",,,,
+BJ025,BC212,Platform Engineer · pilot,Own the delivery to recover production services after outages during pilot.,"Required:
+
+Preferred:
+git
+observability","Projects
+I automated repeatable journeys and isolated flaky assertions while supporting a scale-up. I designed the workflow and debugged failures with real inputs.
+Skills
+git
+Personal Projects
+Built a practice project using git.",,,,
+BJ017,BC219,Analytics Engineer · audit,Own the delivery to model canonical revenue measures during audit.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I automated repeatable journeys and isolated flaky assertions while supporting a scale-up.
+Skills
+python
+pytest
+playwright",,,,
+BJ023,BC212,Platform Engineer · internal tools,Own the delivery to recover production services after outages during internal tools.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I automated repeatable journeys and isolated flaky assertions while supporting a scale-up. I designed the workflow and debugged failures with real inputs.
+Skills
+git
+Personal Projects
+Built a practice project using git.",,,,
+BJ023,BC135,Platform Engineer · internal tools,Own the delivery to recover production services after outages during internal tools.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I coordinated incident calls. The engineers were responsible for the work to recover production services after outages.
+Skills
+",,,,
+BJ019,BC045,Analytics Engineer · partner rollout,Own the delivery to model canonical revenue measures during partner rollout.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I ran a support ticket triage queue. The engineers were responsible for the work to answer employee questions with cited passages.
+Skills
+",,,,
+BJ020,BC009,Analytics Engineer · cost reduction,Own the delivery to model canonical revenue measures during cost reduction.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I indexed manuals and returned answers with page references while shipping a first release.
+Skills
+python
+rag
+fastapi
+Personal Projects
+Built a practice project using rag.",,,,
+BJ052,BC156,Data Engineer · migration,Own the delivery to keep overnight ingestion reliable during migration.,"Required:
+
+Preferred:
+git
+orchestration","Projects
+I shipped keyboard navigation and screen-reader cues while handling incident recovery.
+Skills
+typescript
+react
+css
+git
+accessibility",,,,
+BJ003,BC171,Applied AI Engineer · internal tools,Own the delivery to answer employee questions with cited passages during internal tools.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I shipped keyboard navigation and screen-reader cues while supporting a scale-up.
+Skills
+typescript
+react
+css",,,,
+BJ026,BC256,Platform Engineer · scale-up,Own the delivery to recover production services after outages during scale-up.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I replayed failed partition writes and checkpointed batches while supporting a scale-up.
+Skills
+python
+sql
+spark
+git
+orchestration",,,,
+BJ030,BC244,Platform Engineer · cost reduction,Own the delivery to recover production services after outages during cost reduction.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I built a proof of concept and automated repeatable journeys and isolated flaky assertions on a small test sample.
+Skills
+python
+pytest
+Personal Projects
+Built a practice project using pytest.",,,,
+BJ007,BC011,Applied AI Engineer · audit,Own the delivery to answer employee questions with cited passages during audit.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I indexed manuals and returned answers with page references while migrating a legacy system.
+Skills
+python
+rag
+fastapi",,,,
+BJ012,BC085,Analytics Engineer · migration,Own the delivery to model canonical revenue measures during migration.,"Required:
+
+Preferred:
+git
+lineage","Projects
+I tracked finance meeting actions. The engineers were responsible for the work to model canonical revenue measures.
+Skills
+",,,,
+BJ004,BC269,Applied AI Engineer · incident recovery,Own the delivery to answer employee questions with cited passages during incident recovery.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I replayed failed partition writes and checkpointed batches while preparing an audit.
+Skills
+python
+sql
+spark
+Personal Projects
+Built a practice project using sql.",,,,
+BJ030,BC035,Platform Engineer · cost reduction,Own the delivery to recover production services after outages during cost reduction.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I ran a support ticket triage queue. The engineers were responsible for the work to answer employee questions with cited passages.
+Skills
+",,,,
+BJ022,BC065,Platform Engineer · migration,Own the delivery to recover production services after outages during migration.,"Required:
+
+Preferred:
+git
+observability","Projects
+I tracked finance meeting actions. The engineers were responsible for the work to model canonical revenue measures.
+Skills
+",,,,
+BJ054,BC012,Data Engineer · incident recovery,Own the delivery to keep overnight ingestion reliable during incident recovery.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I indexed manuals and returned answers with page references while migrating a legacy system. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ045,BC285,Test Engineer · pilot,Own the delivery to detect regressions before releases during pilot.,"Required:
+
+Preferred:
+git
+test design","Projects
+I tracked vendor delivery dates. The engineers were responsible for the work to keep overnight ingestion reliable.
+Skills
+",,,,
+BJ028,BC114,Platform Engineer · maintenance,Own the delivery to recover production services after outages during maintenance.,"Required:
+
+Preferred:
+git
+observability","Projects
+I built a proof of concept and restored container workloads using repeatable provisioning on a small test sample.
+Skills
+linux
+docker",,,,
+BJ005,BC096,Applied AI Engineer · pilot,Own the delivery to answer employee questions with cited passages during pilot.,"Required:
+
+Preferred:
+git
+reranking","Projects
+I reconciled billing records into finance aggregates while supporting a scale-up.
+Skills
+sql
+dbt
+pandas
+git
+lineage",,,,
+BJ021,BC018,Platform Engineer · first release,Own the delivery to recover production services after outages during first release.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I indexed manuals and returned answers with page references while migrating a legacy system.
+Skills
+python
+rag
+fastapi
+git
+reranking",,,,
+BJ005,BC192,Applied AI Engineer · pilot,Own the delivery to answer employee questions with cited passages during pilot.,"Required:
+
+Preferred:
+git
+reranking","Projects
+I shipped keyboard navigation and screen-reader cues while maintaining an inherited system. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ027,BC225,Platform Engineer · audit,Own the delivery to recover production services after outages during audit.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I attended release planning. The engineers were responsible for the work to detect regressions before releases.
+Skills
+",,,,
+BJ012,BC087,Analytics Engineer · migration,Own the delivery to model canonical revenue measures during migration.,"Required:
+
+Preferred:
+git
+lineage","Projects
+I reconciled billing records into finance aggregates while running a limited pilot.
+Skills
+sql
+dbt
+pandas",,,,
+BJ035,BC208,Frontend Engineer · pilot,Own the delivery to make product signup usable with assistive technology during pilot.,"Required:
+
+Preferred:
+git
+accessibility","Projects
+I automated repeatable journeys and isolated flaky assertions while running a limited pilot.
+Skills
+python
+pytest
+playwright
+git
+test design
+Personal Projects
+Built a practice project using pytest.",,,,
+BJ001,BC019,Applied AI Engineer · first release,Own the delivery to answer employee questions with cited passages during first release.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I indexed manuals and returned answers with page references while migrating a legacy system.
+Skills
+python
+rag
+fastapi",,,,
+BJ023,BC202,Platform Engineer · internal tools,Own the delivery to recover production services after outages during internal tools.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I automated repeatable journeys and isolated flaky assertions while running a limited pilot. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ040,BC205,Frontend Engineer · cost reduction,Own the delivery to make product signup usable with assistive technology during cost reduction.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I attended release planning. The engineers were responsible for the work to detect regressions before releases.
+Skills
+",,,,
+BJ039,BC003,Frontend Engineer · partner rollout,Own the delivery to make product signup usable with assistive technology during partner rollout.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I reconciled billing records into finance aggregates. I then shadowed a team learning to answer employee questions with cited passages.
+Skills
+python
+git",,,,
+BJ030,BC079,Platform Engineer · cost reduction,Own the delivery to recover production services after outages during cost reduction.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I reconciled billing records into finance aggregates while handling incident recovery.
+Skills
+sql
+dbt
+pandas
+Personal Projects
+Built a practice project using sql.",,,,
+BJ034,BC258,Frontend Engineer · incident recovery,Own the delivery to make product signup usable with assistive technology during incident recovery.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I replayed failed partition writes and checkpointed batches while supporting a scale-up.
+Skills
+python
+sql
+spark
+git
+orchestration",,,,
+BJ023,BC178,Platform Engineer · internal tools,Own the delivery to recover production services after outages during internal tools.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I shipped keyboard navigation and screen-reader cues while supporting a scale-up.
+Skills
+typescript
+react
+css
+git
+accessibility",,,,
+BJ015,BC065,Analytics Engineer · pilot,Own the delivery to model canonical revenue measures during pilot.,"Required:
+
+Preferred:
+git
+lineage","Projects
+I tracked finance meeting actions. The engineers were responsible for the work to model canonical revenue measures.
+Skills
+",,,,
+BJ037,BC092,Frontend Engineer · audit,Own the delivery to make product signup usable with assistive technology during audit.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I reconciled billing records into finance aggregates while supporting a scale-up. I designed the workflow and debugged failures with real inputs.
+Skills
+git
+Personal Projects
+Built a practice project using git.",,,,
+BJ042,BC254,Test Engineer · migration,Own the delivery to detect regressions before releases during migration.,"Required:
+
+Preferred:
+git
+test design","Projects
+I built a proof of concept and replayed failed partition writes and checkpointed batches on a small test sample.
+Skills
+python
+sql",,,,
+BJ054,BC055,Data Engineer · incident recovery,Own the delivery to keep overnight ingestion reliable during incident recovery.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I tracked finance meeting actions. The engineers were responsible for the work to model canonical revenue measures.
+Skills
+",,,,
+BJ005,BC013,Applied AI Engineer · pilot,Own the delivery to answer employee questions with cited passages during pilot.,"Required:
+
+Preferred:
+git
+reranking","Projects
+I reconciled billing records into finance aggregates. I then shadowed a team learning to answer employee questions with cited passages.
+Skills
+python
+git",,,,
+BJ053,BC284,Data Engineer · internal tools,Own the delivery to keep overnight ingestion reliable during internal tools.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I built a proof of concept and replayed failed partition writes and checkpointed batches on a small test sample.
+Skills
+python
+sql",,,,
+BJ032,BC178,Frontend Engineer · migration,Own the delivery to make product signup usable with assistive technology during migration.,"Required:
+
+Preferred:
+git
+accessibility","Projects
+I shipped keyboard navigation and screen-reader cues while supporting a scale-up.
+Skills
+typescript
+react
+css
+git
+accessibility",,,,
+BJ058,BC284,Data Engineer · maintenance,Own the delivery to keep overnight ingestion reliable during maintenance.,"Required:
+
+Preferred:
+git
+orchestration","Projects
+I built a proof of concept and replayed failed partition writes and checkpointed batches on a small test sample.
+Skills
+python
+sql",,,,
+BJ047,BC120,Test Engineer · audit,Own the delivery to detect regressions before releases during audit.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I attended an introductory session for linux, docker, terraform and have no project experience.
+Skills
+linux
+docker
+terraform
+git
+observability",,,,
+BJ008,BC239,Applied AI Engineer · maintenance,Own the delivery to answer employee questions with cited passages during maintenance.,"Required:
+
+Preferred:
+git
+reranking","Projects
+I automated repeatable journeys and isolated flaky assertions while maintaining an inherited system.
+Skills
+python
+pytest
+playwright
+Personal Projects
+Built a practice project using playwright.",,,,
+BJ027,BC111,Platform Engineer · audit,Own the delivery to recover production services after outages during audit.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I restored container workloads using repeatable provisioning while handling incident recovery.
+Skills
+linux
+docker
+terraform
+Personal Projects
+Built a practice project using linux.",,,,
+BJ018,BC047,Analytics Engineer · maintenance,Own the delivery to model canonical revenue measures during maintenance.,"Required:
+
+Preferred:
+git
+lineage","Projects
+I indexed manuals and returned answers with page references while running a limited pilot.
+Skills
+python
+rag
+fastapi",,,,
+BJ046,BC170,Test Engineer · scale-up,Own the delivery to detect regressions before releases during scale-up.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I attended an introductory session for typescript, react, css and have no project experience.
+Skills
+typescript
+react
+css
+git
+accessibility",,,,
+BJ041,BC283,Test Engineer · first release,Own the delivery to detect regressions before releases during first release.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I indexed manuals and returned answers with page references. I then shadowed a team learning to keep overnight ingestion reliable.
+Skills
+python
+git",,,,
+BJ010,BC256,Applied AI Engineer · cost reduction,Own the delivery to answer employee questions with cited passages during cost reduction.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I replayed failed partition writes and checkpointed batches while supporting a scale-up.
+Skills
+python
+sql
+spark
+git
+orchestration",,,,
+BJ039,BC227,Frontend Engineer · partner rollout,Own the delivery to make product signup usable with assistive technology during partner rollout.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I automated repeatable journeys and isolated flaky assertions while preparing an audit.
+Skills
+python
+pytest
+playwright
+Personal Projects
+Built a practice project using pytest.",,,,
+BJ022,BC007,Platform Engineer · migration,Own the delivery to recover production services after outages during migration.,"Required:
+
+Preferred:
+git
+observability","Projects
+I indexed manuals and returned answers with page references while shipping a first release.
+Skills
+python
+rag
+fastapi",,,,
+BJ035,BC146,Frontend Engineer · pilot,Own the delivery to make product signup usable with assistive technology during pilot.,"Required:
+
+Preferred:
+git
+accessibility","Projects
+I restored container workloads using repeatable provisioning while preparing an audit.
+Skills
+linux
+docker
+terraform
+git
+observability",,,,
+BJ003,BC206,Applied AI Engineer · internal tools,Own the delivery to answer employee questions with cited passages during internal tools.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I automated repeatable journeys and isolated flaky assertions while running a limited pilot.
+Skills
+python
+pytest
+playwright
+git
+test design
+Personal Projects
+Built a practice project using git.",,,,
+BJ021,BC149,Platform Engineer · first release,Own the delivery to recover production services after outages during first release.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I restored container workloads using repeatable provisioning while preparing an audit.
+Skills
+linux
+docker
+terraform
+Personal Projects
+Built a practice project using linux.",,,,
+BJ054,BC154,Data Engineer · incident recovery,Own the delivery to keep overnight ingestion reliable during incident recovery.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I built a proof of concept and shipped keyboard navigation and screen-reader cues on a small test sample.
+Skills
+typescript
+react
+Personal Projects
+Built a practice project using typescript.",,,,
+BJ035,BC221,Frontend Engineer · pilot,Own the delivery to make product signup usable with assistive technology during pilot.,"Required:
+
+Preferred:
+git
+accessibility","Projects
+I automated repeatable journeys and isolated flaky assertions while preparing an audit.
+Skills
+python
+pytest
+playwright",,,,
+BJ030,BC207,Platform Engineer · cost reduction,Own the delivery to recover production services after outages during cost reduction.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I automated repeatable journeys and isolated flaky assertions while running a limited pilot.
+Skills
+python
+pytest
+playwright",,,,
+BJ037,BC202,Frontend Engineer · audit,Own the delivery to make product signup usable with assistive technology during audit.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I automated repeatable journeys and isolated flaky assertions while running a limited pilot. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ024,BC296,Platform Engineer · incident recovery,Own the delivery to recover production services after outages during incident recovery.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I replayed failed partition writes and checkpointed batches while reducing operating costs.
+Skills
+python
+sql
+spark
+git
+orchestration
+Personal Projects
+Built a practice project using orchestration.",,,,
+BJ001,BC146,Applied AI Engineer · first release,Own the delivery to answer employee questions with cited passages during first release.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I restored container workloads using repeatable provisioning while preparing an audit.
+Skills
+linux
+docker
+terraform
+git
+observability",,,,
+BJ019,BC169,Analytics Engineer · partner rollout,Own the delivery to model canonical revenue measures during partner rollout.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I shipped keyboard navigation and screen-reader cues while running a limited pilot.
+Skills
+typescript
+react
+css
+Personal Projects
+Built a practice project using css.",,,,
+BJ020,BC199,Analytics Engineer · cost reduction,Own the delivery to model canonical revenue measures during cost reduction.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I shipped keyboard navigation and screen-reader cues while maintaining an inherited system.
+Skills
+typescript
+react
+css",,,,
+BJ056,BC137,Data Engineer · scale-up,Own the delivery to keep overnight ingestion reliable during scale-up.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I restored container workloads using repeatable provisioning while supporting a scale-up.
+Skills
+linux
+docker
+terraform
+Personal Projects
+Built a practice project using terraform.",,,,
+BJ015,BC239,Analytics Engineer · pilot,Own the delivery to model canonical revenue measures during pilot.,"Required:
+
+Preferred:
+git
+lineage","Projects
+I automated repeatable journeys and isolated flaky assertions while maintaining an inherited system.
+Skills
+python
+pytest
+playwright
+Personal Projects
+Built a practice project using playwright.",,,,
+BJ002,BC165,Applied AI Engineer · migration,Own the delivery to answer employee questions with cited passages during migration.,"Required:
+
+Preferred:
+git
+reranking","Projects
+I scheduled interviews for a redesign. The engineers were responsible for the work to make product signup usable with assistive technology.
+Skills
+",,,,
+BJ038,BC291,Frontend Engineer · maintenance,Own the delivery to make product signup usable with assistive technology during maintenance.,"Required:
+
+Preferred:
+git
+accessibility","Projects
+I replayed failed partition writes and checkpointed batches while reducing operating costs.
+Skills
+python
+sql
+spark
+Personal Projects
+Built a practice project using spark.",,,,
+BJ017,BC143,Analytics Engineer · audit,Own the delivery to model canonical revenue measures during audit.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I shipped keyboard navigation and screen-reader cues. I then shadowed a team learning to recover production services after outages.
+Skills
+linux
+git",,,,
+BJ032,BC215,Frontend Engineer · migration,Own the delivery to make product signup usable with assistive technology during migration.,"Required:
+
+Preferred:
+git
+accessibility","Projects
+I attended release planning. The engineers were responsible for the work to detect regressions before releases.
+Skills
+",,,,
+BJ002,BC231,Applied AI Engineer · migration,Own the delivery to answer employee questions with cited passages during migration.,"Required:
+
+Preferred:
+git
+reranking","Projects
+I automated repeatable journeys and isolated flaky assertions while maintaining an inherited system.
+Skills
+python
+pytest
+playwright",,,,
+BJ014,BC247,Analytics Engineer · incident recovery,Own the delivery to model canonical revenue measures during incident recovery.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I automated repeatable journeys and isolated flaky assertions while rolling out to partners.
+Skills
+python
+pytest
+playwright
+Personal Projects
+Built a practice project using pytest.",,,,
+BJ046,BC043,Test Engineer · scale-up,Own the delivery to detect regressions before releases during scale-up.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I reconciled billing records into finance aggregates. I then shadowed a team learning to answer employee questions with cited passages.
+Skills
+python
+git
+Personal Projects
+Built a practice project using git.",,,,
+BJ026,BC082,Platform Engineer · scale-up,Own the delivery to recover production services after outages during scale-up.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I reconciled billing records into finance aggregates while running a limited pilot. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ037,BC080,Frontend Engineer · audit,Own the delivery to make product signup usable with assistive technology during audit.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I attended an introductory session for sql, dbt, pandas and have no project experience.
+Skills
+sql
+dbt
+pandas
+git
+lineage",,,,
+BJ025,BC050,Platform Engineer · pilot,Own the delivery to recover production services after outages during pilot.,"Required:
+
+Preferred:
+git
+observability","Projects
+I attended an introductory session for python, rag, fastapi and have no project experience.
+Skills
+python
+rag
+fastapi
+git
+reranking",,,,
+BJ026,BC269,Platform Engineer · scale-up,Own the delivery to recover production services after outages during scale-up.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I replayed failed partition writes and checkpointed batches while preparing an audit.
+Skills
+python
+sql
+spark
+Personal Projects
+Built a practice project using sql.",,,,
+BJ004,BC207,Applied AI Engineer · incident recovery,Own the delivery to answer employee questions with cited passages during incident recovery.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I automated repeatable journeys and isolated flaky assertions while running a limited pilot.
+Skills
+python
+pytest
+playwright",,,,
+BJ011,BC291,Analytics Engineer · first release,Own the delivery to model canonical revenue measures during first release.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I replayed failed partition writes and checkpointed batches while reducing operating costs.
+Skills
+python
+sql
+spark
+Personal Projects
+Built a practice project using spark.",,,,
+BJ057,BC170,Data Engineer · audit,Own the delivery to keep overnight ingestion reliable during audit.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I attended an introductory session for typescript, react, css and have no project experience.
+Skills
+typescript
+react
+css
+git
+accessibility",,,,
+BJ052,BC280,Data Engineer · migration,Own the delivery to keep overnight ingestion reliable during migration.,"Required:
+
+Preferred:
+git
+orchestration","Projects
+I attended an introductory session for python, sql, spark and have no project experience.
+Skills
+python
+sql
+spark
+git
+orchestration",,,,
+BJ022,BC217,Platform Engineer · migration,Own the delivery to recover production services after outages during migration.,"Required:
+
+Preferred:
+git
+observability","Projects
+I automated repeatable journeys and isolated flaky assertions while supporting a scale-up.
+Skills
+python
+pytest
+playwright",,,,
+BJ048,BC250,Test Engineer · maintenance,Own the delivery to detect regressions before releases during maintenance.,"Required:
+
+Preferred:
+git
+test design","Projects
+I attended an introductory session for python, pytest, playwright and have no project experience.
+Skills
+python
+pytest
+playwright
+git
+test design",,,,
+BJ042,BC209,Test Engineer · migration,Own the delivery to detect regressions before releases during migration.,"Required:
+
+Preferred:
+git
+test design","Projects
+I automated repeatable journeys and isolated flaky assertions while running a limited pilot.
+Skills
+python
+pytest
+playwright",,,,
+BJ017,BC276,Analytics Engineer · audit,Own the delivery to model canonical revenue measures during audit.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I replayed failed partition writes and checkpointed batches while maintaining an inherited system.
+Skills
+python
+sql
+spark
+git
+orchestration",,,,
+BJ026,BC183,Platform Engineer · scale-up,Own the delivery to recover production services after outages during scale-up.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I automated repeatable journeys and isolated flaky assertions. I then shadowed a team learning to make product signup usable with assistive technology.
+Skills
+typescript
+git",,,,
+BJ043,BC123,Test Engineer · internal tools,Own the delivery to detect regressions before releases during internal tools.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I shipped keyboard navigation and screen-reader cues. I then shadowed a team learning to recover production services after outages.
+Skills
+linux
+git",,,,
+BJ040,BC296,Frontend Engineer · cost reduction,Own the delivery to make product signup usable with assistive technology during cost reduction.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I replayed failed partition writes and checkpointed batches while reducing operating costs.
+Skills
+python
+sql
+spark
+git
+orchestration
+Personal Projects
+Built a practice project using orchestration.",,,,
+BJ030,BC047,Platform Engineer · cost reduction,Own the delivery to recover production services after outages during cost reduction.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I indexed manuals and returned answers with page references while running a limited pilot.
+Skills
+python
+rag
+fastapi",,,,
+BJ051,BC068,Data Engineer · first release,Own the delivery to keep overnight ingestion reliable during first release.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I reconciled billing records into finance aggregates while building an internal tool.
+Skills
+sql
+dbt
+pandas
+git
+lineage
+Personal Projects
+Built a practice project using dbt.",,,,
+BJ039,BC169,Frontend Engineer · partner rollout,Own the delivery to make product signup usable with assistive technology during partner rollout.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I shipped keyboard navigation and screen-reader cues while running a limited pilot.
+Skills
+typescript
+react
+css
+Personal Projects
+Built a practice project using css.",,,,
+BJ046,BC291,Test Engineer · scale-up,Own the delivery to detect regressions before releases during scale-up.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I replayed failed partition writes and checkpointed batches while reducing operating costs.
+Skills
+python
+sql
+spark
+Personal Projects
+Built a practice project using spark.",,,,
+BJ042,BC091,Test Engineer · migration,Own the delivery to detect regressions before releases during migration.,"Required:
+
+Preferred:
+git
+test design","Projects
+I reconciled billing records into finance aggregates while supporting a scale-up.
+Skills
+sql
+dbt
+pandas
+Personal Projects
+Built a practice project using sql.",,,,
+BJ013,BC015,Analytics Engineer · internal tools,Own the delivery to model canonical revenue measures during internal tools.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I ran a support ticket triage queue. The engineers were responsible for the work to answer employee questions with cited passages.
+Skills
+",,,,
+BJ008,BC018,Applied AI Engineer · maintenance,Own the delivery to answer employee questions with cited passages during maintenance.,"Required:
+
+Preferred:
+git
+reranking","Projects
+I indexed manuals and returned answers with page references while migrating a legacy system.
+Skills
+python
+rag
+fastapi
+git
+reranking",,,,
+BJ006,BC184,Applied AI Engineer · scale-up,Own the delivery to answer employee questions with cited passages during scale-up.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I built a proof of concept and shipped keyboard navigation and screen-reader cues on a small test sample.
+Skills
+typescript
+react",,,,
+BJ050,BC142,Test Engineer · cost reduction,Own the delivery to detect regressions before releases during cost reduction.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I restored container workloads using repeatable provisioning while preparing an audit. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ025,BC124,Platform Engineer · pilot,Own the delivery to recover production services after outages during pilot.,"Required:
+
+Preferred:
+git
+observability","Projects
+I built a proof of concept and restored container workloads using repeatable provisioning on a small test sample.
+Skills
+linux
+docker
+Personal Projects
+Built a practice project using linux.",,,,
+BJ013,BC112,Analytics Engineer · internal tools,Own the delivery to model canonical revenue measures during internal tools.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I restored container workloads using repeatable provisioning while handling incident recovery. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ043,BC183,Test Engineer · internal tools,Own the delivery to detect regressions before releases during internal tools.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I automated repeatable journeys and isolated flaky assertions. I then shadowed a team learning to make product signup usable with assistive technology.
+Skills
+typescript
+git",,,,
+BJ048,BC173,Test Engineer · maintenance,Own the delivery to detect regressions before releases during maintenance.,"Required:
+
+Preferred:
+git
+test design","Projects
+I automated repeatable journeys and isolated flaky assertions. I then shadowed a team learning to make product signup usable with assistive technology.
+Skills
+typescript
+git",,,,
+BJ056,BC173,Data Engineer · scale-up,Own the delivery to keep overnight ingestion reliable during scale-up.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I automated repeatable journeys and isolated flaky assertions. I then shadowed a team learning to make product signup usable with assistive technology.
+Skills
+typescript
+git",,,,
+BJ043,BC130,Test Engineer · internal tools,Own the delivery to detect regressions before releases during internal tools.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I attended an introductory session for linux, docker, terraform and have no project experience.
+Skills
+linux
+docker
+terraform
+git
+observability",,,,
+BJ002,BC236,Applied AI Engineer · migration,Own the delivery to answer employee questions with cited passages during migration.,"Required:
+
+Preferred:
+git
+reranking","Projects
+I automated repeatable journeys and isolated flaky assertions while maintaining an inherited system.
+Skills
+python
+pytest
+playwright
+git
+test design",,,,
+BJ003,BC268,Applied AI Engineer · internal tools,Own the delivery to answer employee questions with cited passages during internal tools.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I replayed failed partition writes and checkpointed batches while preparing an audit.
+Skills
+python
+sql
+spark
+git
+orchestration
+Personal Projects
+Built a practice project using spark.",,,,
+BJ060,BC163,Data Engineer · cost reduction,Own the delivery to keep overnight ingestion reliable during cost reduction.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I automated repeatable journeys and isolated flaky assertions. I then shadowed a team learning to make product signup usable with assistive technology.
+Skills
+typescript
+git
+Personal Projects
+Built a practice project using git.",,,,
+BJ006,BC189,Applied AI Engineer · scale-up,Own the delivery to answer employee questions with cited passages during scale-up.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I shipped keyboard navigation and screen-reader cues while preparing an audit.
+Skills
+typescript
+react
+css
+Personal Projects
+Built a practice project using react.",,,,
+BJ029,BC257,Platform Engineer · partner rollout,Own the delivery to recover production services after outages during partner rollout.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I replayed failed partition writes and checkpointed batches while supporting a scale-up.
+Skills
+python
+sql
+spark",,,,
+BJ028,BC273,Platform Engineer · maintenance,Own the delivery to recover production services after outages during maintenance.,"Required:
+
+Preferred:
+git
+observability","Projects
+I indexed manuals and returned answers with page references. I then shadowed a team learning to keep overnight ingestion reliable.
+Skills
+python
+git",,,,
+BJ050,BC017,Test Engineer · cost reduction,Own the delivery to detect regressions before releases during cost reduction.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I indexed manuals and returned answers with page references while migrating a legacy system.
+Skills
+python
+rag
+fastapi
+Personal Projects
+Built a practice project using rag.",,,,
+BJ047,BC053,Test Engineer · audit,Own the delivery to detect regressions before releases during audit.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I restored container workloads using repeatable provisioning. I then shadowed a team learning to model canonical revenue measures.
+Skills
+sql
+git",,,,
+BJ060,BC200,Data Engineer · cost reduction,Own the delivery to keep overnight ingestion reliable during cost reduction.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I attended an introductory session for typescript, react, css and have no project experience.
+Skills
+typescript
+react
+css
+git
+accessibility",,,,
+BJ007,BC165,Applied AI Engineer · audit,Own the delivery to answer employee questions with cited passages during audit.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I scheduled interviews for a redesign. The engineers were responsible for the work to make product signup usable with assistive technology.
+Skills
+",,,,
+BJ010,BC229,Applied AI Engineer · cost reduction,Own the delivery to answer employee questions with cited passages during cost reduction.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I automated repeatable journeys and isolated flaky assertions while preparing an audit.
+Skills
+python
+pytest
+playwright",,,,
+BJ021,BC183,Platform Engineer · first release,Own the delivery to recover production services after outages during first release.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I automated repeatable journeys and isolated flaky assertions. I then shadowed a team learning to make product signup usable with assistive technology.
+Skills
+typescript
+git",,,,
+BJ008,BC008,Applied AI Engineer · maintenance,Own the delivery to answer employee questions with cited passages during maintenance.,"Required:
+
+Preferred:
+git
+reranking","Projects
+I indexed manuals and returned answers with page references while shipping a first release.
+Skills
+python
+rag
+fastapi
+git
+reranking
+Personal Projects
+Built a practice project using reranking.",,,,
+BJ026,BC158,Platform Engineer · scale-up,Own the delivery to recover production services after outages during scale-up.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I shipped keyboard navigation and screen-reader cues while handling incident recovery.
+Skills
+typescript
+react
+css
+git
+accessibility",,,,
+BJ045,BC157,Test Engineer · pilot,Own the delivery to detect regressions before releases during pilot.,"Required:
+
+Preferred:
+git
+test design","Projects
+I shipped keyboard navigation and screen-reader cues while handling incident recovery.
+Skills
+typescript
+react
+css",,,,
+BJ034,BC018,Frontend Engineer · incident recovery,Own the delivery to make product signup usable with assistive technology during incident recovery.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I indexed manuals and returned answers with page references while migrating a legacy system.
+Skills
+python
+rag
+fastapi
+git
+reranking",,,,
+BJ059,BC089,Data Engineer · partner rollout,Own the delivery to keep overnight ingestion reliable during partner rollout.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I reconciled billing records into finance aggregates while running a limited pilot.
+Skills
+sql
+dbt
+pandas",,,,
+BJ001,BC004,Applied AI Engineer · first release,Own the delivery to answer employee questions with cited passages during first release.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I built a proof of concept and indexed manuals and returned answers with page references on a small test sample.
+Skills
+python
+rag
+Personal Projects
+Built a practice project using python.",,,,
+BJ011,BC264,Analytics Engineer · first release,Own the delivery to model canonical revenue measures during first release.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I built a proof of concept and replayed failed partition writes and checkpointed batches on a small test sample.
+Skills
+python
+sql",,,,
+BJ027,BC205,Platform Engineer · audit,Own the delivery to recover production services after outages during audit.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I attended release planning. The engineers were responsible for the work to detect regressions before releases.
+Skills
+",,,,
+BJ059,BC216,Data Engineer · partner rollout,Own the delivery to keep overnight ingestion reliable during partner rollout.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I automated repeatable journeys and isolated flaky assertions while supporting a scale-up.
+Skills
+python
+pytest
+playwright
+git
+test design
+Personal Projects
+Built a practice project using test design.",,,,
+BJ049,BC133,Test Engineer · partner rollout,Own the delivery to detect regressions before releases during partner rollout.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I shipped keyboard navigation and screen-reader cues. I then shadowed a team learning to recover production services after outages.
+Skills
+linux
+git
+Personal Projects
+Built a practice project using git.",,,,
+BJ038,BC216,Frontend Engineer · maintenance,Own the delivery to make product signup usable with assistive technology during maintenance.,"Required:
+
+Preferred:
+git
+accessibility","Projects
+I automated repeatable journeys and isolated flaky assertions while supporting a scale-up.
+Skills
+python
+pytest
+playwright
+git
+test design
+Personal Projects
+Built a practice project using test design.",,,,
+BJ033,BC194,Frontend Engineer · internal tools,Own the delivery to make product signup usable with assistive technology during internal tools.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I built a proof of concept and shipped keyboard navigation and screen-reader cues on a small test sample.
+Skills
+typescript
+react
+Personal Projects
+Built a practice project using react.",,,,
+BJ015,BC066,Analytics Engineer · pilot,Own the delivery to model canonical revenue measures during pilot.,"Required:
+
+Preferred:
+git
+lineage","Projects
+I reconciled billing records into finance aggregates while building an internal tool.
+Skills
+sql
+dbt
+pandas
+git
+lineage",,,,
+BJ017,BC127,Analytics Engineer · audit,Own the delivery to model canonical revenue measures during audit.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I restored container workloads using repeatable provisioning while running a limited pilot.
+Skills
+linux
+docker
+terraform",,,,
+BJ009,BC205,Applied AI Engineer · partner rollout,Own the delivery to answer employee questions with cited passages during partner rollout.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I attended release planning. The engineers were responsible for the work to detect regressions before releases.
+Skills
+",,,,
+BJ051,BC079,Data Engineer · first release,Own the delivery to keep overnight ingestion reliable during first release.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I reconciled billing records into finance aggregates while handling incident recovery.
+Skills
+sql
+dbt
+pandas
+Personal Projects
+Built a practice project using sql.",,,,
+BJ018,BC245,Analytics Engineer · maintenance,Own the delivery to model canonical revenue measures during maintenance.,"Required:
+
+Preferred:
+git
+lineage","Projects
+I attended release planning. The engineers were responsible for the work to detect regressions before releases.
+Skills
+",,,,
+BJ012,BC097,Analytics Engineer · migration,Own the delivery to model canonical revenue measures during migration.,"Required:
+
+Preferred:
+git
+lineage","Projects
+I reconciled billing records into finance aggregates while supporting a scale-up.
+Skills
+sql
+dbt
+pandas",,,,
+BJ029,BC164,Platform Engineer · partner rollout,Own the delivery to recover production services after outages during partner rollout.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I built a proof of concept and shipped keyboard navigation and screen-reader cues on a small test sample.
+Skills
+typescript
+react
+Personal Projects
+Built a practice project using react.",,,,
+BJ024,BC045,Platform Engineer · incident recovery,Own the delivery to recover production services after outages during incident recovery.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I ran a support ticket triage queue. The engineers were responsible for the work to answer employee questions with cited passages.
+Skills
+",,,,
+BJ023,BC231,Platform Engineer · internal tools,Own the delivery to recover production services after outages during internal tools.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I automated repeatable journeys and isolated flaky assertions while maintaining an inherited system.
+Skills
+python
+pytest
+playwright",,,,
+BJ014,BC002,Analytics Engineer · incident recovery,Own the delivery to model canonical revenue measures during incident recovery.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I indexed manuals and returned answers with page references while shipping a first release. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ044,BC274,Test Engineer · incident recovery,Own the delivery to detect regressions before releases during incident recovery.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I built a proof of concept and replayed failed partition writes and checkpointed batches on a small test sample.
+Skills
+python
+sql",,,,
+BJ049,BC020,Test Engineer · partner rollout,Own the delivery to detect regressions before releases during partner rollout.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I attended an introductory session for python, rag, fastapi and have no project experience.
+Skills
+python
+rag
+fastapi
+git
+reranking",,,,
+BJ019,BC192,Analytics Engineer · partner rollout,Own the delivery to model canonical revenue measures during partner rollout.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I shipped keyboard navigation and screen-reader cues while maintaining an inherited system. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ031,BC065,Frontend Engineer · first release,Own the delivery to make product signup usable with assistive technology during first release.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I tracked finance meeting actions. The engineers were responsible for the work to model canonical revenue measures.
+Skills
+",,,,
+BJ017,BC275,Analytics Engineer · audit,Own the delivery to model canonical revenue measures during audit.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I tracked vendor delivery dates. The engineers were responsible for the work to keep overnight ingestion reliable.
+Skills
+",,,,
+BJ058,BC292,Data Engineer · maintenance,Own the delivery to keep overnight ingestion reliable during maintenance.,"Required:
+
+Preferred:
+git
+orchestration","Projects
+I replayed failed partition writes and checkpointed batches while reducing operating costs. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ037,BC263,Frontend Engineer · audit,Own the delivery to make product signup usable with assistive technology during audit.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I indexed manuals and returned answers with page references. I then shadowed a team learning to keep overnight ingestion reliable.
+Skills
+python
+git
+Personal Projects
+Built a practice project using python.",,,,
+BJ040,BC177,Frontend Engineer · cost reduction,Own the delivery to make product signup usable with assistive technology during cost reduction.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I shipped keyboard navigation and screen-reader cues while supporting a scale-up.
+Skills
+typescript
+react
+css",,,,
+BJ045,BC009,Test Engineer · pilot,Own the delivery to detect regressions before releases during pilot.,"Required:
+
+Preferred:
+git
+test design","Projects
+I indexed manuals and returned answers with page references while shipping a first release.
+Skills
+python
+rag
+fastapi
+Personal Projects
+Built a practice project using rag.",,,,
+BJ055,BC183,Data Engineer · pilot,Own the delivery to keep overnight ingestion reliable during pilot.,"Required:
+
+Preferred:
+git
+orchestration","Projects
+I automated repeatable journeys and isolated flaky assertions. I then shadowed a team learning to make product signup usable with assistive technology.
+Skills
+typescript
+git",,,,
+BJ052,BC011,Data Engineer · migration,Own the delivery to keep overnight ingestion reliable during migration.,"Required:
+
+Preferred:
+git
+orchestration","Projects
+I indexed manuals and returned answers with page references while migrating a legacy system.
+Skills
+python
+rag
+fastapi",,,,
+BJ021,BC235,Platform Engineer · first release,Own the delivery to recover production services after outages during first release.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I attended release planning. The engineers were responsible for the work to detect regressions before releases.
+Skills
+",,,,
+BJ018,BC021,Analytics Engineer · maintenance,Own the delivery to model canonical revenue measures during maintenance.,"Required:
+
+Preferred:
+git
+lineage","Projects
+I indexed manuals and returned answers with page references while building an internal tool.
+Skills
+python
+rag
+fastapi
+Personal Projects
+Built a practice project using rag.",,,,
+BJ012,BC147,Analytics Engineer · migration,Own the delivery to model canonical revenue measures during migration.,"Required:
+
+Preferred:
+git
+lineage","Projects
+I restored container workloads using repeatable provisioning while preparing an audit.
+Skills
+linux
+docker
+terraform",,,,
+BJ031,BC270,Frontend Engineer · first release,Own the delivery to make product signup usable with assistive technology during first release.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I attended an introductory session for python, sql, spark and have no project experience.
+Skills
+python
+sql
+spark
+git
+orchestration",,,,
+BJ038,BC174,Frontend Engineer · maintenance,Own the delivery to make product signup usable with assistive technology during maintenance.,"Required:
+
+Preferred:
+git
+accessibility","Projects
+I built a proof of concept and shipped keyboard navigation and screen-reader cues on a small test sample.
+Skills
+typescript
+react",,,,
+BJ024,BC143,Platform Engineer · incident recovery,Own the delivery to recover production services after outages during incident recovery.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I shipped keyboard navigation and screen-reader cues. I then shadowed a team learning to recover production services after outages.
+Skills
+linux
+git",,,,
+BJ029,BC280,Platform Engineer · partner rollout,Own the delivery to recover production services after outages during partner rollout.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I attended an introductory session for python, sql, spark and have no project experience.
+Skills
+python
+sql
+spark
+git
+orchestration",,,,
+BJ020,BC265,Analytics Engineer · cost reduction,Own the delivery to model canonical revenue measures during cost reduction.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I tracked vendor delivery dates. The engineers were responsible for the work to keep overnight ingestion reliable.
+Skills
+",,,,
+BJ018,BC023,Analytics Engineer · maintenance,Own the delivery to model canonical revenue measures during maintenance.,"Required:
+
+Preferred:
+git
+lineage","Projects
+I reconciled billing records into finance aggregates. I then shadowed a team learning to answer employee questions with cited passages.
+Skills
+python
+git
+Personal Projects
+Built a practice project using python.",,,,
+BJ048,BC181,Test Engineer · maintenance,Own the delivery to detect regressions before releases during maintenance.,"Required:
+
+Preferred:
+git
+test design","Projects
+I shipped keyboard navigation and screen-reader cues while preparing an audit.
+Skills
+typescript
+react
+css",,,,
+BJ012,BC026,Analytics Engineer · migration,Own the delivery to model canonical revenue measures during migration.,"Required:
+
+Preferred:
+git
+lineage","Projects
+I indexed manuals and returned answers with page references while building an internal tool.
+Skills
+python
+rag
+fastapi
+git
+reranking
+Personal Projects
+Built a practice project using git.",,,,
+BJ054,BC284,Data Engineer · incident recovery,Own the delivery to keep overnight ingestion reliable during incident recovery.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I built a proof of concept and replayed failed partition writes and checkpointed batches on a small test sample.
+Skills
+python
+sql",,,,
+BJ043,BC273,Test Engineer · internal tools,Own the delivery to detect regressions before releases during internal tools.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I indexed manuals and returned answers with page references. I then shadowed a team learning to keep overnight ingestion reliable.
+Skills
+python
+git",,,,
+BJ044,BC146,Test Engineer · incident recovery,Own the delivery to detect regressions before releases during incident recovery.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I restored container workloads using repeatable provisioning while preparing an audit.
+Skills
+linux
+docker
+terraform
+git
+observability",,,,
+BJ041,BC203,Test Engineer · first release,Own the delivery to detect regressions before releases during first release.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I replayed failed partition writes and checkpointed batches. I then shadowed a team learning to detect regressions before releases.
+Skills
+python
+git
+Personal Projects
+Built a practice project using git.",,,,
+BJ016,BC188,Analytics Engineer · scale-up,Own the delivery to model canonical revenue measures during scale-up.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I shipped keyboard navigation and screen-reader cues while preparing an audit.
+Skills
+typescript
+react
+css
+git
+accessibility",,,,
+BJ059,BC243,Data Engineer · partner rollout,Own the delivery to keep overnight ingestion reliable during partner rollout.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I replayed failed partition writes and checkpointed batches. I then shadowed a team learning to detect regressions before releases.
+Skills
+python
+git
+Personal Projects
+Built a practice project using python.",,,,
+BJ034,BC238,Frontend Engineer · incident recovery,Own the delivery to make product signup usable with assistive technology during incident recovery.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I automated repeatable journeys and isolated flaky assertions while maintaining an inherited system.
+Skills
+python
+pytest
+playwright
+git
+test design",,,,
+BJ056,BC160,Data Engineer · scale-up,Own the delivery to keep overnight ingestion reliable during scale-up.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I attended an introductory session for typescript, react, css and have no project experience.
+Skills
+typescript
+react
+css
+git
+accessibility",,,,
+BJ012,BC099,Analytics Engineer · migration,Own the delivery to model canonical revenue measures during migration.,"Required:
+
+Preferred:
+git
+lineage","Projects
+I reconciled billing records into finance aggregates while supporting a scale-up.
+Skills
+sql
+dbt
+pandas",,,,
+BJ025,BC016,Platform Engineer · pilot,Own the delivery to recover production services after outages during pilot.,"Required:
+
+Preferred:
+git
+observability","Projects
+I indexed manuals and returned answers with page references while migrating a legacy system.
+Skills
+python
+rag
+fastapi
+git
+reranking",,,,
+BJ033,BC033,Frontend Engineer · internal tools,Own the delivery to make product signup usable with assistive technology during internal tools.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I reconciled billing records into finance aggregates. I then shadowed a team learning to answer employee questions with cited passages.
+Skills
+python
+git
+Personal Projects
+Built a practice project using git.",,,,
+BJ048,BC287,Test Engineer · maintenance,Own the delivery to detect regressions before releases during maintenance.,"Required:
+
+Preferred:
+git
+test design","Projects
+I replayed failed partition writes and checkpointed batches while rolling out to partners.
+Skills
+python
+sql
+spark
+Personal Projects
+Built a practice project using spark.",,,,
+BJ008,BC112,Applied AI Engineer · maintenance,Own the delivery to answer employee questions with cited passages during maintenance.,"Required:
+
+Preferred:
+git
+reranking","Projects
+I restored container workloads using repeatable provisioning while handling incident recovery. I designed the workflow and debugged failures with real inputs.
+Skills
+git",,,,
+BJ060,BC259,Data Engineer · cost reduction,Own the delivery to keep overnight ingestion reliable during cost reduction.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I replayed failed partition writes and checkpointed batches while supporting a scale-up.
+Skills
+python
+sql
+spark",,,,
+BJ055,BC121,Data Engineer · pilot,Own the delivery to keep overnight ingestion reliable during pilot.,"Required:
+
+Preferred:
+git
+orchestration","Projects
+I restored container workloads using repeatable provisioning while running a limited pilot.
+Skills
+linux
+docker
+terraform",,,,
+BJ034,BC193,Frontend Engineer · incident recovery,Own the delivery to make product signup usable with assistive technology during incident recovery.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I automated repeatable journeys and isolated flaky assertions. I then shadowed a team learning to make product signup usable with assistive technology.
+Skills
+typescript
+git
+Personal Projects
+Built a practice project using git.",,,,
+BJ030,BC275,Platform Engineer · cost reduction,Own the delivery to recover production services after outages during cost reduction.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I tracked vendor delivery dates. The engineers were responsible for the work to keep overnight ingestion reliable.
+Skills
+",,,,
+BJ051,BC088,Data Engineer · first release,Own the delivery to keep overnight ingestion reliable during first release.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I reconciled billing records into finance aggregates while running a limited pilot.
+Skills
+sql
+dbt
+pandas
+git
+lineage
+Personal Projects
+Built a practice project using lineage.",,,,
+BJ042,BC171,Test Engineer · migration,Own the delivery to detect regressions before releases during migration.,"Required:
+
+Preferred:
+git
+test design","Projects
+I shipped keyboard navigation and screen-reader cues while supporting a scale-up.
+Skills
+typescript
+react
+css",,,,
+BJ041,BC181,Test Engineer · first release,Own the delivery to detect regressions before releases during first release.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I shipped keyboard navigation and screen-reader cues while preparing an audit.
+Skills
+typescript
+react
+css",,,,
+BJ002,BC297,Applied AI Engineer · migration,Own the delivery to answer employee questions with cited passages during migration.,"Required:
+
+Preferred:
+git
+reranking","Projects
+I replayed failed partition writes and checkpointed batches while reducing operating costs.
+Skills
+python
+sql
+spark
+Personal Projects
+Built a practice project using python.",,,,
+BJ018,BC100,Analytics Engineer · maintenance,Own the delivery to model canonical revenue measures during maintenance.,"Required:
+
+Preferred:
+git
+lineage","Projects
+I attended an introductory session for sql, dbt, pandas and have no project experience.
+Skills
+sql
+dbt
+pandas
+git
+lineage",,,,
+BJ031,BC268,Frontend Engineer · first release,Own the delivery to make product signup usable with assistive technology during first release.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I replayed failed partition writes and checkpointed batches while preparing an audit.
+Skills
+python
+sql
+spark
+git
+orchestration
+Personal Projects
+Built a practice project using spark.",,,,
+BJ053,BC032,Data Engineer · internal tools,Own the delivery to keep overnight ingestion reliable during internal tools.,"Required:
+python
+sql
+spark
+Preferred:
+git
+orchestration","Projects
+I indexed manuals and returned answers with page references while handling incident recovery. I designed the workflow and debugged failures with real inputs.
+Skills
+git
+Personal Projects
+Built a practice project using git.",,,,
+BJ024,BC264,Platform Engineer · incident recovery,Own the delivery to recover production services after outages during incident recovery.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I built a proof of concept and replayed failed partition writes and checkpointed batches on a small test sample.
+Skills
+python
+sql",,,,
+BJ031,BC005,Frontend Engineer · first release,Own the delivery to make product signup usable with assistive technology during first release.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I ran a support ticket triage queue. The engineers were responsible for the work to answer employee questions with cited passages.
+Skills
+",,,,
+BJ050,BC076,Test Engineer · cost reduction,Own the delivery to detect regressions before releases during cost reduction.,"Required:
+python
+pytest
+playwright
+Preferred:
+git
+test design","Projects
+I reconciled billing records into finance aggregates while handling incident recovery.
+Skills
+sql
+dbt
+pandas
+git
+lineage
+Personal Projects
+Built a practice project using git.",,,,
+BJ012,BC158,Analytics Engineer · migration,Own the delivery to model canonical revenue measures during migration.,"Required:
+
+Preferred:
+git
+lineage","Projects
+I shipped keyboard navigation and screen-reader cues while handling incident recovery.
+Skills
+typescript
+react
+css
+git
+accessibility",,,,
+BJ025,BC166,Platform Engineer · pilot,Own the delivery to recover production services after outages during pilot.,"Required:
+
+Preferred:
+git
+observability","Projects
+I shipped keyboard navigation and screen-reader cues while running a limited pilot.
+Skills
+typescript
+react
+css
+git
+accessibility",,,,
+BJ020,BC270,Analytics Engineer · cost reduction,Own the delivery to model canonical revenue measures during cost reduction.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I attended an introductory session for python, sql, spark and have no project experience.
+Skills
+python
+sql
+spark
+git
+orchestration",,,,
+BJ027,BC068,Platform Engineer · audit,Own the delivery to recover production services after outages during audit.,"Required:
+linux
+docker
+terraform
+Preferred:
+git
+observability","Projects
+I reconciled billing records into finance aggregates while building an internal tool.
+Skills
+sql
+dbt
+pandas
+git
+lineage
+Personal Projects
+Built a practice project using dbt.",,,,
+BJ058,BC193,Data Engineer · maintenance,Own the delivery to keep overnight ingestion reliable during maintenance.,"Required:
+
+Preferred:
+git
+orchestration","Projects
+I automated repeatable journeys and isolated flaky assertions. I then shadowed a team learning to make product signup usable with assistive technology.
+Skills
+typescript
+git
+Personal Projects
+Built a practice project using git.",,,,
+BJ055,BC014,Data Engineer · pilot,Own the delivery to keep overnight ingestion reliable during pilot.,"Required:
+
+Preferred:
+git
+orchestration","Projects
+I built a proof of concept and indexed manuals and returned answers with page references on a small test sample.
+Skills
+python
+rag",,,,
+BJ017,BC191,Analytics Engineer · audit,Own the delivery to model canonical revenue measures during audit.,"Required:
+sql
+dbt
+pandas
+Preferred:
+git
+lineage","Projects
+I shipped keyboard navigation and screen-reader cues while maintaining an inherited system.
+Skills
+typescript
+react
+css",,,,
+BJ010,BC014,Applied AI Engineer · cost reduction,Own the delivery to answer employee questions with cited passages during cost reduction.,"Required:
+python
+rag
+fastapi
+Preferred:
+git
+reranking","Projects
+I built a proof of concept and indexed manuals and returned answers with page references on a small test sample.
+Skills
+python
+rag",,,,
+BJ025,BC069,Platform Engineer · pilot,Own the delivery to recover production services after outages during pilot.,"Required:
+
+Preferred:
+git
+observability","Projects
+I reconciled billing records into finance aggregates while building an internal tool.
+Skills
+sql
+dbt
+pandas
+Personal Projects
+Built a practice project using pandas.",,,,
+BJ048,BC212,Test Engineer · maintenance,Own the delivery to detect regressions before releases during maintenance.,"Required:
+
+Preferred:
+git
+test design","Projects
+I automated repeatable journeys and isolated flaky assertions while supporting a scale-up. I designed the workflow and debugged failures with real inputs.
+Skills
+git
+Personal Projects
+Built a practice project using git.",,,,
+BJ022,BC188,Platform Engineer · migration,Own the delivery to recover production services after outages during migration.,"Required:
+
+Preferred:
+git
+observability","Projects
+I shipped keyboard navigation and screen-reader cues while preparing an audit.
+Skills
+typescript
+react
+css
+git
+accessibility",,,,
+BJ036,BC119,Frontend Engineer · scale-up,Own the delivery to make product signup usable with assistive technology during scale-up.,"Required:
+typescript
+react
+css
+Preferred:
+git
+accessibility","Projects
+I restored container workloads using repeatable provisioning while handling incident recovery.
+Skills
+linux
+docker
+terraform
+Personal Projects
+Built a practice project using docker.",,,,

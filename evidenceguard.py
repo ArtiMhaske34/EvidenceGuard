@@ -1,5 +1,8 @@
 """Resume evidence, matching, and conservative rewrite checks."""
 import hashlib
+import logging
+import time
+from urllib.error import HTTPError
 import json
 import os
 import re
@@ -30,14 +33,14 @@ ALIASES = {
 WORDS = re.compile(r"[a-z0-9][a-z0-9+#./-]*", re.I)
 NEGATION = re.compile(r"\b(?:no|not|never|without|cannot|didn't|wasn't)\b", re.I)
 DEMONSTRATION = re.compile(
-    r"^\s*(?:[•*-]\s*)?(?:built|created|developed|implemented|wrote|used|configured|"
+    r"^\s*(?:[•*-]\s*)?(?:i\s+)?(?:built|created|developed|implemented|wrote|used|configured|"
     r"deployed|integrated|maintained|tested|designed|automated|analyzed|analysed)\b", re.I)
 PROJECT_CONTINUATION = re.compile(r"^(?:it|the project|the application|the system)\s+(?:uses?|used|runs? on)\b", re.I)
 NUMBER = re.compile(
     r"(?<![\w.])[-+]?\d+(?:[.,]\d+)*(?:\s*(?:%|ms\b|s\b|sec\b|seconds?\b|"
     r"minutes?\b|hours?\b|days?\b|months?\b|years?\b|kb\b|mb\b|gb\b))?", re.I)
 PROMPT_VERSION = "evidenceguard-1"
-VERIFIER_VERSION = "evidenceguard-rules-2"
+VERIFIER_VERSION = "evidenceguard-rules-3"
 PAST_TO_BASE = {"published": "publish", "used": "use", "deployed": "deploy",
                 "released": "release", "installed": "install", "tested": "test"}
 NEW_DETAIL = re.compile(
@@ -158,6 +161,7 @@ def match_requirement(requirement, evidence):
     target = requirement["target"]
     kind = requirement["kind"]
     if kind != "technical":
+        evidence = [e for e in evidence if not e.reference.get("ocr_line")]
         reason = "Confirm this criterion against the posting and your records."
         status, hits = "needs confirmation", []
         if kind == "graduation":
@@ -188,7 +192,7 @@ def match_requirement(requirement, evidence):
     pattern = r"(?<![\w+#.-])" + re.escape(target) + r"(?![\w+#-]|\.[\w])"
     hits, positive, negative = [], [], []
     demonstration = False
-    for item in evidence:
+    for index_in_profile, item in enumerate(evidence):
         if not target or item.category == "contact":
             continue
         sentences = re.split(r"(?<=[.!?;])\s+", item.quote)
@@ -203,7 +207,20 @@ def match_requirement(requirement, evidence):
         affirmative = [clause for clause in clauses if not NEGATION.search(clause)]
         if affirmative and item.category not in {"learning", "none", "unsure"}:
             positive.append(item)
-            if item.category in ACTION_CATEGORIES:
+            if item.category in ACTION_CATEGORIES and not item.reference.get("ocr_line"):
+                # Require adjacent source lines in the same section, with an explicit link.
+                if index_in_profile and semantic_text(item.quote) == target and item.id.startswith("E"):
+                    previous = evidence[index_in_profile-1]
+                    if (previous.id == f"E{int(item.id[1:])-1}" and previous.category == item.category
+                            and previous.section == item.section and not previous.reference.get("ocr_line")
+                            and previous.reference.get("page") == item.reference.get("page")
+                            and previous.reference.get("column") == item.reference.get("column")
+                            and "block" not in item.reference and "paragraph" not in item.reference
+                            and DEMONSTRATION.search(previous.quote) and not NEGATION.search(previous.quote)
+                            and re.search(r"\busing\s*$", previous.quote, re.I)
+                            and not re.search(r"[.!?;]", previous.quote)):
+                        hits.insert(-1, previous)
+                        demonstration = True
                 demonstration |= item.confirmed or any(DEMONSTRATION.search(clause) for clause in affirmative)
                 if item.category not in {"employment", "internship"}:
                     demonstration |= any(
@@ -212,8 +229,12 @@ def match_requirement(requirement, evidence):
                         and not NEGATION.search(sentences[index - 1])
                         for index, clause in matching
                     )
-    if positive and negative:
+    if hits and all(item.reference.get("ocr_line") for item in hits):
+        status, reason = "needs confirmation", "Check the recognized text against the scanned document."
+    elif positive and negative:
         status, reason = "conflicting evidence", "Both positive and negative evidence mention this skill."
+    elif positive and all(item.reference.get("ocr_line") for item in positive):
+        status, reason = "needs confirmation", "Check the recognized text against the scanned document."
     elif positive:
         status = "documented" if demonstration else "mentioned"
         reason = "The skill appears in the cited evidence. Its source category limits what it establishes."
@@ -224,7 +245,7 @@ def match_requirement(requirement, evidence):
     else:
         status, reason = "missing evidence", "The supplied material does not establish this requirement."
     question = f"Where have you used {target}, and what did you do?" if status in {
-        "missing evidence", "conflicting evidence", "mentioned"} else None
+        "missing evidence", "conflicting evidence", "mentioned", "needs confirmation"} else None
     return dict(**requirement, status=status, reason=reason,
                 evidence=[asdict(item) for item in hits], question=question)
 
@@ -274,8 +295,20 @@ def gemini_json(system, data, schema, *, model=None):
         f"https://generativelanguage.googleapis.com/v1beta/models/{quote(model, safe='')}:generateContent",
         json.dumps(body).encode(), {"Content-Type": "application/json", "x-goog-api-key": key},
     )
-    with urlopen(request, timeout=15) as response:
-        payload = json.loads(response.read(500_000))
+    # Default to one request. Opt-in retries are deliberately capped to protect quota.
+    attempts = {"1": 2, "2": 3}.get(os.getenv("EVIDENCEGUARD_RETRIES"), 1)
+    for attempt in range(attempts):
+        try:
+            with urlopen(request, timeout=15) as response:
+                payload = json.loads(response.read(500_000))
+            break
+        except (HTTPError, TimeoutError, URLError) as error:
+            code = getattr(error, "code", None)
+            logging.getLogger("evidenceguard.provider").warning(
+                "Gemini attempt=%d outcome=%s", attempt+1, code or type(error).__name__)
+            if attempt+1 == attempts or code not in (502, 503, 504):
+                raise
+            time.sleep(2**attempt)
     parts = payload["candidates"][0]["content"]["parts"]
     result = json.loads("".join(part["text"] for part in parts if "text" in part
                                 and not part.get("thought")))
@@ -327,6 +360,31 @@ def validate_claims(claims, draft, source_map):
     return claims
 
 
+def extra_checks(original, proposed):
+    """Conservative single-clause rules. Never treat a new tool as supporting evidence."""
+    if re.search(r"\b(?:ignore|disregard|override)\b.{0,60}\b(?:instructions?|prompts?|rules?)\b", proposed):
+        return "INSUFFICIENT EVIDENCE", "Instruction-like text is not a supported rewrite.", "instruction"
+    training = r"^(?:learned|studied|currently learning|attended|read about|explored)\b"
+    if re.match(training, original) and re.match(r"^(?:used|built|implemented|deployed|integrated)\b", proposed):
+        return "INSUFFICIENT EVIDENCE", "Learning alone does not establish implementation.", "scope"
+    frequency = r"\b(?:daily|weekly|monthly|yearly|once per (?:day|week|month|year))$"
+    if re.search(frequency, original) and re.search(frequency, proposed):
+        if re.sub(frequency, "", original) == re.sub(frequency, "", proposed):
+            periods = {"daily":"day", "weekly":"week", "monthly":"month", "yearly":"year"}
+            a, b = original.split()[-1], proposed.split()[-1]
+            if periods.get(a,a) != periods.get(b,b):
+                return "CONTRADICTED", "The reported frequency changed.", "frequency"
+    if not NUMBER.search(original) and re.search(
+            r"\b\d+\s*(?:%|clients?\b|customers?\b|users?\b|requests?\b|records?\b|hours?\b|years?\b)", proposed):
+        return "INSUFFICIENT EVIDENCE", "The source does not quantify this scope.", "quantity"
+    method = re.fullmatch(r"(.+?) (?:using|via|with) ([a-z][\w.+#-]*)", proposed)
+    if method and original.startswith(method[1]+" ") and method[2] not in original.split():
+        return "INSUFFICIENT EVIDENCE", "The named tool is absent from the selected source.", "tool"
+    instrument = re.fullmatch(r"instrumented (the [a-z]+) with ([a-z][a-z-]+)", original)
+    if instrument and proposed == f"added {instrument[2]} instrumentation to {instrument[1]}":
+        return "SUPPORTED", "The component and instrumentation are preserved.", "wording"
+
+
 def verify(draft, evidence, source_id, allow_model=False, provider=gemini_claims):
     by_id = {item.id: item for item in evidence if item.category not in {"contact", "none", "unsure"}}
     source = by_id.get(source_id)
@@ -337,12 +395,16 @@ def verify(draft, evidence, source_id, allow_model=False, provider=gemini_claims
     claims = []
     if not source or not proposed:
         verdict, reason = "UNCERTAIN", "Select an existing source and enter a statement."
+    elif source.reference.get("ocr_line"):
+        verdict, reason, risk = "UNCERTAIN", "Check the scanned line against the document and confirm it first.", "ocr"
     elif proposed == original:
         verdict, reason, risk = "SUPPORTED", "The wording preserves the selected source.", "wording"
     elif reverses_polarity(original, proposed):
         verdict, reason, risk = "CONTRADICTED", "The draft reverses the selected source's statement.", "negation"
     elif NEGATION.search(original) or NEGATION.search(proposed):
         verdict, reason, risk = "UNCERTAIN", "A change involving negation requires contextual review.", "negation"
+    elif change := extra_checks(original, proposed):
+        verdict, reason, risk = change
     elif (NUMBER.search(original) and NUMBER.sub("<quantity>", original) == NUMBER.sub("<quantity>", proposed)
           and NUMBER.findall(original) != NUMBER.findall(proposed)):
         verdict, reason, risk = "CONTRADICTED", "The quantity or its attached unit changed in the same context.", "quantity"
