@@ -1,5 +1,12 @@
 # EvidenceGuard changelog
 
+## Context and constraint review
+
+- Added opt-in constraint ordering and role-context retrieval with a transparent score adjustment. Evaluated a trained logistic baseline alongside component comparisons.
+- Added rules v4, a paired 72-case stress test, PNG/JPEG recognition, passive wording clarification and limits on concurrent expensive requests.
+- Candidate Studio defaults to fixed ordering. Adaptive ordering remains available for experiments.
+- Added agreement-only ranking evaluation for blind packets and a bounded provider recheck. See [results and limitations](docs/CONTEXT_REVIEW.md).
+
 ## Validation and resilience
 
 - Added two 18,000-pair local comparisons with domain-separated weight selection, tie-aware metrics, blind packets and writing-style probes.

@@ -1,0 +1,34 @@
+{
+  "model": "gemini-3.8-flash",
+  "trials": [
+    {
+      "id": "H03",
+      "expected": "SUPPORTED",
+      "status": "failed",
+      "error": "TimeoutError",
+      "tokens": 0,
+      "latency_ms": 15236.631700012367,
+      "local": "UNCERTAIN",
+      "gemini": "UNCERTAIN",
+      "guarded": "UNCERTAIN"
+    },
+    {
+      "id": "H05",
+      "expected": "CONTRADICTED",
+      "status": "failed",
+      "error": "TimeoutError",
+      "tokens": 0,
+      "latency_ms": 15053.447399986908,
+      "local": "INSUFFICIENT EVIDENCE",
+      "gemini": "UNCERTAIN",
+      "guarded": "INSUFFICIENT EVIDENCE"
+    }
+  ],
+  "unattempted": [
+    "H06",
+    "H08",
+    "H19",
+    "H22",
+    "H29"
+  ]
+}

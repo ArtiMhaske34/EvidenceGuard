@@ -32,6 +32,7 @@ class Profile:
     references: dict = field(default_factory=dict)
     qualification: str = ""
     artifacts: dict = field(default_factory=dict)
+    conditions: dict = field(default_factory=dict)
 
 
 def score_findings(findings, mention=.25):
@@ -55,25 +56,104 @@ def retrieval_text(sources):
     ))
 
 
-def rank_profiles(job, profiles, method="evidence", evidence_weight=DEFAULT_EVIDENCE_WEIGHT, qualification="", alternative=""):
+def project_text(sources):
+    return retrieval_text([s for s in sources if s.category not in {"self-reported", "learning"}
+                           and not s.reference.get("ocr_line")])
+
+
+def attributed_text(sources):
+    """Keep project statements separate from training and descriptions of other people's work."""
+    parts = []
+    for source in sources:
+        if not project_text([source]):
+            continue
+        for sentence in re.split(r"(?<=[.!?;])\s+",source.quote):
+            if re.search(r"\b(?:shadowed|observed others|attended|currently learning|no project experience)\b",
+                         sentence,re.I):
+                continue
+            if re.search(r"\b(?:they|engineers|colleagues|team members|others)\s+(?:were|are|did|built|implemented)\b",
+                         sentence,re.I):
+                continue
+            parts.append(sentence)
+    return " ".join(parts)
+
+
+def contextual_document(sources):
+    project = attributed_text(sources)
+    skills = retrieval_text([s for s in sources if s.category == "self-reported"
+                             and not s.reference.get("ocr_line")])
+    return " ".join(filter(None, (project, skills)))
+
+
+def context_factor(sources):
+    # A documented contradiction should not dominate simply by repeating every tool.
+    # Leave unknown backgrounds untouched. This is a review heuristic, not a probability.
+    if not attributed_text(sources) and any(
+        re.search(r"\bno (?:project|practical|hands-on) experience[.!]?\s*$",
+                  source.quote, re.I)
+        for source in sources if source.category in {"project", "personal-project", "academic-project",
+                                                     "self-reported", "learning"} and
+        not source.reference.get("ocr_line")
+    ):
+        return .25
+    return 1.
+
+
+def contextual_query(context, skills):
+    return (context.strip() + " " + skills).strip()
+
+
+def constraint_review(role, person):
+    """Only explicit conflicts change order. Missing values stay in the review queue."""
+    conflicts, unknown = [], []
+    for key, label, compare in (
+        ("years", "Experience", lambda want, have: have >= want),
+        ("budget", "Compensation", lambda budget, minimum: minimum <= budget),
+        ("mode", "Work mode", lambda offered, blocked: offered not in blocked),
+        ("location", "Location", lambda offered, blocked: offered not in blocked),
+        ("stage", "Company stage", lambda offered, blocked: offered not in blocked),
+    ):
+        if role.get(key) is None:
+            continue
+        if person.get(key) is None:
+            unknown.append(label)
+        elif not compare(role[key], person[key]):
+            conflicts.append(label)
+    return {"conflicts": conflicts, "unknown": unknown}
+
+
+def review_score(technical, review):
+    # Stable two-tier sorting without dropping anyone or treating missing data as failure.
+    return technical - (2 if review["conflicts"] else 0)
+
+
+def rank_profiles(job, profiles, method="evidence", evidence_weight=DEFAULT_EVIDENCE_WEIGHT,
+                  qualification="", alternative="", *, context="", role=None, prioritize=False):
     if not 0 <= evidence_weight <= 1:
         raise ValueError("Evidence weight must be between zero and one.")
     if method not in {"lexical", "semantic", "hybrid", "evidence"}:
         raise ValueError("Unknown ranking method.")
     reqs = requirements(job)
-    findings, documents = [], []
+    findings, documents, projects, factors = [], [], [], []
     for candidate in profiles:
         sources = evidence_profile(candidate.resume, candidate.confirmed, candidate.references)
         matches = [match_requirement(req, sources) for req in reqs]
         findings.append(matches)
+        factors.append(context_factor(sources) if context else 1.)
         documents.append(retrieval_text(sources))
+        projects.append(contextual_document(sources) if context else '')
     query = " ".join(req["target"] for req in reqs if req["kind"] == "technical")
-    keyword, semantic = relevance(query, documents, cache=False, semantic=method != "lexical")
+    keyword, semantic = relevance(query, documents, cache=False, semantic=method != "lexical" and not context)
+    if context and method != "lexical":
+        _, semantic = relevance(contextual_query(context, query), projects, cache=False)
+        if semantic is not None:
+            semantic = [min(1., value) if text.strip() else 0. for value, text in zip(semantic, projects)]
     rows = []
     for index, candidate in enumerate(profiles):
         matches = findings[index]
         evidence = score_findings(matches)
-        dense = semantic[index] if semantic is not None else None
+        raw = semantic[index] if semantic is not None else None
+        dense = raw*factors[index] if raw is not None else None
         retrieval = keyword[index]
         if dense is not None:
             retrieval = dense if method == "semantic" else (retrieval + dense)/2
@@ -82,7 +162,9 @@ def rank_profiles(job, profiles, method="evidence", evidence_weight=DEFAULT_EVID
             score = (1-evidence_weight)*retrieval + evidence_weight*evidence
         unresolved = [m["id"] for m in matches
                       if m["priority"] == "mandatory" and m["status"] != "documented"]
-        rows.append({"id": candidate.id, "score": score, "lexical": keyword[index],
+        review = constraint_review(role or {}, candidate.conditions)
+        rows.append({"conditions": review, "id": candidate.id, "score": score, "lexical": keyword[index],
+                     "raw_semantic": raw, "context_factor": factors[index] if raw is not None else 1.,
                      "semantic": dense, "evidence": evidence, "review_required": unresolved,
                      "requirements": matches,
                      "clarify": [m["text"] for m in matches if m["kind"] == "technical"
@@ -93,7 +175,9 @@ def rank_profiles(job, profiles, method="evidence", evidence_weight=DEFAULT_EVID
     if semantic is None and method in {"semantic", "hybrid", "evidence"}:
         actual = "evidence + TF-IDF" if method == "evidence" else "TF-IDF fallback"
     return {"method": actual, "requested_method": method, "evidence_weight": evidence_weight,
-            "candidates": sorted(rows, key=lambda row: (-row["score"], row["id"]))}
+            "context_used": bool(context and semantic is not None), "prioritize": prioritize,
+            "candidates": sorted(rows, key=lambda row: (
+                -review_score(row["score"], row["conditions"]) if prioritize else -row["score"], row["id"]))}
 
 
 def artifact_links(reqs, matches, artifacts):

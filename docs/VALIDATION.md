@@ -1,5 +1,7 @@
 # EvidenceGuard validation and remaining risks
 
+This report records the earlier baseline. See [the subsequent context and constraint review](CONTEXT_REVIEW.md) for rules v4, optional conflict ordering and standalone image support.
+
 ## Ranking and weight selection
 
 [Raw catalog run](../evaluation/scale.json) · [Explicit project variant](../evaluation/scale-augmented.json) · [Runner](../evaluate_scale.py)
@@ -57,7 +59,7 @@ $env:EVIDENCEGUARD_TESSDATA = (Resolve-Path .ocr-data).Path
 python evaluate_ocr.py
 ```
 
-The English data SHA-256 used was `7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2`. Unset `EVIDENCEGUARD_TESSDATA` to run the RapidOCR comparison. The evaluation script explicitly enables OCR in its second arm. Recognition runs only on PDF pages with no extractable text and supports at most five such pages per file. Mixed pages with selectable text and an embedded scan can still lose facts. No standalone image uploads. Signed OCR references carry page and line. Editing text drops signed provenance, so review edits against the original. OCR-derived lines cannot directly authorize a rewrite.
+The English data SHA-256 used was `7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2`. Unset `EVIDENCEGUARD_TESSDATA` to run the RapidOCR comparison. The evaluation script explicitly enables OCR in its second arm. Recognition runs only on PDF pages with no extractable text and supports at most five such pages per file. Mixed pages with selectable text and an embedded scan can still lose facts. Standalone résumé images are available in the subsequent version. Signed OCR references carry page and line. Editing text drops signed provenance, so review edits against the original. OCR-derived lines cannot directly authorize a rewrite.
 
 [RapidOCR](../evaluation/scan-results.json) recovered 28/36 exact facts and [Tesseract](../evaluation/scan-tesseract.json) recovered 32/36 versus 27/36 without recognition. These are three synthetic profiles in four formats. Joined words and punctuation loss remain visible in the reports.
 

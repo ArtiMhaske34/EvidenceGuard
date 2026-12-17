@@ -43,5 +43,29 @@ def compare(packet, first, second):
                 agreed_grade_counts=dict(counts), disputed=disputes)
 
 
+def evaluate_consensus(packet, first, second):
+    from evaluate_scale import ndcg
+    from recruitment import Profile, rank_profiles
+    from statistics import mean
+    report = compare(packet, first, second)
+    disputed = set(report["disputed"])
+    scores = []
+    for job in sorted({k[0] for k in packet}):
+        keys = [key for key in packet if key[0] == job]
+        if any(key in disputed for key in keys):
+            continue
+        grades = {c:int(first[j,c]["technical_grade_0_to_3"]) for j,c in keys}
+        if not any(grades.values()):
+            continue
+        people = [Profile(c,packet[j,c]["resume"]) for j,c in keys]
+        role = packet[keys[0]]
+        result = rank_profiles(role["criteria"],people,context=role["description"])
+        ranked = result["candidates"]
+        scores.append(dict(job=job,method=result["method"],ndcg=ndcg(list(range(len(keys))),
+            [grades[r["id"]] for r in ranked],[r["score"] for r in ranked])))
+    return dict(report,scored_jobs=len(scores),results=scores,
+                mean_ndcg_at_5=mean(r["ndcg"] for r in scores) if scores else None)
+
+
 if __name__ == "__main__":
-    print(json.dumps(compare(*(rows(arg) for arg in sys.argv[1:])),indent=2))
+    print(json.dumps(evaluate_consensus(*(rows(arg) for arg in sys.argv[1:])),indent=2))

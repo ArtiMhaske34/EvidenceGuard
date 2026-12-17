@@ -3,7 +3,7 @@ import base64
 import hashlib
 import time
 from collections import Counter
-from threading import Lock
+from threading import Lock, BoundedSemaphore
 import hmac
 import json
 import os
@@ -61,9 +61,26 @@ class OpportunityRequest(CandidateEvidence):
     location: Literal["Pune", "Mumbai", "Bengaluru"] | None = None
     skipped: list[Literal["mode", "stage", "location"]] = Field(default_factory=list, max_length=3)
     expanded: bool = False
+    strategy: Literal["adaptive","fixed"] = "adaptive"
+
+
+class Conditions(Model):
+    years: float | None = Field(default=None, ge=0, le=100, allow_inf_nan=False)
+    budget: float | None = Field(default=None, ge=0, le=1e12, allow_inf_nan=False)
+
+
+class RoleConditions(Conditions):
+    mode: str = Field(default="", max_length=60)
+    location: str = Field(default="", max_length=60)
+    stage: str = Field(default="", max_length=60)
+
+
+class PersonConditions(Conditions):
+    exclusions: str = Field(default="", max_length=500)
 
 
 class RecruiterCandidate(CandidateEvidence):
+    conditions: PersonConditions = Field(default_factory=PersonConditions)
     qualification: str = Field(default="", max_length=100)
     artifact: str = Field(default="", max_length=12000)
     samples: list[str] = Field(default_factory=list, max_length=3)
@@ -71,6 +88,9 @@ class RecruiterCandidate(CandidateEvidence):
 
 
 class RecruiterRequest(Model):
+    context: str = Field(default="", max_length=2000)
+    role: RoleConditions = Field(default_factory=RoleConditions)
+    prioritize: bool = False
     qualification: str = Field(default="", max_length=100)
     alternative: str = Field(default="", max_length=100)
     job: str = Field(min_length=1, max_length=12_000, pattern=r"\S")
@@ -98,6 +118,7 @@ class Feedback(Model):
 
 METRICS = Counter()
 METRICS_LOCK = Lock()
+HEAVY_REQUESTS = BoundedSemaphore(4)
 
 
 def access_denied(request):
@@ -145,7 +166,16 @@ async def local_requests(request: Request, call_next):
     if len(length) > 12 or not length.isdecimal() or int(length) > MAX_FILE + 65536:
         return JSONResponse({"detail": "Request is too large."}, status_code=413)
     started = time.perf_counter()
-    response = await call_next(request)
+    heavy = request.url.path.rstrip("/") in {"/api/extract", "/api/verify", "/api/recruiter/rank", "/api/opportunities"}
+    if heavy and not HEAVY_REQUESTS.acquire(blocking=False):
+        with METRICS_LOCK:
+            METRICS["busy"] += 1
+        return JSONResponse({"detail": "Server busy. Try again shortly."},429,headers={"Retry-After":"2"})
+    try:
+        response = await call_next(request)
+    finally:
+        if heavy:
+            HEAVY_REQUESTS.release()
     with METRICS_LOCK:
         METRICS["requests"] += 1
         METRICS[f"http_{response.status_code}"] += 1
@@ -192,7 +222,7 @@ def recruitment_report(report: Literal["catalog", "onnx", "workflow"]):
 
 
 @app.get("/api/lab/validation/{name}")
-def validation_report(name: Literal["scale", "scale-augmented", "scan-results", "scan-tesseract",
+def validation_report(name: Literal["context-ranking", "verifier-stress-4", "image-ocr", "scale", "scale-augmented", "scan-results", "scan-tesseract",
                                     "reliability-v3", "preference-stress", "load-local"]):
     return FileResponse(ROOT / "evaluation" / (name + ".json"), media_type="application/json")
 
@@ -235,11 +265,18 @@ def recruiter_rank(inputs: RecruiterRequest):
             if len(sample) > 12000:
                 raise HTTPException(422, "Each code example is limited to 12,000 characters.")
             artifacts[f"attachment-{i}.py"] = sample
+        exclusions = [part.strip().casefold() for part in candidate.conditions.exclusions.split(",") if part.strip()]
+        conditions = candidate.conditions.model_dump(exclude={"exclusions"})
+        conditions.update(dict.fromkeys(("mode","location","stage"), exclusions or None))
         profiles.append(Profile(candidate.id, candidate.resume, tuple(confirmed), references,
-                                candidate.qualification, artifacts))
+                                candidate.qualification, artifacts, conditions))
     try:
         return rank_profiles(inputs.job, profiles, inputs.method, inputs.evidence_weight,
-                             inputs.qualification, inputs.alternative)
+                             inputs.qualification, inputs.alternative,
+                             context=inputs.context.strip(), prioritize=inputs.prioritize,
+                             role={k: v.strip().casefold() if isinstance(v,str) else v
+                                   for k,v in inputs.role.model_dump().items()
+                                   if not isinstance(v,str) or v.strip()})
     except RecursionError as error:
         raise HTTPException(422, "Simplify deeply nested Python examples.") from error
 
@@ -298,7 +335,7 @@ def candidate_opportunities(inputs: OpportunityRequest):
     confirmed, references = evidence_args(inputs)
     return synthetic_opportunities(Profile("candidate", inputs.resume, tuple(confirmed), references),
                                    inputs.model_dump(include={"mode", "stage", "location"}),
-                                   inputs.skipped, inputs.expanded)
+                                   inputs.skipped, inputs.expanded, strategy=inputs.strategy)
 
 
 @app.post("/api/verify")

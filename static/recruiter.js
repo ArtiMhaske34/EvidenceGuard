@@ -32,10 +32,10 @@ function addProfile(profile = {}) {
   invalidateComparison();
   const card = node("fieldset", "", inputs);
   const legend = node("legend", profile.id || "Candidate " + (++profileNumber), card);
-  const fileLabel = node("label", "Upload PDF or DOCX", card);
+  const fileLabel = node("label", "Upload PDF, DOCX or an image with local OCR", card);
   const file = node("input", "", fileLabel);
   file.type = "file";
-  file.accept = ".pdf,.docx";
+  file.accept = ".pdf,.docx,.jpg,.jpeg,.png";
   const textLabel = node("label", "Résumé text", card);
   const text = node("textarea", "", textLabel);
   text.value = profile.resume || "";
@@ -43,7 +43,17 @@ function addProfile(profile = {}) {
   text.rows = 4;
   text.maxLength = 32000;
   const extra = node("details", "", card);
-  node("summary", "Qualification and EvidenceGraph", extra);
+  node("summary", "Conditions, clarification and EvidenceGraph", extra);
+  const years = node("input", "", node("label", "Reported professional years", extra));
+  const budget = node("input", "", node("label", "Candidate minimum pay", extra));
+  for (const field of [years,budget]) {
+    field.type = "number";
+    field.min = 0;
+    field.step = "any";
+  }
+  years.max = 100;
+  const exclusions = node("input", "", node("label", "Explicitly excluded modes, cities or company stages (comma-separated)", extra));
+  exclusions.maxLength = 500;
   const degree = node("input", "", node("label", "Reported qualification", extra));
   degree.maxLength = 100;
   degree.value = profile.qualification || "";
@@ -73,7 +83,8 @@ function addProfile(profile = {}) {
       throw Error("Choose up to three .py files of at most 12 KB each.");
     }
     const confirmed = category.selectedIndex ? [{category: category.value, example: example.value}] : [];
-    return {samples: await Promise.all(selected.map(f => f.text())), confirmed, id: legend.textContent, resume: text.value, qualification: degree.value, artifact: code.value, extraction_token: card.token || ""};
+    const conditions = {years: years.valueAsNumber, budget: budget.valueAsNumber, exclusions: exclusions.value};
+    return {conditions, samples: await Promise.all(selected.map(f => f.text())), confirmed, id: legend.textContent, resume: text.value, qualification: degree.value, artifact: code.value, extraction_token: card.token || ""};
   };
   text.addEventListener("input", () => {
     card.token = "";
@@ -90,6 +101,7 @@ function addProfile(profile = {}) {
       const extracted = await json("/api/extract", {method: "POST", body});
       invalidateComparison();
       category.selectedIndex = 0;
+      years.value = budget.value = exclusions.value = "";
       example.value = code.value = degree.value = files.value = "";
       text.value = extracted.text;
       card.token = extracted.token;
@@ -109,6 +121,7 @@ select("add-profile").onclick = () => addProfile();
 select("load-demo").onclick = async () => {
   try {
     const data = await json("/api/recruiter/demo");
+    select("recruiter-form").reset();
     select("qualification").value = data.qualification;
     select("alternative").value = data.alternative;
     select("equivalence").open = true;
@@ -126,9 +139,11 @@ function render(report) {
   results.replaceChildren();
   const title = node("h2", "Candidate comparison", results);
   statusLine.textContent = "Ranking method · " + report.method;
+  if (report.context_used) statusLine.textContent += " · role description and project statements";
+  if (report.prioritize) statusLine.textContent += " · explicit conflicts last";
   title.tabIndex = -1;
   const preview = node("details", "", results);
-  node("summary", "Compare method order on these profiles", preview);
+  node("summary", "Compare technical order before constraint review", preview);
   const order = score => report.candidates.slice()
     .sort((a, b) => score(b) - score(a) || (a.id < b.id ? -1 : 1))
     .map(row => row.id).join(" → ");
@@ -149,10 +164,17 @@ function render(report) {
     card.className = "panel";
     node("h3", `${index + 1}. ${candidate.id}`, card);
     node("p", `Rank score ${candidate.score.toFixed(3)} · TF-IDF ${candidate.lexical.toFixed(3)} · Evidence ${candidate.evidence?.toFixed(3) ?? "unavailable"}`, card);
-    if (candidate.semantic !== null) node("p", "Embedding similarity " + candidate.semantic.toFixed(3), card);
+    if (candidate.semantic !== null) node("p", "Semantic component " + candidate.semantic.toFixed(3), card);
     node("p", candidate.review_required.length
       ? `${candidate.review_required.length} required criteria to review`
       : "Review cited material before making a decision.", card);
+    const {conflicts, unknown} = candidate.conditions;
+    if (conflicts.length) node("p", "Reported conflict · " + conflicts.join(", "), card);
+    if (unknown.length) node("p", "Condition to confirm · " + unknown.join(", "), card);
+    if (candidate.context_factor < 1) {
+      node("p", "Raw similarity " + candidate.raw_semantic.toFixed(3) +
+        " × 0.25 because the profile explicitly reports no practical use. Confirm the scope with the candidate.", card);
+    }
     if (candidate.clarify.length) {
       node("p", "Clarify before deciding · " + candidate.clarify.join(", ") +
         ". Missing documentation does not establish a lack of skill. Add the candidate’s own account above and compare again.", card);
@@ -177,6 +199,7 @@ function render(report) {
       const detail = node("details", "", card);
       node("summary", `${requirement.text} · ${requirement.priority} · ${requirement.status}`, detail);
       node("p", requirement.reason, detail);
+      if (requirement.question) node("p", requirement.question, detail);
       for (const item of requirement.evidence) {
         const ref = Object.entries(item.reference).map(([key,value]) => key + " " + value).join(", ");
         node("blockquote", item.quote, detail);
@@ -196,6 +219,9 @@ select("recruiter-form").addEventListener("submit", async (event) => {
     const report = await json("/api/recruiter/rank", {
       method: "POST", headers: {"Content-Type": "application/json"},
       body: JSON.stringify({job: select("role").value, method: select("method").value,
+        context: select("context").value, prioritize: select("prioritize").checked,
+        role: {years: select("years").valueAsNumber, budget: select("budget").valueAsNumber,
+               mode: select("work-mode").value, location: select("city").value, stage: select("company-stage").value},
         qualification: select("qualification").value, alternative: select("alternative").value,
         evidence_weight: Number(select("weight").value),
         candidates: await Promise.all(Array.from(inputs.children, card => card.profile()))})

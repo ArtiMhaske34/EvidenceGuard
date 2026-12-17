@@ -1,0 +1,57 @@
+{
+  "engine": "Tesseract",
+  "expected": [
+    "Projects",
+    "Built a Python service.",
+    "Tested a SQL pipeline.",
+    "Processed 120 files."
+  ],
+  "checks": 16,
+  "exact": 15,
+  "cases": [
+    {
+      "variant": "clean",
+      "format": "PNG",
+      "recovered": [
+        "Projects",
+        "Built a Python service.",
+        "Tested a SQL pipeline.",
+        "Processed 120 files."
+      ],
+      "exact": 4
+    },
+    {
+      "variant": "compressed",
+      "format": "JPEG",
+      "recovered": [
+        "Projects",
+        "Built a Python service.",
+        "Tested a SQL pipeline.",
+        "Processed 120 files."
+      ],
+      "exact": 4
+    },
+    {
+      "variant": "small",
+      "format": "PNG",
+      "recovered": [
+        "Projects",
+        "Built a Python service.",
+        "Tested a SQL pipeline,",
+        "Processed 120 files."
+      ],
+      "exact": 3
+    },
+    {
+      "variant": "tilt",
+      "format": "PNG",
+      "recovered": [
+        "Projects",
+        "Built a Python service.",
+        "Tested a SQL pipeline.",
+        "processed 120 files."
+      ],
+      "exact": 4
+    }
+  ]
+}
