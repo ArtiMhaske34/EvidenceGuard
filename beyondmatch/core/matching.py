@@ -86,7 +86,7 @@ def local_model():
         return None
     try:
         if os.environ.get("BEYONDMATCH_BACKEND") == "onnx":
-            from core.onnx_encoder import OnnxMiniLM
+            from .onnx_encoder import OnnxMiniLM
             return OnnxMiniLM(model_path)
         from sentence_transformers import SentenceTransformer
         return SentenceTransformer(model_path, local_files_only=True, trust_remote_code=False)

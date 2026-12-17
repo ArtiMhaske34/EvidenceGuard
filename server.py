@@ -16,6 +16,7 @@ from pydantic import BaseModel, ConfigDict, Field
 
 from documents import MAX_FILE, MAX_TEXT, extract
 from evidenceguard import analyze, evidence_profile, verify
+from recruitment import DEFAULT_EVIDENCE_WEIGHT, DEMO, DEMO_JOB, Profile, rank_profiles, synthetic_opportunities
 
 
 ROOT = Path(__file__).parent
@@ -34,17 +35,43 @@ class Confirmation(Model):
     example: str = Field(min_length=1, max_length=600, pattern=r"\S")
 
 
-class Inputs(Model):
+class CandidateEvidence(Model):
     resume: str = Field(min_length=1, max_length=MAX_TEXT, pattern=r"\S")
-    job: str = Field(min_length=1, max_length=12_000, pattern=r"\S")
     confirmed: list[Confirmation] = Field(default_factory=list, max_length=12)
     extraction_token: str = Field(default="", max_length=200_000)
+
+
+class Inputs(CandidateEvidence):
+    job: str = Field(min_length=1, max_length=12_000, pattern=r"\S")
 
 
 class Review(Inputs):
     draft: str = Field(min_length=1, max_length=1000, pattern=r"\S")
     source_id: str = Field(pattern=r"^[EC]\d{1,5}$")
     allow_model: bool = False
+
+
+class OpportunityRequest(CandidateEvidence):
+    mode: Literal["Remote", "Hybrid", "On-site"] | None = None
+    stage: Literal["Startup", "Scale-up", "Enterprise"] | None = None
+    location: Literal["Pune", "Mumbai", "Bengaluru"] | None = None
+    skipped: list[Literal["mode", "stage", "location"]] = Field(default_factory=list, max_length=3)
+    expanded: bool = False
+
+
+class RecruiterCandidate(CandidateEvidence):
+    qualification: str = Field(default="", max_length=100)
+    artifact: str = Field(default="", max_length=12000)
+    id: str = Field(min_length=1, max_length=40, pattern=r"\S")
+
+
+class RecruiterRequest(Model):
+    qualification: str = Field(default="", max_length=100)
+    alternative: str = Field(default="", max_length=100)
+    job: str = Field(min_length=1, max_length=12_000, pattern=r"\S")
+    candidates: list[RecruiterCandidate] = Field(min_length=1, max_length=12)
+    method: Literal["lexical", "semantic", "hybrid", "evidence"] = "evidence"
+    evidence_weight: float = Field(default=DEFAULT_EVIDENCE_WEIGHT, ge=0, le=1)
 
 
 class Approval(Model):
@@ -104,6 +131,19 @@ def home():
     return FileResponse(ROOT / "static" / "index.html")
 
 
+@app.get("/overview")
+def overview():
+    return FileResponse(ROOT / "static/overview.html")
+
+
+@app.get("/api/lab/recruitment/{report}")
+def recruitment_report(report: Literal["catalog", "onnx", "workflow"]):
+    paths = {"catalog": "beyondmatch/data/expanded/experiment.json",
+             "onnx": "evaluation/unified-ranking-onnx.json",
+             "workflow": "evaluation/workflow.json"}
+    return FileResponse(ROOT / paths[report], media_type="application/json")
+
+
 @app.get("/developer")
 def developer():
     return FileResponse(ROOT / "static" / "developer.html")
@@ -112,6 +152,44 @@ def developer():
 @app.get("/lab")
 def engineering_lab():
     return FileResponse(ROOT / "static" / "lab.html")
+
+
+@app.get("/recruiter")
+def recruiter_studio():
+    return FileResponse(ROOT / "static" / "recruiter.html")
+
+
+@app.get("/api/recruiter/demo")
+def recruiter_demo():
+    candidates = [dict(row) for row in DEMO]
+    candidates[0].update(qualification="Computer Science", artifact="from fastapi import FastAPI")
+    candidates[1].update(qualification="Information Technology", artifact=(
+        'from fastapi import FastAPI\napp = FastAPI()\n@app.get("/")\ndef index():\n    return {"ok": True}'
+    ))
+    return {"job": DEMO_JOB + "\nFastAPI", "candidates": candidates,
+            "qualification": "Computer Science", "alternative": "Information Technology"}
+
+
+@app.post("/api/recruiter/rank")
+def recruiter_rank(inputs: RecruiterRequest):
+    if len({candidate.id for candidate in inputs.candidates}) != len(inputs.candidates):
+        raise HTTPException(422, "Candidate labels must be unique.")
+    profiles = []
+    for candidate in inputs.candidates:
+        confirmed, references = evidence_args(candidate)
+        artifacts = {"sample.py": candidate.artifact} if candidate.artifact.strip() else {}
+        profiles.append(Profile(candidate.id, candidate.resume, tuple(confirmed), references,
+                                candidate.qualification, artifacts))
+    try:
+        return rank_profiles(inputs.job, profiles, inputs.method, inputs.evidence_weight,
+                             inputs.qualification, inputs.alternative)
+    except RecursionError as error:
+        raise HTTPException(422, "Simplify deeply nested Python examples.") from error
+
+
+@app.get("/api/recruiter/experiment")
+def recruiter_experiment():
+    return FileResponse(ROOT / "evaluation" / "unified-ranking.json", media_type="application/json")
 
 
 @app.get("/api/lab/results")
@@ -156,6 +234,14 @@ def extract_resume(file: UploadFile = File(), kind: Literal["resume", "job"] = "
 @app.post("/api/analyze")
 def analyze_resume(inputs: Inputs):
     return analyze(inputs.resume, inputs.job, *evidence_args(inputs))
+
+
+@app.post("/api/opportunities")
+def candidate_opportunities(inputs: OpportunityRequest):
+    confirmed, references = evidence_args(inputs)
+    return synthetic_opportunities(Profile("candidate", inputs.resume, tuple(confirmed), references),
+                                   inputs.model_dump(include={"mode", "stage", "location"}),
+                                   inputs.skipped, inputs.expanded)
 
 
 @app.post("/api/verify")

@@ -1,0 +1,286 @@
+{
+  "dataset": "controlled synthetic examples with author-assigned grades",
+  "note": "Case grades encode documented technical relevance. They are provisional and do not predict hiring outcomes.",
+  "methods": {
+    "lexical": {
+      "cases": [
+        {
+          "case": "cloud",
+          "effective_method": "lexical",
+          "order": [
+            "A",
+            "C",
+            "B"
+          ],
+          "grades": {
+            "A": 1,
+            "B": 3,
+            "C": 0
+          },
+          "ndcg_at_3": 0.5897053367440438,
+          "top1_documented": false
+        },
+        {
+          "case": "observability",
+          "effective_method": "lexical",
+          "order": [
+            "A",
+            "C",
+            "B"
+          ],
+          "grades": {
+            "A": 1,
+            "B": 3,
+            "C": 0
+          },
+          "ndcg_at_3": 0.5897053367440438,
+          "top1_documented": false
+        },
+        {
+          "case": "required-vs-preferred",
+          "effective_method": "lexical",
+          "order": [
+            "C",
+            "A",
+            "B"
+          ],
+          "grades": {
+            "A": 1,
+            "B": 3,
+            "C": 0
+          },
+          "ndcg_at_3": 0.5413402936435214,
+          "top1_documented": false
+        },
+        {
+          "case": "contradiction",
+          "effective_method": "lexical",
+          "order": [
+            "A",
+            "C",
+            "B"
+          ],
+          "grades": {
+            "A": 0,
+            "B": 3,
+            "C": 0
+          },
+          "ndcg_at_3": 0.5,
+          "top1_documented": false
+        }
+      ],
+      "mean_ndcg_at_3": 0.5551877417829023,
+      "documented_top1": 0
+    },
+    "semantic": {
+      "cases": [
+        {
+          "case": "cloud",
+          "effective_method": "TF-IDF fallback",
+          "order": [
+            "A",
+            "C",
+            "B"
+          ],
+          "grades": {
+            "A": 1,
+            "B": 3,
+            "C": 0
+          },
+          "ndcg_at_3": 0.5897053367440438,
+          "top1_documented": false
+        },
+        {
+          "case": "observability",
+          "effective_method": "TF-IDF fallback",
+          "order": [
+            "A",
+            "C",
+            "B"
+          ],
+          "grades": {
+            "A": 1,
+            "B": 3,
+            "C": 0
+          },
+          "ndcg_at_3": 0.5897053367440438,
+          "top1_documented": false
+        },
+        {
+          "case": "required-vs-preferred",
+          "effective_method": "TF-IDF fallback",
+          "order": [
+            "C",
+            "A",
+            "B"
+          ],
+          "grades": {
+            "A": 1,
+            "B": 3,
+            "C": 0
+          },
+          "ndcg_at_3": 0.5413402936435214,
+          "top1_documented": false
+        },
+        {
+          "case": "contradiction",
+          "effective_method": "TF-IDF fallback",
+          "order": [
+            "A",
+            "C",
+            "B"
+          ],
+          "grades": {
+            "A": 0,
+            "B": 3,
+            "C": 0
+          },
+          "ndcg_at_3": 0.5,
+          "top1_documented": false
+        }
+      ],
+      "mean_ndcg_at_3": 0.5551877417829023,
+      "documented_top1": 0
+    },
+    "hybrid": {
+      "cases": [
+        {
+          "case": "cloud",
+          "effective_method": "TF-IDF fallback",
+          "order": [
+            "A",
+            "C",
+            "B"
+          ],
+          "grades": {
+            "A": 1,
+            "B": 3,
+            "C": 0
+          },
+          "ndcg_at_3": 0.5897053367440438,
+          "top1_documented": false
+        },
+        {
+          "case": "observability",
+          "effective_method": "TF-IDF fallback",
+          "order": [
+            "A",
+            "C",
+            "B"
+          ],
+          "grades": {
+            "A": 1,
+            "B": 3,
+            "C": 0
+          },
+          "ndcg_at_3": 0.5897053367440438,
+          "top1_documented": false
+        },
+        {
+          "case": "required-vs-preferred",
+          "effective_method": "TF-IDF fallback",
+          "order": [
+            "C",
+            "A",
+            "B"
+          ],
+          "grades": {
+            "A": 1,
+            "B": 3,
+            "C": 0
+          },
+          "ndcg_at_3": 0.5413402936435214,
+          "top1_documented": false
+        },
+        {
+          "case": "contradiction",
+          "effective_method": "TF-IDF fallback",
+          "order": [
+            "A",
+            "C",
+            "B"
+          ],
+          "grades": {
+            "A": 0,
+            "B": 3,
+            "C": 0
+          },
+          "ndcg_at_3": 0.5,
+          "top1_documented": false
+        }
+      ],
+      "mean_ndcg_at_3": 0.5551877417829023,
+      "documented_top1": 0
+    },
+    "evidence": {
+      "cases": [
+        {
+          "case": "cloud",
+          "effective_method": "evidence + TF-IDF",
+          "order": [
+            "B",
+            "A",
+            "C"
+          ],
+          "grades": {
+            "A": 1,
+            "B": 3,
+            "C": 0
+          },
+          "ndcg_at_3": 1.0,
+          "top1_documented": true
+        },
+        {
+          "case": "observability",
+          "effective_method": "evidence + TF-IDF",
+          "order": [
+            "B",
+            "A",
+            "C"
+          ],
+          "grades": {
+            "A": 1,
+            "B": 3,
+            "C": 0
+          },
+          "ndcg_at_3": 1.0,
+          "top1_documented": true
+        },
+        {
+          "case": "required-vs-preferred",
+          "effective_method": "evidence + TF-IDF",
+          "order": [
+            "B",
+            "A",
+            "C"
+          ],
+          "grades": {
+            "A": 1,
+            "B": 3,
+            "C": 0
+          },
+          "ndcg_at_3": 1.0,
+          "top1_documented": true
+        },
+        {
+          "case": "contradiction",
+          "effective_method": "evidence + TF-IDF",
+          "order": [
+            "B",
+            "A",
+            "C"
+          ],
+          "grades": {
+            "A": 0,
+            "B": 3,
+            "C": 0
+          },
+          "ndcg_at_3": 1.0,
+          "top1_documented": true
+        }
+      ],
+      "mean_ndcg_at_3": 1.0,
+      "documented_top1": 4
+    }
+  }
+}

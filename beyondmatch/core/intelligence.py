@@ -4,8 +4,8 @@ from pathlib import Path
 import json
 import re
 
-from core.matching import eligibility, preferences, relevance
-from core.evidence_checks import python_signals, symbol_matches
+from .matching import eligibility, preferences, relevance
+from .evidence_checks import python_signals, symbol_matches
 
 FIELDS = ("mode", "location", "stage")
 SUFFIXES = {".txt", ".md", ".py", ".rst", ".ipynb"}
@@ -71,7 +71,7 @@ def read_artifact(name, raw):
     return content
 
 
-def evidence_graph(claims, artifacts, self_reported=()):
+def evidence_graph(claims, artifacts, self_reported=(), *, semantic=True):
     chunks = []
     for source, text in artifacts.items():
         imports, references, implementations = python_signals(text) if source.lower().endswith(".py") else (set(), {}, {})
@@ -84,7 +84,7 @@ def evidence_graph(claims, artifacts, self_reported=()):
     rows = []
     reported = {skill.casefold() for skill in self_reported}
     for claim in claims:
-        kw, sem = relevance(claim, [item[2] for item in chunks], cache=False)
+        kw, sem = relevance(claim, [item[2] for item in chunks], cache=False, semantic=semantic)
         mention = re.compile(r"(?<!\w)" + re.escape(claim) + r"(?!\w)", re.I)
         hits = []
         for i,(source,line,snippet,kind,reference,symbols) in enumerate(chunks):

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>EvidenceGuard · Recruiter Studio</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/recruiter.js" defer></script>
+</head>
+<body>
+  <header><a class="brand" href="/">evidenceguard<span>.</span></a><nav aria-label="Primary"><a href="/overview">Overview</a><a href="/">Candidate Studio</a><a aria-current="page" class="current-page" href="/recruiter">Recruiter Studio</a><a href="/lab">Engineering Lab</a></nav></header>
+  <main>
+    <div class="intro"><div><h1>Recruiter Studio</h1><p>Compare résumé evidence against the role and open the exact source behind each assessment.</p></div></div>
+    <form class="panel" id="recruiter-form">
+      <button type="button" class="secondary" id="load-demo">Load synthetic example</button>
+      <p>Use synthetic or explicitly consented résumés. The comparison runs locally and requires human review.</p>
+      <label for="role">Job requirements</label>
+      <textarea id="role" rows="5" required maxlength="12000" placeholder="Required:&#10;AWS&#10;Preferred:&#10;Python"></textarea>
+      <details id="equivalence">
+        <summary>Compare equivalent qualifications</summary>
+        <p>Enter a separate scenario for human review. Exact matches ignore case. This leaves résumé scores and review flags intact.</p>
+        <div class="columns">
+          <label>Required qualification<input id="qualification" maxlength="100" placeholder="Computer Science"></label>
+          <label>Accepted alternative<input id="alternative" maxlength="100" placeholder="Information Technology"></label>
+        </div>
+      </details>
+      <div id="candidate-inputs"></div>
+      <button type="button" class="secondary" id="add-profile">Add candidate</button>
+      <div class="columns">
+        <div><label for="method">Ranking method</label><select id="method"><option value="evidence">Evidence-aware</option><option value="lexical">TF-IDF</option><option value="semantic">Local embeddings</option><option value="hybrid">Hybrid</option></select></div>
+        <div><label for="weight">Evidence weight (0–1)</label><input id="weight" type="number" min="0" max="1" step=".05" value=".65" required></div>
+      </div>
+      <button type="submit" id="compare">Compare candidates</button>
+    </form>
+    <p id="rank-status" role="status"></p>
+    <section id="results" aria-label="Ranked candidates"></section>
+    <p><a href="/api/recruiter/experiment">Download the integrated ranking experiment</a></p>
+  </main>
+</body>
+</html>

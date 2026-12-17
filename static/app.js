@@ -66,6 +66,8 @@ function invalidate() {
   analysis = undefined;
   el("results").hidden = true;
   el("status").textContent = "";
+  resetOpportunities();
+  el("opportunity-status").textContent = "";
   setStage("upload", false);
   invalidateReview();
 }
@@ -73,6 +75,88 @@ function invalidate() {
 function inputs() {
   return {resume: el("resume").value, job: el("job").value, confirmed, extraction_token: extractionToken};
 }
+
+const preferenceFields = ["mode", "location", "stage"];
+const skipped = new Set();
+let opportunityVersion = 0;
+
+function resetOpportunities() {
+  opportunityVersion++;
+  skipped.clear();
+  el("next-preference").replaceChildren();
+  el("opportunity-results").replaceChildren();
+  el("opportunity-status").textContent = "";
+}
+
+for (const id of ["catalog", ...preferenceFields]) el(id).onchange = resetOpportunities;
+el("find-opportunities").addEventListener("click", async (event) => {
+  const button = event.currentTarget;
+  const status = el("opportunity-status");
+  const target = el("opportunity-results");
+  const { resume, confirmed, extraction_token } = inputs();
+  target.replaceChildren();
+  if (!resume.trim()) {
+    status.textContent = "Upload or paste a résumé first.";
+    return;
+  }
+  button.disabled = true;
+  const current = generation;
+  status.textContent = "Comparing synthetic roles…";
+  try {
+    const version = ++opportunityVersion;
+    const prefs = Object.fromEntries(preferenceFields.map(id => [id, el(id).value || null]));
+    const next = el("next-preference");
+    next.replaceChildren();
+    const report = await api("/api/opportunities", { resume, confirmed, extraction_token,
+      ...prefs, expanded: el("catalog").value === "expanded", skipped: [...skipped] });
+    if (generation !== current || version !== opportunityVersion) return;
+    const {field, options} = report.question;
+    if (field) {
+      add(next, "p", "Which " + ({mode:"work mode", location:"location", stage:"company stage"})[field] +
+        " do you prefer? This could change your top three.");
+      for (const value of [...options, "Skip"]) {
+        const choice = add(next, "button", value);
+        choice.className = "secondary";
+        choice.type = "button";
+        choice.onclick = () => {
+          if (value === "Skip") skipped.add(field);
+          else el(field).value = value;
+          button.click();
+        };
+      }
+    } else {
+      add(next, "p", "No further questions suggested. You can still edit preferences above.");
+    }
+    for (const opportunity of report.opportunities) {
+      const detail = document.createElement("details");
+      const summary = document.createElement("summary");
+      summary.textContent = opportunity.title + " · synthetic";
+      detail.append(summary);
+      add(detail, "p", [opportunity.mode, opportunity.location, opportunity.stage].join(" · "));
+      if (opportunity.description) add(detail, "p", opportunity.description);
+      add(detail, "p", "Score " + opportunity.score.toFixed(3) + " · Evidence " +
+        (opportunity.evidence ?? 0).toFixed(3) + " · Preference " + opportunity.preference.toFixed(3) +
+        " · Required items to review " + opportunity.review_required.length);
+      for (const match of opportunity.requirements) {
+        const line = document.createElement("p");
+        line.textContent = match.text + " · " + match.status;
+        detail.append(line);
+        for (const source of match.evidence) {
+          const quote = document.createElement("blockquote");
+          const reference = Object.entries(source.reference).map(([key, value]) => key + " " + value).join(", ");
+          quote.textContent = source.quote + " · " + source.category + " · " + reference;
+          detail.append(quote);
+        }
+      }
+      target.append(detail);
+    }
+    status.textContent = "Synthetic roles ranked with 75% evidence and 25% preference fit. Unknown preferences start at 0.5.";
+  } catch (error) {
+    if (generation === current) status.textContent = error.message;
+  } finally {
+    button.disabled = false;
+  }
+});
 
 for (const id of ["draft", "model"]) el(id).addEventListener("input", invalidateReview);
 
@@ -169,6 +253,7 @@ el("sample").onclick = () => {
 
 el("clear").onclick = () => {
   el("inputs").reset();
+  for (const id of ["catalog", ...preferenceFields]) el(id).selectedIndex = 0;
   el("resume-preview").open = false;
   el("job-preview").open = false;
   for (const kind of Object.keys(documents)) clearDocument(kind);
