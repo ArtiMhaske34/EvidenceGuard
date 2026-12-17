@@ -8,7 +8,7 @@
   <script src="/static/app.js" defer></script>
 </head>
 <body>
-  <header><a class="brand" href="/">evidenceguard<span>.</span></a><nav aria-label="Primary"><a class="current-page" aria-current="page" href="#inputs">Candidate workspace</a><a href="/lab">Engineering Lab</a><a href="/static/project-guide.html">Documentation ↗</a></nav></header>
+  <header><a class="brand" href="/">evidenceguard<span>.</span></a><nav aria-label="Primary"><a class="current-page" aria-current="page" href="#inputs">Candidate workspace</a><a href="/lab">Engineering Lab</a><a href="/static/project-guide.html">Documentation ↗</a><a href="/recruiter">Recruiter Studio</a></nav></header>
   <main class="candidate">
     <section class="intro hero candidate-hero">
       <div>
@@ -106,6 +106,13 @@
       <section class="panel" id="progress"><h2>My progress</h2><p id="next"></p><p id="progress-state" role="status"></p></section>
     </div>
     <footer><a href="/lab">Explore the Engineering Lab ↗</a><button class="secondary" id="delete">Delete my saved feedback</button></footer>
-  </main>
+  <section class="panel" id="opportunities">
+  <h2>Explore synthetic opportunities</h2>
+  <p>Compare the evidence in your current résumé and clarifications against three sample roles.</p>
+  <button type="button" id="find-opportunities">Find sample matches</button>
+  <p id="opportunity-status" role="status"></p>
+  <div id="opportunity-results"></div>
+</section>
+</main>
 </body>
 </html>

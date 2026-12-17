@@ -16,6 +16,7 @@ from pydantic import BaseModel, ConfigDict, Field
 
 from documents import MAX_FILE, MAX_TEXT, extract
 from evidenceguard import analyze, evidence_profile, verify
+from recruitment import DEFAULT_EVIDENCE_WEIGHT, DEMO, DEMO_JOB, Profile, rank_profiles, synthetic_opportunities
 
 
 ROOT = Path(__file__).parent
@@ -34,17 +35,33 @@ class Confirmation(Model):
     example: str = Field(min_length=1, max_length=600, pattern=r"\S")
 
 
-class Inputs(Model):
+class CandidateEvidence(Model):
     resume: str = Field(min_length=1, max_length=MAX_TEXT, pattern=r"\S")
-    job: str = Field(min_length=1, max_length=12_000, pattern=r"\S")
     confirmed: list[Confirmation] = Field(default_factory=list, max_length=12)
     extraction_token: str = Field(default="", max_length=200_000)
+
+
+class Inputs(CandidateEvidence):
+    job: str = Field(min_length=1, max_length=12_000, pattern=r"\S")
 
 
 class Review(Inputs):
     draft: str = Field(min_length=1, max_length=1000, pattern=r"\S")
     source_id: str = Field(pattern=r"^[EC]\d{1,5}$")
     allow_model: bool = False
+
+
+class RecruiterCandidate(Model):
+    id: str = Field(min_length=1, max_length=40, pattern=r"\S")
+    resume: str = Field(min_length=1, max_length=MAX_TEXT, pattern=r"\S")
+    extraction_token: str = Field(default="", max_length=200_000)
+
+
+class RecruiterRequest(Model):
+    job: str = Field(min_length=1, max_length=12_000, pattern=r"\S")
+    candidates: list[RecruiterCandidate] = Field(min_length=1, max_length=12)
+    method: Literal["lexical", "semantic", "hybrid", "evidence"] = "evidence"
+    evidence_weight: float = Field(default=DEFAULT_EVIDENCE_WEIGHT, ge=0, le=1)
 
 
 class Approval(Model):
@@ -114,6 +131,30 @@ def engineering_lab():
     return FileResponse(ROOT / "static" / "lab.html")
 
 
+@app.get("/recruiter")
+def recruiter_studio():
+    return FileResponse(ROOT / "static" / "recruiter.html")
+
+
+@app.get("/api/recruiter/demo")
+def recruiter_demo():
+    return {"job": DEMO_JOB, "candidates": DEMO}
+
+
+@app.post("/api/recruiter/rank")
+def recruiter_rank(inputs: RecruiterRequest):
+    if len({candidate.id for candidate in inputs.candidates}) != len(inputs.candidates):
+        raise HTTPException(422, "Candidate labels must be unique.")
+    profiles = [Profile(candidate.id, candidate.resume, references=signed_references(candidate))
+                for candidate in inputs.candidates]
+    return rank_profiles(inputs.job, profiles, inputs.method, inputs.evidence_weight)
+
+
+@app.get("/api/recruiter/experiment")
+def recruiter_experiment():
+    return FileResponse(ROOT / "evaluation" / "unified-ranking.json", media_type="application/json")
+
+
 @app.get("/api/lab/results")
 def lab_results():
     result = ROOT / "evaluation" / "lab.results.json"
@@ -156,6 +197,14 @@ def extract_resume(file: UploadFile = File(), kind: Literal["resume", "job"] = "
 @app.post("/api/analyze")
 def analyze_resume(inputs: Inputs):
     return analyze(inputs.resume, inputs.job, *evidence_args(inputs))
+
+
+@app.post("/api/opportunities")
+def candidate_opportunities(inputs: CandidateEvidence):
+    confirmed, references = evidence_args(inputs)
+    return {"synthetic": True, "opportunities": synthetic_opportunities(
+        Profile("candidate", inputs.resume, tuple(confirmed), references)
+    )}
 
 
 @app.post("/api/verify")

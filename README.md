@@ -1,6 +1,6 @@
-# EvidenceGuard
+# EvidenceGuard · Evidence-Grounded Recruitment Intelligence System
 
-EvidenceGuard is an independent research prototype for AI-assisted application review. The candidate workspace demonstrates evidence-first clarification and rewrite review. The Engineering Lab compares reproducible methods and exposes individual cases.
+EvidenceGuard is an independent research prototype for evidence-first application review and candidate comparison. It connects EvidenceGuard's source-linked résumé findings with BeyondMatch retrieval so a reviewer can distinguish a skill-list mention from documented work. The prototype has no affiliation with Rezifi or Elip.
 
 **Measured reliability improvement.** On a 30-case synthetic regression benchmark, unsupported-claim misses fell from 13 to 5 with rules v2. Unsafe approvals stayed at 0 of 22 unsupported cases. [Evaluation results and methodology](docs/RELIABILITY_EVALUATION.md)
 
@@ -9,6 +9,18 @@ EvidenceGuard is an independent research prototype for AI-assisted application r
 ## Related project
 
 [BeyondMatch](beyondmatch/README.md) is a companion Streamlit prototype for recruitment matching, evidence review, and adaptive onboarding. Its [benchmark report](beyondmatch/docs/local_improvements.md) summarizes the synthetic evaluation and local setup.
+
+## Recruiter demo
+
+Start the app and open [Recruiter Studio](http://127.0.0.1:8765/recruiter). Load the synthetic example, compare TF-IDF with evidence-aware ranking, then open the AWS requirement to see the source. Candidate Studio also recommends three synthetic sample roles using the candidate's current evidence and clarifications. The Engineering Lab links to the integrated ranking experiment.
+
+[Recruiter Studio screenshot](screenshots/recruiter-studio.png)
+
+**Integrated ranking experiment.** Across four controlled, author-labelled cases, the evidence-aware ONNX run achieved **0.927 mean NDCG@3** versus **0.567** for hybrid retrieval. It ranked the strongest documented candidate first in **3 of 4** cases. This small study measures behavior on designed evidence contrasts. [Measured results](evaluation/unified-ranking-onnx.json) · [System architecture and limitations](docs/UNIFIED_ARCHITECTURE.md)
+
+![EvidenceGuard architecture](docs/evidenceguard-architecture.svg)
+
+[GitDiagram](https://gitdiagram.com/artimhaske34/evidenceguard) generates an interactive visualization from the repository. [Interview guide](docs/INTERVIEW_GUIDE.md) · [Portfolio and demos](docs/PORTFOLIO.md)
 
 ## Run
 
@@ -31,7 +43,8 @@ Optional feedback is saved in `feedback.sqlite3`, configurable with `EVIDENCEGUA
 ## Reproduce
 
 ```powershell
-.\.venv\Scripts\python.exe -m pytest -q
+.\.venv\Scripts\python.exe -m pytest -q tests
+.\.venv\Scripts\python.exe evaluate_recruitment.py
 .\.venv\Scripts\python.exe evaluate.py --split development
 .\.venv\Scripts\python.exe evaluate.py --split heldout
 .\.venv\Scripts\python.exe research_lab.py

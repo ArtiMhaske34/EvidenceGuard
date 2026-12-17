@@ -66,6 +66,8 @@ function invalidate() {
   analysis = undefined;
   el("results").hidden = true;
   el("status").textContent = "";
+  el("opportunity-results").replaceChildren();
+  el("opportunity-status").textContent = "";
   setStage("upload", false);
   invalidateReview();
 }
@@ -73,6 +75,48 @@ function invalidate() {
 function inputs() {
   return {resume: el("resume").value, job: el("job").value, confirmed, extraction_token: extractionToken};
 }
+
+el("find-opportunities").addEventListener("click", async (event) => {
+  const button = event.currentTarget;
+  const status = el("opportunity-status");
+  const target = el("opportunity-results");
+  const { resume, confirmed, extraction_token } = inputs();
+  target.replaceChildren();
+  if (!resume.trim()) {
+    status.textContent = "Upload or paste a résumé first.";
+    return;
+  }
+  button.disabled = true;
+  const current = generation;
+  status.textContent = "Comparing synthetic roles…";
+  try {
+    const report = await api("/api/opportunities", { resume, confirmed, extraction_token });
+    if (generation !== current) return;
+    for (const opportunity of report.opportunities) {
+      const detail = document.createElement("details");
+      const summary = document.createElement("summary");
+      summary.textContent = opportunity.title + " · synthetic";
+      detail.append(summary);
+      for (const match of opportunity.requirements) {
+        const line = document.createElement("p");
+        line.textContent = match.text + " · " + match.status;
+        detail.append(line);
+        for (const source of match.evidence) {
+          const quote = document.createElement("blockquote");
+          const reference = Object.entries(source.reference).map(([key, value]) => key + " " + value).join(", ");
+          quote.textContent = source.quote + " · " + source.category + " · " + reference;
+          detail.append(quote);
+        }
+      }
+      target.append(detail);
+    }
+    status.textContent = "Sample roles ranked by documented and mentioned requirements.";
+  } catch (error) {
+    if (generation === current) status.textContent = error.message;
+  } finally {
+    button.disabled = false;
+  }
+});
 
 for (const id of ["draft", "model"]) el(id).addEventListener("input", invalidateReview);
 

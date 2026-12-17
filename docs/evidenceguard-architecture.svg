@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="310" viewBox="0 0 960 310" role="img" aria-labelledby="title">
+<title id="title">EvidenceGuard data flow</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#617b77"/></marker></defs>
+<rect width="960" height="310" rx="22" fill="#f0f5f3"/>
+<g font-family="system-ui, sans-serif" fill="#173330">
+<text x="35" y="55" font-size="30" font-weight="700">EvidenceGuard</text>
+<text x="35" y="86" font-size="16">Evidence-grounded recruitment intelligence</text>
+<g fill="#fff" stroke="#9eb6b0"><rect x="35" y="125" width="185" height="105" rx="12"/><rect x="270" y="125" width="185" height="105" rx="12"/><rect x="505" y="125" width="185" height="105" rx="12"/><rect x="740" y="125" width="185" height="105" rx="12"/></g>
+<g font-size="17" font-weight="600"><text x="51" y="159">Résumé + role</text><text x="286" y="159">Evidence profile</text><text x="521" y="159">Candidate ranking</text><text x="756" y="159">Human review</text></g>
+<g font-size="13"><text x="51" y="190">PDF, DOCX or text</text><text x="286" y="190">Classify and cite sources</text><text x="521" y="190">Retrieval + evidence</text><text x="756" y="190">Inspect open criteria</text></g>
+<g stroke="#617b77" stroke-width="2" marker-end="url(#arrow)"><path d="M222 178h44"/><path d="M457 178h44"/><path d="M692 178h44"/></g>
+<text x="35" y="269" font-size="14">Local FastAPI · EvidenceGuard rules · BeyondMatch retrieval · Optional MiniLM</text>
+</g></svg>
