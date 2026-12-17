@@ -52,12 +52,34 @@ function addProfile(profile = {}) {
   code.rows = 5;
   code.maxLength = 12000;
   code.value = profile.artifact || "";
+  const files = node("input", "", node("label", "Attach up to three Python files", extra));
+  files.type = "file";
+  files.accept = ".py";
+  files.multiple = true;
+  const category = node("select", "", node("label", "Candidate clarification", extra));
+  for (const label of ["No clarification", "project", "internship", "employment", "learning", "unsure", "none"]) {
+    node("option", label, category);
+  }
+  const example = node("textarea", "", node("label", "Candidate’s own words, with consent", extra));
+  example.rows = 2;
+  example.maxLength = 600;
   const remove = node("button", "Remove candidate", card);
   remove.type = "button";
   remove.className = "secondary";
   remove.onclick = () => { invalidateComparison(); card.remove(); if (!inputs.children.length) addProfile(); };
-  card.profile = () => ({id: legend.textContent, resume: text.value, qualification: degree.value, artifact: code.value, extraction_token: card.token || ""});
-  text.addEventListener("input", () => { card.token = ""; });
+  card.profile = async () => {
+    const selected = Array.from(files.files);
+    if (selected.length > 3 || selected.some(f => !/\.py$/i.test(f.name) || f.size > 12000)) {
+      throw Error("Choose up to three .py files of at most 12 KB each.");
+    }
+    const confirmed = category.selectedIndex ? [{category: category.value, example: example.value}] : [];
+    return {samples: await Promise.all(selected.map(f => f.text())), confirmed, id: legend.textContent, resume: text.value, qualification: degree.value, artifact: code.value, extraction_token: card.token || ""};
+  };
+  text.addEventListener("input", () => {
+    card.token = "";
+    category.selectedIndex = 0;
+    example.value = "";
+  });
   file.addEventListener("change", async () => {
     if (!file.files.length) return;
     const body = new FormData();
@@ -67,6 +89,8 @@ function addProfile(profile = {}) {
     try {
       const extracted = await json("/api/extract", {method: "POST", body});
       invalidateComparison();
+      category.selectedIndex = 0;
+      example.value = code.value = degree.value = files.value = "";
       text.value = extracted.text;
       card.token = extracted.token;
       statusLine.textContent = (extracted.warnings || []).join(" ") || "Review the extracted résumé before ranking.";
@@ -129,6 +153,10 @@ function render(report) {
     node("p", candidate.review_required.length
       ? `${candidate.review_required.length} required criteria to review`
       : "Review cited material before making a decision.", card);
+    if (candidate.clarify.length) {
+      node("p", "Clarify before deciding · " + candidate.clarify.join(", ") +
+        ". Missing documentation does not establish a lack of skill. Add the candidate’s own account above and compare again.", card);
+    }
     if (candidate.qualification) {
       node("p", "Qualification · original " + candidate.qualification.original +
         " → with alternative " + candidate.qualification.with_alternative, card);
@@ -170,7 +198,7 @@ select("recruiter-form").addEventListener("submit", async (event) => {
       body: JSON.stringify({job: select("role").value, method: select("method").value,
         qualification: select("qualification").value, alternative: select("alternative").value,
         evidence_weight: Number(select("weight").value),
-        candidates: Array.from(inputs.children, card => card.profile())})
+        candidates: await Promise.all(Array.from(inputs.children, card => card.profile()))})
     });
     if (version === revision) render(report);
   } catch (error) {

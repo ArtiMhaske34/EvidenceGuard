@@ -2,7 +2,15 @@
 
 EvidenceGuard is an independent research prototype for evidence-first application review and candidate comparison. It connects EvidenceGuard's source-linked résumé findings with BeyondMatch retrieval so a reviewer can distinguish a skill-list mention from documented work. The prototype has no affiliation with Rezifi or Elip.
 
-**Measured reliability improvement.** On a 30-case synthetic regression benchmark, unsupported-claim misses fell from 13 to 5 with rules v2. Unsafe approvals stayed at 0 of 22 unsupported cases. [Evaluation results and methodology](docs/RELIABILITY_EVALUATION.md)
+**What changed in validation**
+
+| Check | Measured result | Scope |
+|---|---|---|
+| [Ranking](evaluation/scale.json) | 0.850 technical vs 0.277 eligible NDCG@5 | 20 reserved jobs and 100 profiles within a 300 × 60 synthetic benchmark |
+| [Scanned PDFs](evaluation/scan-tesseract.json) | 27 → 32 of 36 exact facts | Three synthetic résumés across four layouts each |
+| [Rewrite verification](evaluation/reliability-v3.json) | 13 → 5 → 0 misses, zero unsafe approvals across 22 unsupported drafts | Previously inspected regression cases. Rules v3 flagged 6 of 8 additional unsupported challenges. |
+
+The ranking experiment uses provisional scenario grades. A high technical score can coexist with poor eligibility alignment. [Methods, negative results and remaining risks](docs/VALIDATION.md) · [Validation screenshot](screenshots/validation.png) · [Historical verifier study](docs/RELIABILITY_EVALUATION.md)
 
 **Live Gemini pilot.** Three of ten synthetic cases returned validated replies, including one correctly flagged contradiction. The other seven requests returned HTTP 503 or timed out. [Case results and limitations](docs/GEMINI_PILOT.md)
 
@@ -18,7 +26,7 @@ Start the app and open [Recruiter Studio](http://127.0.0.1:8765/recruiter). Load
 - [Candidate Studio](http://127.0.0.1:8765/#opportunities) compares your evidence with three example roles or 60 synthetic BeyondMatch roles. Answer or skip work mode, city and company stage questions.
 - [Engineering Lab](http://127.0.0.1:8765/lab) compares seven retrieval pipelines, separates technical and eligible relevance, and shows individual rankings and downloadable results.
 
-**Does adaptive questioning save questions?** In the [integrated replay](evaluation/workflow.json), both adaptive and fixed order asked all three questions across 108 scenarios. The [earlier BeyondMatch replay](beyondmatch/docs/local_improvements.md) used different profiles and a different ranking function.
+**Did adaptive ordering reduce effort?** In the [integrated replay](evaluation/workflow.json), both adaptive and fixed order asked all three questions across 108 scenarios. The [earlier BeyondMatch replay](beyondmatch/docs/local_improvements.md) used different profiles and a different ranking function.
 
 [Recruiter Studio screenshot](screenshots/recruiter-studio.png) · [EvidenceGraph example](screenshots/evidencegraph.png)
 
@@ -46,7 +54,13 @@ The default workflow runs locally. For experimental semantic review, set `GEMINI
 
 Optional feedback is saved in `feedback.sqlite3`, configurable with `EVIDENCEGUARD_DB`. The browser stores the pseudonymous ID used to delete that browser's records. Use **Delete my saved feedback** before clearing site storage. The database includes any comments explicitly submitted. Leave personal details out of comments. Uploaded content, job text, and drafts are held for the request and current browser session. The app does not write them to the feedback database.
 
+## Optional modules
+
+[Set up local OCR, access controls and feedback retention](docs/VALIDATION.md#local-controls). Scanned PDFs require the optional OCR dependencies. The core app and published benchmarks require no Gemini calls.
+
 ## Reproduce
+
+Run `python evaluate_reliability.py` and `python evaluate_operations.py` for the latest local checks. [Ranking, blind review and OCR instructions](docs/VALIDATION.md) cover the optional dependencies. The older commands below regenerate historical filenames using the current code. Use a separate checkout to keep their archived contents unchanged.
 
 ```powershell
 .\.venv\Scripts\python.exe -m pytest -q tests

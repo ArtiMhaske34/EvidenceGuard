@@ -1,5 +1,9 @@
 """HTTP boundary and local feedback storage."""
+import base64
 import hashlib
+import time
+from collections import Counter
+from threading import Lock
 import hmac
 import json
 import os
@@ -62,6 +66,7 @@ class OpportunityRequest(CandidateEvidence):
 class RecruiterCandidate(CandidateEvidence):
     qualification: str = Field(default="", max_length=100)
     artifact: str = Field(default="", max_length=12000)
+    samples: list[str] = Field(default_factory=list, max_length=3)
     id: str = Field(min_length=1, max_length=40, pattern=r"\S")
 
 
@@ -91,6 +96,38 @@ class Feedback(Model):
     consent: Literal[True]
 
 
+METRICS = Counter()
+METRICS_LOCK = Lock()
+
+
+def access_denied(request):
+    roles = ("candidate", "recruiter", "admin")
+    passwords = {name: os.getenv("EVIDENCEGUARD_" + name.upper() + "_PASSWORD") for name in roles}
+    if not any(passwords.values()):
+        return None  # Existing single-user loopback mode
+    scheme, _, token = request.headers.get("authorization", "").partition(" ")
+    try:
+        name, _, supplied = base64.b64decode(token, validate=True).decode().partition(":")
+    except (UnicodeError, ValueError):
+        name, supplied = "", ""
+    secret = passwords.get(name)
+    if scheme.lower() != "basic" or not secret or not secrets.compare_digest(secret.encode(), supplied.encode()):
+        return JSONResponse({"detail": "Local sign-in required."}, 401,
+                            headers={"WWW-Authenticate": 'Basic realm="EvidenceGuard"'})
+    path = request.url.path
+    if name != "admin" and (path.startswith(("/api/developer", "/developer", "/static/developer"))
+                            or (path.startswith(("/api/recruiter", "/recruiter", "/static/recruiter"))
+                                and name != "recruiter" and path != "/api/recruiter/experiment")):
+        return JSONResponse({"detail": "This role cannot access that workspace."}, 403)
+    return None
+
+
+@app.get("/api/developer/metrics")
+def local_metrics():
+    with METRICS_LOCK:
+        return dict(METRICS)
+
+
 @app.middleware("http")
 async def local_requests(request: Request, call_next):
     host = request.headers.get("host", "").split(":")[0]
@@ -99,10 +136,20 @@ async def local_requests(request: Request, call_next):
         origin and origin not in {f"http://{request.headers.get('host')}", f"https://{request.headers.get('host')}"}
     ):
         return JSONResponse({"detail": "Use the local application address."}, status_code=403)
+    denied = access_denied(request)
+    if denied is not None:
+        return denied
+    if request.method in {"POST", "PUT", "PATCH"} and "content-length" not in request.headers:
+        return JSONResponse({"detail": "Content length required."}, status_code=411)
     length = request.headers.get("content-length", "0")
-    if not length.isdecimal() or int(length) > MAX_FILE + 65536:
+    if len(length) > 12 or not length.isdecimal() or int(length) > MAX_FILE + 65536:
         return JSONResponse({"detail": "Request is too large."}, status_code=413)
+    started = time.perf_counter()
     response = await call_next(request)
+    with METRICS_LOCK:
+        METRICS["requests"] += 1
+        METRICS[f"http_{response.status_code}"] += 1
+        METRICS["total_ms"] += round(1000 * (time.perf_counter()-started), 2)
     response.headers.update({"Cache-Control": "no-store", "X-Content-Type-Options": "nosniff",
                              "Content-Security-Policy": "default-src 'self'; object-src 'none'; frame-ancestors 'none'"})
     return response
@@ -117,7 +164,7 @@ def signed_references(inputs):
     if not token:
         return {}
     digest, _, payload = token.partition(".")
-    if not hmac.compare_digest(digest, signature(inputs.resume + "\0" + payload)):
+    if not digest.isascii() or not hmac.compare_digest(digest, signature(inputs.resume + "\0" + payload)):
         return {}
     return json.loads(payload)
 
@@ -142,6 +189,12 @@ def recruitment_report(report: Literal["catalog", "onnx", "workflow"]):
              "onnx": "evaluation/unified-ranking-onnx.json",
              "workflow": "evaluation/workflow.json"}
     return FileResponse(ROOT / paths[report], media_type="application/json")
+
+
+@app.get("/api/lab/validation/{name}")
+def validation_report(name: Literal["scale", "scale-augmented", "scan-results", "scan-tesseract",
+                                    "reliability-v3", "preference-stress", "load-local"]):
+    return FileResponse(ROOT / "evaluation" / (name + ".json"), media_type="application/json")
 
 
 @app.get("/developer")
@@ -178,6 +231,10 @@ def recruiter_rank(inputs: RecruiterRequest):
     for candidate in inputs.candidates:
         confirmed, references = evidence_args(candidate)
         artifacts = {"sample.py": candidate.artifact} if candidate.artifact.strip() else {}
+        for i, sample in enumerate(candidate.samples, 1):
+            if len(sample) > 12000:
+                raise HTTPException(422, "Each code example is limited to 12,000 characters.")
+            artifacts[f"attachment-{i}.py"] = sample
         profiles.append(Profile(candidate.id, candidate.resume, tuple(confirmed), references,
                                 candidate.qualification, artifacts))
     try:
@@ -250,6 +307,10 @@ def verify_rewrite(review: Review):
                     review.source_id, review.allow_model)
     if result["verdict"] == "SUPPORTED":
         result["approval_token"] = signature(review.model_dump_json())
+    with METRICS_LOCK:
+        METRICS["verification_" + result["mode"]] += 1
+        if result["mode"] == "model" and result["verdict"] == "UNCERTAIN":
+            METRICS["model_review_required"] += 1
     return result
 
 
@@ -268,6 +329,13 @@ def feedback_db():
         reason TEXT, comment TEXT, verdict TEXT, correction TEXT, prompt TEXT,
         model TEXT, confirmed INTEGER DEFAULT 0, timestamp TEXT DEFAULT CURRENT_TIMESTAMP
     )""")
+    days = os.getenv("EVIDENCEGUARD_RETENTION_DAYS")
+    if days:
+        if not days.isdecimal() or not 1 <= int(days) <= 3650:
+            db.close()
+            raise HTTPException(503, "Invalid feedback retention setting.")
+        db.execute("DELETE FROM feedback WHERE timestamp < datetime('now', ?)", (f"-{int(days)} days",))
+        db.commit()
     return db
 
 

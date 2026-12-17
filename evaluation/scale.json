@@ -1,0 +1,5252 @@
+{
+  "model": "OnnxMiniLM",
+  "comparisons": 18000,
+  "selected": "0.65/0.25",
+  "development": {
+    "0/0": 0.21515961918657436,
+    "0/0.25": 0.21515961918657436,
+    "0/0.5": 0.21515961918657436,
+    "0/0.75": 0.21515961918657436,
+    "0.2/0": 0.21515961918657436,
+    "0.2/0.25": 0.21515961918657436,
+    "0.2/0.5": 0.4869602514379995,
+    "0.2/0.75": 0.7401596191865744,
+    "0.35/0": 0.21515961918657436,
+    "0.35/0.25": 0.5651596191865743,
+    "0.35/0.5": 0.9151596191865744,
+    "0.35/0.75": 0.9151596191865744,
+    "0.5/0": 0.21515961918657436,
+    "0.5/0.25": 0.9151596191865744,
+    "0.5/0.5": 0.9151596191865744,
+    "0.5/0.75": 0.9151596191865744,
+    "0.65/0": 0.21515961918657436,
+    "0.65/0.25": 0.9151596191865744,
+    "0.65/0.5": 0.9151596191865744,
+    "0.65/0.75": 0.9151596191865744,
+    "0.8/0": 0.21515961918657436,
+    "0.8/0.25": 0.9151596191865744,
+    "0.8/0.5": 0.9151596191865744,
+    "0.8/0.75": 0.9151596191865744,
+    "1/0": 0.16696428571428573,
+    "1/0.25": 0.9,
+    "1/0.5": 0.9,
+    "1/0.75": 0.9
+  },
+  "heldout": {
+    "lexical": {
+      "technical": 0.3,
+      "eligible": 0.1361713382497964,
+      "eligible_jobs": 20,
+      "rows": [
+        {
+          "job": "BJ041",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ042",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC226",
+            "BC228",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ043",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ044",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ045",
+          "technical": 1.0,
+          "eligible": 0.22342676499592812,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC226",
+            "BC228",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ046",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ047",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ048",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC226",
+            "BC228",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ049",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ050",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ051",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ052",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC266",
+            "BC268",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ053",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ054",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ055",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC266",
+            "BC268",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ056",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ057",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ058",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC266",
+            "BC268",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ059",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ060",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        }
+      ]
+    },
+    "semantic": {
+      "technical": 0.15,
+      "eligible": 0.061171338249796404,
+      "eligible_jobs": 20,
+      "rows": [
+        {
+          "job": "BJ041",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ042",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC236",
+            "BC238",
+            "BC246"
+          ]
+        },
+        {
+          "job": "BJ043",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ044",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ045",
+          "technical": 1.0,
+          "eligible": 0.22342676499592812,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC236",
+            "BC238",
+            "BC246"
+          ]
+        },
+        {
+          "job": "BJ046",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ047",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ048",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC236",
+            "BC238",
+            "BC246"
+          ]
+        },
+        {
+          "job": "BJ049",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ050",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ051",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC300",
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290"
+          ]
+        },
+        {
+          "job": "BJ052",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ053",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC300",
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290"
+          ]
+        },
+        {
+          "job": "BJ054",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC300",
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290"
+          ]
+        },
+        {
+          "job": "BJ055",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ056",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC300",
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290"
+          ]
+        },
+        {
+          "job": "BJ057",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ058",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ059",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ060",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        }
+      ]
+    },
+    "hybrid": {
+      "technical": 0.15,
+      "eligible": 0.061171338249796404,
+      "eligible_jobs": 20,
+      "rows": [
+        {
+          "job": "BJ041",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ042",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC226",
+            "BC228",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ043",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ044",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ045",
+          "technical": 1.0,
+          "eligible": 0.22342676499592812,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC226",
+            "BC228",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ046",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ047",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ048",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC226",
+            "BC228",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ049",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ050",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ051",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC300",
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290"
+          ]
+        },
+        {
+          "job": "BJ052",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ053",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC300",
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290"
+          ]
+        },
+        {
+          "job": "BJ054",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC300",
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290"
+          ]
+        },
+        {
+          "job": "BJ055",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ056",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC300",
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290"
+          ]
+        },
+        {
+          "job": "BJ057",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ058",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ059",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ060",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        }
+      ]
+    },
+    "default": {
+      "technical": 0.85,
+      "eligible": 0.2772142450634139,
+      "eligible_jobs": 20,
+      "rows": [
+        {
+          "job": "BJ041",
+          "technical": 1.0,
+          "eligible": 0.11859885638464811,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC246",
+            "BC248",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ042",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC226",
+            "BC228",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ043",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC246",
+            "BC248",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ044",
+          "technical": 1.0,
+          "eligible": 0.19342640361727081,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC246",
+            "BC248",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ045",
+          "technical": 1.0,
+          "eligible": 0.22342676499592812,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC226",
+            "BC228",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ046",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC246",
+            "BC248",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ047",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC246",
+            "BC248",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ048",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC226",
+            "BC228",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ049",
+          "technical": 1.0,
+          "eligible": 0.11859885638464811,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC246",
+            "BC248",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ050",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC246",
+            "BC248",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ051",
+          "technical": 1.0,
+          "eligible": 0.19342640361727081,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC286",
+            "BC288",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ052",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ053",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC286",
+            "BC288",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ054",
+          "technical": 1.0,
+          "eligible": 0.06560253875617089,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC286",
+            "BC288",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ055",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ056",
+          "technical": 1.0,
+          "eligible": 0.06560253875617089,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC286",
+            "BC288",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ057",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC286",
+            "BC288",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ058",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ059",
+          "technical": 1.0,
+          "eligible": 0.06560253875617089,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC286",
+            "BC288",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ060",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC286",
+            "BC288",
+            "BC276"
+          ]
+        }
+      ]
+    },
+    "selected": {
+      "technical": 0.85,
+      "eligible": 0.2772142450634139,
+      "eligible_jobs": 20,
+      "rows": [
+        {
+          "job": "BJ041",
+          "technical": 1.0,
+          "eligible": 0.11859885638464811,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC246",
+            "BC248",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ042",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC226",
+            "BC228",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ043",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC246",
+            "BC248",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ044",
+          "technical": 1.0,
+          "eligible": 0.19342640361727081,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC246",
+            "BC248",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ045",
+          "technical": 1.0,
+          "eligible": 0.22342676499592812,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC226",
+            "BC228",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ046",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC246",
+            "BC248",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ047",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC246",
+            "BC248",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ048",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC226",
+            "BC228",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ049",
+          "technical": 1.0,
+          "eligible": 0.11859885638464811,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC246",
+            "BC248",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ050",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC246",
+            "BC248",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ051",
+          "technical": 1.0,
+          "eligible": 0.19342640361727081,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC286",
+            "BC288",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ052",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ053",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC286",
+            "BC288",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ054",
+          "technical": 1.0,
+          "eligible": 0.06560253875617089,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC286",
+            "BC288",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ055",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ056",
+          "technical": 1.0,
+          "eligible": 0.06560253875617089,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC286",
+            "BC288",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ057",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC286",
+            "BC288",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ058",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ059",
+          "technical": 1.0,
+          "eligible": 0.06560253875617089,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC286",
+            "BC288",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ060",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC286",
+            "BC288",
+            "BC276"
+          ]
+        }
+      ]
+    }
+  },
+  "pooled": {
+    "lexical": {
+      "technical": 0.3,
+      "eligible": 0.14276004231260284,
+      "eligible_jobs": 60,
+      "rows": [
+        {
+          "job": "BJ001",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC010",
+            "BC020",
+            "BC030",
+            "BC040",
+            "BC050"
+          ]
+        },
+        {
+          "job": "BJ002",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC046",
+            "BC048",
+            "BC036",
+            "BC038",
+            "BC026"
+          ]
+        },
+        {
+          "job": "BJ003",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC010",
+            "BC020",
+            "BC030",
+            "BC040",
+            "BC050"
+          ]
+        },
+        {
+          "job": "BJ004",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC010",
+            "BC020",
+            "BC030",
+            "BC040",
+            "BC050"
+          ]
+        },
+        {
+          "job": "BJ005",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC046",
+            "BC048",
+            "BC036",
+            "BC038",
+            "BC026"
+          ]
+        },
+        {
+          "job": "BJ006",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC010",
+            "BC020",
+            "BC030",
+            "BC040",
+            "BC050"
+          ]
+        },
+        {
+          "job": "BJ007",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC010",
+            "BC020",
+            "BC030",
+            "BC040",
+            "BC050"
+          ]
+        },
+        {
+          "job": "BJ008",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC046",
+            "BC048",
+            "BC036",
+            "BC038",
+            "BC026"
+          ]
+        },
+        {
+          "job": "BJ009",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC010",
+            "BC020",
+            "BC030",
+            "BC040",
+            "BC050"
+          ]
+        },
+        {
+          "job": "BJ010",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC010",
+            "BC020",
+            "BC030",
+            "BC040",
+            "BC050"
+          ]
+        },
+        {
+          "job": "BJ011",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ012",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC096",
+            "BC098",
+            "BC086",
+            "BC088",
+            "BC076"
+          ]
+        },
+        {
+          "job": "BJ013",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ014",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ015",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC096",
+            "BC098",
+            "BC086",
+            "BC088",
+            "BC076"
+          ]
+        },
+        {
+          "job": "BJ016",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ017",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ018",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC096",
+            "BC098",
+            "BC086",
+            "BC088",
+            "BC076"
+          ]
+        },
+        {
+          "job": "BJ019",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ020",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ021",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC110",
+            "BC120",
+            "BC130",
+            "BC140",
+            "BC150"
+          ]
+        },
+        {
+          "job": "BJ022",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC136",
+            "BC138",
+            "BC146",
+            "BC148",
+            "BC126"
+          ]
+        },
+        {
+          "job": "BJ023",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC110",
+            "BC120",
+            "BC130",
+            "BC140",
+            "BC150"
+          ]
+        },
+        {
+          "job": "BJ024",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC110",
+            "BC120",
+            "BC130",
+            "BC140",
+            "BC150"
+          ]
+        },
+        {
+          "job": "BJ025",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC136",
+            "BC138",
+            "BC146",
+            "BC148",
+            "BC126"
+          ]
+        },
+        {
+          "job": "BJ026",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC110",
+            "BC120",
+            "BC130",
+            "BC140",
+            "BC150"
+          ]
+        },
+        {
+          "job": "BJ027",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC110",
+            "BC120",
+            "BC130",
+            "BC140",
+            "BC150"
+          ]
+        },
+        {
+          "job": "BJ028",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC136",
+            "BC138",
+            "BC146",
+            "BC148",
+            "BC126"
+          ]
+        },
+        {
+          "job": "BJ029",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC110",
+            "BC120",
+            "BC130",
+            "BC140",
+            "BC150"
+          ]
+        },
+        {
+          "job": "BJ030",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC110",
+            "BC120",
+            "BC130",
+            "BC140",
+            "BC150"
+          ]
+        },
+        {
+          "job": "BJ031",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC160",
+            "BC170",
+            "BC180",
+            "BC190",
+            "BC200"
+          ]
+        },
+        {
+          "job": "BJ032",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC176",
+            "BC178",
+            "BC186",
+            "BC188",
+            "BC166"
+          ]
+        },
+        {
+          "job": "BJ033",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC160",
+            "BC170",
+            "BC180",
+            "BC190",
+            "BC200"
+          ]
+        },
+        {
+          "job": "BJ034",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC160",
+            "BC170",
+            "BC180",
+            "BC190",
+            "BC200"
+          ]
+        },
+        {
+          "job": "BJ035",
+          "technical": 1.0,
+          "eligible": 0.3421757737602427,
+          "top5": [
+            "BC176",
+            "BC178",
+            "BC186",
+            "BC188",
+            "BC166"
+          ]
+        },
+        {
+          "job": "BJ036",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC160",
+            "BC170",
+            "BC180",
+            "BC190",
+            "BC200"
+          ]
+        },
+        {
+          "job": "BJ037",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC160",
+            "BC170",
+            "BC180",
+            "BC190",
+            "BC200"
+          ]
+        },
+        {
+          "job": "BJ038",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC176",
+            "BC178",
+            "BC186",
+            "BC188",
+            "BC166"
+          ]
+        },
+        {
+          "job": "BJ039",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC160",
+            "BC170",
+            "BC180",
+            "BC190",
+            "BC200"
+          ]
+        },
+        {
+          "job": "BJ040",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC160",
+            "BC170",
+            "BC180",
+            "BC190",
+            "BC200"
+          ]
+        },
+        {
+          "job": "BJ041",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ042",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC226",
+            "BC228",
+            "BC206"
+          ]
+        },
+        {
+          "job": "BJ043",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ044",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ045",
+          "technical": 1.0,
+          "eligible": 0.22342676499592812,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC226",
+            "BC228",
+            "BC206"
+          ]
+        },
+        {
+          "job": "BJ046",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ047",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ048",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC226",
+            "BC228",
+            "BC206"
+          ]
+        },
+        {
+          "job": "BJ049",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ050",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ051",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ052",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC266",
+            "BC268",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ053",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ054",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ055",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC266",
+            "BC268",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ056",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ057",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ058",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC266",
+            "BC268",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ059",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ060",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        }
+      ]
+    },
+    "semantic": {
+      "technical": 0.05,
+      "eligible": 0.020390446083265467,
+      "eligible_jobs": 60,
+      "rows": [
+        {
+          "job": "BJ001",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC010",
+            "BC020",
+            "BC030",
+            "BC040",
+            "BC050"
+          ]
+        },
+        {
+          "job": "BJ002",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC010",
+            "BC020",
+            "BC030",
+            "BC040",
+            "BC050"
+          ]
+        },
+        {
+          "job": "BJ003",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC010",
+            "BC020",
+            "BC030",
+            "BC040",
+            "BC050"
+          ]
+        },
+        {
+          "job": "BJ004",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC010",
+            "BC020",
+            "BC030",
+            "BC040",
+            "BC050"
+          ]
+        },
+        {
+          "job": "BJ005",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC010",
+            "BC020",
+            "BC030",
+            "BC040",
+            "BC050"
+          ]
+        },
+        {
+          "job": "BJ006",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC010",
+            "BC020",
+            "BC030",
+            "BC040",
+            "BC050"
+          ]
+        },
+        {
+          "job": "BJ007",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC010",
+            "BC020",
+            "BC030",
+            "BC040",
+            "BC050"
+          ]
+        },
+        {
+          "job": "BJ008",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC010",
+            "BC020",
+            "BC030",
+            "BC040",
+            "BC050"
+          ]
+        },
+        {
+          "job": "BJ009",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC010",
+            "BC020",
+            "BC030",
+            "BC040",
+            "BC050"
+          ]
+        },
+        {
+          "job": "BJ010",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC010",
+            "BC020",
+            "BC030",
+            "BC040",
+            "BC050"
+          ]
+        },
+        {
+          "job": "BJ011",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ012",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ013",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ014",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ015",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ016",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ017",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ018",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ019",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ020",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ021",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC110",
+            "BC120",
+            "BC130",
+            "BC140",
+            "BC150"
+          ]
+        },
+        {
+          "job": "BJ022",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC110",
+            "BC120",
+            "BC130",
+            "BC140",
+            "BC150"
+          ]
+        },
+        {
+          "job": "BJ023",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC110",
+            "BC120",
+            "BC130",
+            "BC140",
+            "BC150"
+          ]
+        },
+        {
+          "job": "BJ024",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC110",
+            "BC120",
+            "BC130",
+            "BC140",
+            "BC150"
+          ]
+        },
+        {
+          "job": "BJ025",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC110",
+            "BC120",
+            "BC130",
+            "BC140",
+            "BC150"
+          ]
+        },
+        {
+          "job": "BJ026",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC110",
+            "BC120",
+            "BC130",
+            "BC140",
+            "BC150"
+          ]
+        },
+        {
+          "job": "BJ027",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC110",
+            "BC120",
+            "BC130",
+            "BC140",
+            "BC150"
+          ]
+        },
+        {
+          "job": "BJ028",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC110",
+            "BC120",
+            "BC130",
+            "BC140",
+            "BC150"
+          ]
+        },
+        {
+          "job": "BJ029",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC110",
+            "BC120",
+            "BC130",
+            "BC140",
+            "BC150"
+          ]
+        },
+        {
+          "job": "BJ030",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC110",
+            "BC120",
+            "BC130",
+            "BC140",
+            "BC150"
+          ]
+        },
+        {
+          "job": "BJ031",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC160",
+            "BC170",
+            "BC180",
+            "BC190",
+            "BC200"
+          ]
+        },
+        {
+          "job": "BJ032",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC160",
+            "BC170",
+            "BC180",
+            "BC190",
+            "BC200"
+          ]
+        },
+        {
+          "job": "BJ033",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC160",
+            "BC170",
+            "BC180",
+            "BC190",
+            "BC200"
+          ]
+        },
+        {
+          "job": "BJ034",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC160",
+            "BC170",
+            "BC180",
+            "BC190",
+            "BC200"
+          ]
+        },
+        {
+          "job": "BJ035",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC160",
+            "BC170",
+            "BC180",
+            "BC190",
+            "BC200"
+          ]
+        },
+        {
+          "job": "BJ036",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC160",
+            "BC170",
+            "BC180",
+            "BC190",
+            "BC200"
+          ]
+        },
+        {
+          "job": "BJ037",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC160",
+            "BC170",
+            "BC180",
+            "BC190",
+            "BC200"
+          ]
+        },
+        {
+          "job": "BJ038",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC160",
+            "BC170",
+            "BC180",
+            "BC190",
+            "BC200"
+          ]
+        },
+        {
+          "job": "BJ039",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC160",
+            "BC170",
+            "BC180",
+            "BC190",
+            "BC200"
+          ]
+        },
+        {
+          "job": "BJ040",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC160",
+            "BC170",
+            "BC180",
+            "BC190",
+            "BC200"
+          ]
+        },
+        {
+          "job": "BJ041",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ042",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC236",
+            "BC238",
+            "BC246"
+          ]
+        },
+        {
+          "job": "BJ043",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ044",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ045",
+          "technical": 1.0,
+          "eligible": 0.22342676499592812,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC236",
+            "BC238",
+            "BC246"
+          ]
+        },
+        {
+          "job": "BJ046",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ047",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ048",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC236",
+            "BC238",
+            "BC246"
+          ]
+        },
+        {
+          "job": "BJ049",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ050",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ051",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC300",
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290"
+          ]
+        },
+        {
+          "job": "BJ052",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ053",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC300",
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290"
+          ]
+        },
+        {
+          "job": "BJ054",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC300",
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290"
+          ]
+        },
+        {
+          "job": "BJ055",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ056",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC300",
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290"
+          ]
+        },
+        {
+          "job": "BJ057",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ058",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ059",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ060",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        }
+      ]
+    },
+    "hybrid": {
+      "technical": 0.19343974612438292,
+      "eligible": 0.0894799153747943,
+      "eligible_jobs": 60,
+      "rows": [
+        {
+          "job": "BJ001",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC010",
+            "BC020",
+            "BC030",
+            "BC040",
+            "BC050"
+          ]
+        },
+        {
+          "job": "BJ002",
+          "technical": 0.8687949224876581,
+          "eligible": 0.43439746124382905,
+          "top5": [
+            "BC036",
+            "BC038",
+            "BC046",
+            "BC048",
+            "BC010"
+          ]
+        },
+        {
+          "job": "BJ003",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC010",
+            "BC020",
+            "BC030",
+            "BC040",
+            "BC050"
+          ]
+        },
+        {
+          "job": "BJ004",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC010",
+            "BC020",
+            "BC030",
+            "BC040",
+            "BC050"
+          ]
+        },
+        {
+          "job": "BJ005",
+          "technical": 0.8687949224876581,
+          "eligible": 0.43439746124382905,
+          "top5": [
+            "BC036",
+            "BC038",
+            "BC046",
+            "BC048",
+            "BC010"
+          ]
+        },
+        {
+          "job": "BJ006",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC010",
+            "BC020",
+            "BC030",
+            "BC040",
+            "BC050"
+          ]
+        },
+        {
+          "job": "BJ007",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC010",
+            "BC020",
+            "BC030",
+            "BC040",
+            "BC050"
+          ]
+        },
+        {
+          "job": "BJ008",
+          "technical": 0.8687949224876581,
+          "eligible": 0.43439746124382905,
+          "top5": [
+            "BC036",
+            "BC038",
+            "BC046",
+            "BC048",
+            "BC010"
+          ]
+        },
+        {
+          "job": "BJ009",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC010",
+            "BC020",
+            "BC030",
+            "BC040",
+            "BC050"
+          ]
+        },
+        {
+          "job": "BJ010",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC010",
+            "BC020",
+            "BC030",
+            "BC040",
+            "BC050"
+          ]
+        },
+        {
+          "job": "BJ011",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ012",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ013",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ014",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ015",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ016",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ017",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ018",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ019",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ020",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ021",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC110",
+            "BC120",
+            "BC130",
+            "BC140",
+            "BC150"
+          ]
+        },
+        {
+          "job": "BJ022",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC146",
+            "BC148",
+            "BC116",
+            "BC118",
+            "BC136"
+          ]
+        },
+        {
+          "job": "BJ023",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC110",
+            "BC120",
+            "BC130",
+            "BC140",
+            "BC150"
+          ]
+        },
+        {
+          "job": "BJ024",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC110",
+            "BC120",
+            "BC130",
+            "BC140",
+            "BC150"
+          ]
+        },
+        {
+          "job": "BJ025",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC146",
+            "BC148",
+            "BC116",
+            "BC118",
+            "BC136"
+          ]
+        },
+        {
+          "job": "BJ026",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC110",
+            "BC120",
+            "BC130",
+            "BC140",
+            "BC150"
+          ]
+        },
+        {
+          "job": "BJ027",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC110",
+            "BC120",
+            "BC130",
+            "BC140",
+            "BC150"
+          ]
+        },
+        {
+          "job": "BJ028",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC146",
+            "BC148",
+            "BC116",
+            "BC118",
+            "BC136"
+          ]
+        },
+        {
+          "job": "BJ029",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC110",
+            "BC120",
+            "BC130",
+            "BC140",
+            "BC150"
+          ]
+        },
+        {
+          "job": "BJ030",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC110",
+            "BC120",
+            "BC130",
+            "BC140",
+            "BC150"
+          ]
+        },
+        {
+          "job": "BJ031",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC160",
+            "BC170",
+            "BC180",
+            "BC190",
+            "BC200"
+          ]
+        },
+        {
+          "job": "BJ032",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC176",
+            "BC178",
+            "BC186",
+            "BC188",
+            "BC196"
+          ]
+        },
+        {
+          "job": "BJ033",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC160",
+            "BC170",
+            "BC180",
+            "BC190",
+            "BC200"
+          ]
+        },
+        {
+          "job": "BJ034",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC160",
+            "BC170",
+            "BC180",
+            "BC190",
+            "BC200"
+          ]
+        },
+        {
+          "job": "BJ035",
+          "technical": 1.0,
+          "eligible": 0.3421757737602427,
+          "top5": [
+            "BC176",
+            "BC178",
+            "BC186",
+            "BC188",
+            "BC196"
+          ]
+        },
+        {
+          "job": "BJ036",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC160",
+            "BC170",
+            "BC180",
+            "BC190",
+            "BC200"
+          ]
+        },
+        {
+          "job": "BJ037",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC160",
+            "BC170",
+            "BC180",
+            "BC190",
+            "BC200"
+          ]
+        },
+        {
+          "job": "BJ038",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC176",
+            "BC178",
+            "BC186",
+            "BC188",
+            "BC196"
+          ]
+        },
+        {
+          "job": "BJ039",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC160",
+            "BC170",
+            "BC180",
+            "BC190",
+            "BC200"
+          ]
+        },
+        {
+          "job": "BJ040",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC160",
+            "BC170",
+            "BC180",
+            "BC190",
+            "BC200"
+          ]
+        },
+        {
+          "job": "BJ041",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ042",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC226",
+            "BC228",
+            "BC206"
+          ]
+        },
+        {
+          "job": "BJ043",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ044",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ045",
+          "technical": 1.0,
+          "eligible": 0.22342676499592812,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC226",
+            "BC228",
+            "BC206"
+          ]
+        },
+        {
+          "job": "BJ046",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ047",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ048",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC226",
+            "BC228",
+            "BC206"
+          ]
+        },
+        {
+          "job": "BJ049",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ050",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC210",
+            "BC220",
+            "BC230",
+            "BC240",
+            "BC250"
+          ]
+        },
+        {
+          "job": "BJ051",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC300",
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290"
+          ]
+        },
+        {
+          "job": "BJ052",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ053",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC300",
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290"
+          ]
+        },
+        {
+          "job": "BJ054",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC300",
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290"
+          ]
+        },
+        {
+          "job": "BJ055",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ056",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC300",
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290"
+          ]
+        },
+        {
+          "job": "BJ057",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ058",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ059",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ060",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        }
+      ]
+    },
+    "default": {
+      "technical": 0.8934397461243829,
+      "eligible": 0.33160813360092967,
+      "eligible_jobs": 60,
+      "rows": [
+        {
+          "job": "BJ001",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC046",
+            "BC048",
+            "BC036",
+            "BC038",
+            "BC026"
+          ]
+        },
+        {
+          "job": "BJ002",
+          "technical": 0.8687949224876581,
+          "eligible": 0.43439746124382905,
+          "top5": [
+            "BC036",
+            "BC038",
+            "BC046",
+            "BC048",
+            "BC010"
+          ]
+        },
+        {
+          "job": "BJ003",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC046",
+            "BC048",
+            "BC036",
+            "BC038",
+            "BC026"
+          ]
+        },
+        {
+          "job": "BJ004",
+          "technical": 1.0,
+          "eligible": 0.6010536732502738,
+          "top5": [
+            "BC046",
+            "BC048",
+            "BC036",
+            "BC038",
+            "BC026"
+          ]
+        },
+        {
+          "job": "BJ005",
+          "technical": 0.8687949224876581,
+          "eligible": 0.43439746124382905,
+          "top5": [
+            "BC036",
+            "BC038",
+            "BC046",
+            "BC048",
+            "BC010"
+          ]
+        },
+        {
+          "job": "BJ006",
+          "technical": 1.0,
+          "eligible": 0.43439746124382905,
+          "top5": [
+            "BC046",
+            "BC048",
+            "BC036",
+            "BC038",
+            "BC026"
+          ]
+        },
+        {
+          "job": "BJ007",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC046",
+            "BC048",
+            "BC036",
+            "BC038",
+            "BC026"
+          ]
+        },
+        {
+          "job": "BJ008",
+          "technical": 0.8687949224876581,
+          "eligible": 0.43439746124382905,
+          "top5": [
+            "BC036",
+            "BC038",
+            "BC046",
+            "BC048",
+            "BC010"
+          ]
+        },
+        {
+          "job": "BJ009",
+          "technical": 1.0,
+          "eligible": 0.6010536732502738,
+          "top5": [
+            "BC046",
+            "BC048",
+            "BC036",
+            "BC038",
+            "BC026"
+          ]
+        },
+        {
+          "job": "BJ010",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC046",
+            "BC048",
+            "BC036",
+            "BC038",
+            "BC026"
+          ]
+        },
+        {
+          "job": "BJ011",
+          "technical": 1.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC096",
+            "BC098",
+            "BC086",
+            "BC088",
+            "BC056"
+          ]
+        },
+        {
+          "job": "BJ012",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ013",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC096",
+            "BC098",
+            "BC086",
+            "BC088",
+            "BC056"
+          ]
+        },
+        {
+          "job": "BJ014",
+          "technical": 1.0,
+          "eligible": 0.07550980911390262,
+          "top5": [
+            "BC096",
+            "BC098",
+            "BC086",
+            "BC088",
+            "BC056"
+          ]
+        },
+        {
+          "job": "BJ015",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ016",
+          "technical": 1.0,
+          "eligible": 0.43439746124382905,
+          "top5": [
+            "BC096",
+            "BC098",
+            "BC086",
+            "BC088",
+            "BC056"
+          ]
+        },
+        {
+          "job": "BJ017",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC096",
+            "BC098",
+            "BC086",
+            "BC088",
+            "BC056"
+          ]
+        },
+        {
+          "job": "BJ018",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ019",
+          "technical": 1.0,
+          "eligible": 0.07550980911390262,
+          "top5": [
+            "BC096",
+            "BC098",
+            "BC086",
+            "BC088",
+            "BC056"
+          ]
+        },
+        {
+          "job": "BJ020",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC096",
+            "BC098",
+            "BC086",
+            "BC088",
+            "BC056"
+          ]
+        },
+        {
+          "job": "BJ021",
+          "technical": 1.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC136",
+            "BC138",
+            "BC146",
+            "BC148",
+            "BC126"
+          ]
+        },
+        {
+          "job": "BJ022",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC146",
+            "BC148",
+            "BC116",
+            "BC118",
+            "BC136"
+          ]
+        },
+        {
+          "job": "BJ023",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC136",
+            "BC138",
+            "BC146",
+            "BC148",
+            "BC126"
+          ]
+        },
+        {
+          "job": "BJ024",
+          "technical": 1.0,
+          "eligible": 0.31834121936641585,
+          "top5": [
+            "BC136",
+            "BC138",
+            "BC146",
+            "BC148",
+            "BC126"
+          ]
+        },
+        {
+          "job": "BJ025",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC146",
+            "BC148",
+            "BC116",
+            "BC118",
+            "BC136"
+          ]
+        },
+        {
+          "job": "BJ026",
+          "technical": 1.0,
+          "eligible": 0.22342676499592812,
+          "top5": [
+            "BC136",
+            "BC138",
+            "BC146",
+            "BC148",
+            "BC126"
+          ]
+        },
+        {
+          "job": "BJ027",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC136",
+            "BC138",
+            "BC146",
+            "BC148",
+            "BC126"
+          ]
+        },
+        {
+          "job": "BJ028",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC146",
+            "BC148",
+            "BC116",
+            "BC118",
+            "BC136"
+          ]
+        },
+        {
+          "job": "BJ029",
+          "technical": 1.0,
+          "eligible": 0.2765732350040718,
+          "top5": [
+            "BC136",
+            "BC138",
+            "BC146",
+            "BC148",
+            "BC126"
+          ]
+        },
+        {
+          "job": "BJ030",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC136",
+            "BC138",
+            "BC146",
+            "BC148",
+            "BC126"
+          ]
+        },
+        {
+          "job": "BJ031",
+          "technical": 1.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC176",
+            "BC178",
+            "BC196",
+            "BC198",
+            "BC166"
+          ]
+        },
+        {
+          "job": "BJ032",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC176",
+            "BC178",
+            "BC186",
+            "BC188",
+            "BC196"
+          ]
+        },
+        {
+          "job": "BJ033",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC176",
+            "BC178",
+            "BC196",
+            "BC198",
+            "BC166"
+          ]
+        },
+        {
+          "job": "BJ034",
+          "technical": 1.0,
+          "eligible": 0.15782422623975725,
+          "top5": [
+            "BC176",
+            "BC178",
+            "BC196",
+            "BC198",
+            "BC166"
+          ]
+        },
+        {
+          "job": "BJ035",
+          "technical": 1.0,
+          "eligible": 0.3421757737602427,
+          "top5": [
+            "BC176",
+            "BC178",
+            "BC186",
+            "BC188",
+            "BC196"
+          ]
+        },
+        {
+          "job": "BJ036",
+          "technical": 1.0,
+          "eligible": 0.06560253875617089,
+          "top5": [
+            "BC176",
+            "BC178",
+            "BC196",
+            "BC198",
+            "BC166"
+          ]
+        },
+        {
+          "job": "BJ037",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC176",
+            "BC178",
+            "BC196",
+            "BC198",
+            "BC166"
+          ]
+        },
+        {
+          "job": "BJ038",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC176",
+            "BC178",
+            "BC186",
+            "BC188",
+            "BC196"
+          ]
+        },
+        {
+          "job": "BJ039",
+          "technical": 1.0,
+          "eligible": 0.15782422623975725,
+          "top5": [
+            "BC176",
+            "BC178",
+            "BC196",
+            "BC198",
+            "BC166"
+          ]
+        },
+        {
+          "job": "BJ040",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC176",
+            "BC178",
+            "BC196",
+            "BC198",
+            "BC166"
+          ]
+        },
+        {
+          "job": "BJ041",
+          "technical": 1.0,
+          "eligible": 0.4039197158623081,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC206",
+            "BC208",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ042",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC226",
+            "BC228",
+            "BC206"
+          ]
+        },
+        {
+          "job": "BJ043",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC206",
+            "BC208",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ044",
+          "technical": 1.0,
+          "eligible": 0.19342640361727081,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC206",
+            "BC208",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ045",
+          "technical": 1.0,
+          "eligible": 0.22342676499592812,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC226",
+            "BC228",
+            "BC206"
+          ]
+        },
+        {
+          "job": "BJ046",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC206",
+            "BC208",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ047",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC206",
+            "BC208",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ048",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC226",
+            "BC228",
+            "BC206"
+          ]
+        },
+        {
+          "job": "BJ049",
+          "technical": 1.0,
+          "eligible": 0.11859885638464811,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC206",
+            "BC208",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ050",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC206",
+            "BC208",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ051",
+          "technical": 1.0,
+          "eligible": 0.19342640361727081,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC286",
+            "BC288",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ052",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ053",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC286",
+            "BC288",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ054",
+          "technical": 1.0,
+          "eligible": 0.06560253875617089,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC286",
+            "BC288",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ055",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ056",
+          "technical": 1.0,
+          "eligible": 0.06560253875617089,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC286",
+            "BC288",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ057",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC286",
+            "BC288",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ058",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ059",
+          "technical": 1.0,
+          "eligible": 0.06560253875617089,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC286",
+            "BC288",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ060",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC286",
+            "BC288",
+            "BC276"
+          ]
+        }
+      ]
+    },
+    "selected": {
+      "technical": 0.8934397461243829,
+      "eligible": 0.33160813360092967,
+      "eligible_jobs": 60,
+      "rows": [
+        {
+          "job": "BJ001",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC046",
+            "BC048",
+            "BC036",
+            "BC038",
+            "BC026"
+          ]
+        },
+        {
+          "job": "BJ002",
+          "technical": 0.8687949224876581,
+          "eligible": 0.43439746124382905,
+          "top5": [
+            "BC036",
+            "BC038",
+            "BC046",
+            "BC048",
+            "BC010"
+          ]
+        },
+        {
+          "job": "BJ003",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC046",
+            "BC048",
+            "BC036",
+            "BC038",
+            "BC026"
+          ]
+        },
+        {
+          "job": "BJ004",
+          "technical": 1.0,
+          "eligible": 0.6010536732502738,
+          "top5": [
+            "BC046",
+            "BC048",
+            "BC036",
+            "BC038",
+            "BC026"
+          ]
+        },
+        {
+          "job": "BJ005",
+          "technical": 0.8687949224876581,
+          "eligible": 0.43439746124382905,
+          "top5": [
+            "BC036",
+            "BC038",
+            "BC046",
+            "BC048",
+            "BC010"
+          ]
+        },
+        {
+          "job": "BJ006",
+          "technical": 1.0,
+          "eligible": 0.43439746124382905,
+          "top5": [
+            "BC046",
+            "BC048",
+            "BC036",
+            "BC038",
+            "BC026"
+          ]
+        },
+        {
+          "job": "BJ007",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC046",
+            "BC048",
+            "BC036",
+            "BC038",
+            "BC026"
+          ]
+        },
+        {
+          "job": "BJ008",
+          "technical": 0.8687949224876581,
+          "eligible": 0.43439746124382905,
+          "top5": [
+            "BC036",
+            "BC038",
+            "BC046",
+            "BC048",
+            "BC010"
+          ]
+        },
+        {
+          "job": "BJ009",
+          "technical": 1.0,
+          "eligible": 0.6010536732502738,
+          "top5": [
+            "BC046",
+            "BC048",
+            "BC036",
+            "BC038",
+            "BC026"
+          ]
+        },
+        {
+          "job": "BJ010",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC046",
+            "BC048",
+            "BC036",
+            "BC038",
+            "BC026"
+          ]
+        },
+        {
+          "job": "BJ011",
+          "technical": 1.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC096",
+            "BC098",
+            "BC086",
+            "BC088",
+            "BC056"
+          ]
+        },
+        {
+          "job": "BJ012",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ013",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC096",
+            "BC098",
+            "BC086",
+            "BC088",
+            "BC056"
+          ]
+        },
+        {
+          "job": "BJ014",
+          "technical": 1.0,
+          "eligible": 0.07550980911390262,
+          "top5": [
+            "BC096",
+            "BC098",
+            "BC086",
+            "BC088",
+            "BC056"
+          ]
+        },
+        {
+          "job": "BJ015",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ016",
+          "technical": 1.0,
+          "eligible": 0.43439746124382905,
+          "top5": [
+            "BC096",
+            "BC098",
+            "BC086",
+            "BC088",
+            "BC056"
+          ]
+        },
+        {
+          "job": "BJ017",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC096",
+            "BC098",
+            "BC086",
+            "BC088",
+            "BC056"
+          ]
+        },
+        {
+          "job": "BJ018",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC060",
+            "BC070",
+            "BC080",
+            "BC090",
+            "BC100"
+          ]
+        },
+        {
+          "job": "BJ019",
+          "technical": 1.0,
+          "eligible": 0.07550980911390262,
+          "top5": [
+            "BC096",
+            "BC098",
+            "BC086",
+            "BC088",
+            "BC056"
+          ]
+        },
+        {
+          "job": "BJ020",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC096",
+            "BC098",
+            "BC086",
+            "BC088",
+            "BC056"
+          ]
+        },
+        {
+          "job": "BJ021",
+          "technical": 1.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC136",
+            "BC138",
+            "BC146",
+            "BC148",
+            "BC126"
+          ]
+        },
+        {
+          "job": "BJ022",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC146",
+            "BC148",
+            "BC116",
+            "BC118",
+            "BC136"
+          ]
+        },
+        {
+          "job": "BJ023",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC136",
+            "BC138",
+            "BC146",
+            "BC148",
+            "BC126"
+          ]
+        },
+        {
+          "job": "BJ024",
+          "technical": 1.0,
+          "eligible": 0.31834121936641585,
+          "top5": [
+            "BC136",
+            "BC138",
+            "BC146",
+            "BC148",
+            "BC126"
+          ]
+        },
+        {
+          "job": "BJ025",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC146",
+            "BC148",
+            "BC116",
+            "BC118",
+            "BC136"
+          ]
+        },
+        {
+          "job": "BJ026",
+          "technical": 1.0,
+          "eligible": 0.22342676499592812,
+          "top5": [
+            "BC136",
+            "BC138",
+            "BC146",
+            "BC148",
+            "BC126"
+          ]
+        },
+        {
+          "job": "BJ027",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC136",
+            "BC138",
+            "BC146",
+            "BC148",
+            "BC126"
+          ]
+        },
+        {
+          "job": "BJ028",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC146",
+            "BC148",
+            "BC116",
+            "BC118",
+            "BC136"
+          ]
+        },
+        {
+          "job": "BJ029",
+          "technical": 1.0,
+          "eligible": 0.2765732350040718,
+          "top5": [
+            "BC136",
+            "BC138",
+            "BC146",
+            "BC148",
+            "BC126"
+          ]
+        },
+        {
+          "job": "BJ030",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC136",
+            "BC138",
+            "BC146",
+            "BC148",
+            "BC126"
+          ]
+        },
+        {
+          "job": "BJ031",
+          "technical": 1.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC176",
+            "BC178",
+            "BC196",
+            "BC198",
+            "BC166"
+          ]
+        },
+        {
+          "job": "BJ032",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC176",
+            "BC178",
+            "BC186",
+            "BC188",
+            "BC196"
+          ]
+        },
+        {
+          "job": "BJ033",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC176",
+            "BC178",
+            "BC196",
+            "BC198",
+            "BC166"
+          ]
+        },
+        {
+          "job": "BJ034",
+          "technical": 1.0,
+          "eligible": 0.15782422623975725,
+          "top5": [
+            "BC176",
+            "BC178",
+            "BC196",
+            "BC198",
+            "BC166"
+          ]
+        },
+        {
+          "job": "BJ035",
+          "technical": 1.0,
+          "eligible": 0.3421757737602427,
+          "top5": [
+            "BC176",
+            "BC178",
+            "BC186",
+            "BC188",
+            "BC196"
+          ]
+        },
+        {
+          "job": "BJ036",
+          "technical": 1.0,
+          "eligible": 0.06560253875617089,
+          "top5": [
+            "BC176",
+            "BC178",
+            "BC196",
+            "BC198",
+            "BC166"
+          ]
+        },
+        {
+          "job": "BJ037",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC176",
+            "BC178",
+            "BC196",
+            "BC198",
+            "BC166"
+          ]
+        },
+        {
+          "job": "BJ038",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC176",
+            "BC178",
+            "BC186",
+            "BC188",
+            "BC196"
+          ]
+        },
+        {
+          "job": "BJ039",
+          "technical": 1.0,
+          "eligible": 0.15782422623975725,
+          "top5": [
+            "BC176",
+            "BC178",
+            "BC196",
+            "BC198",
+            "BC166"
+          ]
+        },
+        {
+          "job": "BJ040",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC176",
+            "BC178",
+            "BC196",
+            "BC198",
+            "BC166"
+          ]
+        },
+        {
+          "job": "BJ041",
+          "technical": 1.0,
+          "eligible": 0.4039197158623081,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC206",
+            "BC208",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ042",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC226",
+            "BC228",
+            "BC206"
+          ]
+        },
+        {
+          "job": "BJ043",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC206",
+            "BC208",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ044",
+          "technical": 1.0,
+          "eligible": 0.19342640361727081,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC206",
+            "BC208",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ045",
+          "technical": 1.0,
+          "eligible": 0.22342676499592812,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC226",
+            "BC228",
+            "BC206"
+          ]
+        },
+        {
+          "job": "BJ046",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC206",
+            "BC208",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ047",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC206",
+            "BC208",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ048",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC226",
+            "BC228",
+            "BC206"
+          ]
+        },
+        {
+          "job": "BJ049",
+          "technical": 1.0,
+          "eligible": 0.11859885638464811,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC206",
+            "BC208",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ050",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC216",
+            "BC218",
+            "BC206",
+            "BC208",
+            "BC236"
+          ]
+        },
+        {
+          "job": "BJ051",
+          "technical": 1.0,
+          "eligible": 0.19342640361727081,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC286",
+            "BC288",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ052",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ053",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC286",
+            "BC288",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ054",
+          "technical": 1.0,
+          "eligible": 0.06560253875617089,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC286",
+            "BC288",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ055",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ056",
+          "technical": 1.0,
+          "eligible": 0.06560253875617089,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC286",
+            "BC288",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ057",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC286",
+            "BC288",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ058",
+          "technical": 0.0,
+          "eligible": 0.0,
+          "top5": [
+            "BC260",
+            "BC270",
+            "BC280",
+            "BC290",
+            "BC300"
+          ]
+        },
+        {
+          "job": "BJ059",
+          "technical": 1.0,
+          "eligible": 0.06560253875617089,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC286",
+            "BC288",
+            "BC276"
+          ]
+        },
+        {
+          "job": "BJ060",
+          "technical": 1.0,
+          "eligible": 0.5,
+          "top5": [
+            "BC256",
+            "BC258",
+            "BC286",
+            "BC288",
+            "BC276"
+          ]
+        }
+      ]
+    }
+  },
+  "stress": [
+    {
+      "skill": "Python",
+      "variant": "original",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.7883803889783583
+    },
+    {
+      "skill": "Python",
+      "variant": "first person",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.7883803889783583
+    },
+    {
+      "skill": "Python",
+      "variant": "passive",
+      "rank": 3,
+      "evidence": 0.25,
+      "score": 0.30771164001472784
+    },
+    {
+      "skill": "Python",
+      "variant": "line wrap",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.7883803889783583
+    },
+    {
+      "skill": "Python",
+      "variant": "contact A",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.7883803889783583
+    },
+    {
+      "skill": "Python",
+      "variant": "contact B",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.7883803889783583
+    },
+    {
+      "skill": "SQL",
+      "variant": "original",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.792878963861104
+    },
+    {
+      "skill": "SQL",
+      "variant": "first person",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.792878963861104
+    },
+    {
+      "skill": "SQL",
+      "variant": "passive",
+      "rank": 3,
+      "evidence": 0.25,
+      "score": 0.31231775136240314
+    },
+    {
+      "skill": "SQL",
+      "variant": "line wrap",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.792878963861104
+    },
+    {
+      "skill": "SQL",
+      "variant": "contact A",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.792878963861104
+    },
+    {
+      "skill": "SQL",
+      "variant": "contact B",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.792878963861104
+    },
+    {
+      "skill": "AWS",
+      "variant": "original",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8008497164281568
+    },
+    {
+      "skill": "AWS",
+      "variant": "first person",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8008497164281568
+    },
+    {
+      "skill": "AWS",
+      "variant": "passive",
+      "rank": 3,
+      "evidence": 0.25,
+      "score": 0.3146314829731781
+    },
+    {
+      "skill": "AWS",
+      "variant": "line wrap",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8008497164281568
+    },
+    {
+      "skill": "AWS",
+      "variant": "contact A",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8008497164281568
+    },
+    {
+      "skill": "AWS",
+      "variant": "contact B",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8008497164281568
+    },
+    {
+      "skill": "Kafka",
+      "variant": "original",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8117688060435019
+    },
+    {
+      "skill": "Kafka",
+      "variant": "first person",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8117688060435019
+    },
+    {
+      "skill": "Kafka",
+      "variant": "passive",
+      "rank": 3,
+      "evidence": 0.25,
+      "score": 0.3227204218650658
+    },
+    {
+      "skill": "Kafka",
+      "variant": "line wrap",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8117688060435019
+    },
+    {
+      "skill": "Kafka",
+      "variant": "contact A",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8117688060435019
+    },
+    {
+      "skill": "Kafka",
+      "variant": "contact B",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8117688060435019
+    },
+    {
+      "skill": "Docker",
+      "variant": "original",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8219786212476454
+    },
+    {
+      "skill": "Docker",
+      "variant": "first person",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8219786212476454
+    },
+    {
+      "skill": "Docker",
+      "variant": "passive",
+      "rank": 3,
+      "evidence": 0.25,
+      "score": 0.3329511508489449
+    },
+    {
+      "skill": "Docker",
+      "variant": "line wrap",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8219786212476454
+    },
+    {
+      "skill": "Docker",
+      "variant": "contact A",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8219786212476454
+    },
+    {
+      "skill": "Docker",
+      "variant": "contact B",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8219786212476454
+    },
+    {
+      "skill": "Grafana",
+      "variant": "original",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8126061395438872
+    },
+    {
+      "skill": "Grafana",
+      "variant": "first person",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8126061395438872
+    },
+    {
+      "skill": "Grafana",
+      "variant": "passive",
+      "rank": 3,
+      "evidence": 0.25,
+      "score": 0.3216571882510979
+    },
+    {
+      "skill": "Grafana",
+      "variant": "line wrap",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8126061395438872
+    },
+    {
+      "skill": "Grafana",
+      "variant": "contact A",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8126061395438872
+    },
+    {
+      "skill": "Grafana",
+      "variant": "contact B",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8126061395438872
+    },
+    {
+      "skill": "Rust",
+      "variant": "original",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8150804222258291
+    },
+    {
+      "skill": "Rust",
+      "variant": "first person",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8150804222258291
+    },
+    {
+      "skill": "Rust",
+      "variant": "passive",
+      "rank": 3,
+      "evidence": 0.25,
+      "score": 0.3273534760022957
+    },
+    {
+      "skill": "Rust",
+      "variant": "line wrap",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8150804222258291
+    },
+    {
+      "skill": "Rust",
+      "variant": "contact A",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8150804222258291
+    },
+    {
+      "skill": "Rust",
+      "variant": "contact B",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8150804222258291
+    },
+    {
+      "skill": "React",
+      "variant": "original",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8041951701673231
+    },
+    {
+      "skill": "React",
+      "variant": "first person",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8041951701673231
+    },
+    {
+      "skill": "React",
+      "variant": "passive",
+      "rank": 3,
+      "evidence": 0.25,
+      "score": 0.3126933440709908
+    },
+    {
+      "skill": "React",
+      "variant": "line wrap",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8041951701673231
+    },
+    {
+      "skill": "React",
+      "variant": "contact A",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8041951701673231
+    },
+    {
+      "skill": "React",
+      "variant": "contact B",
+      "rank": 1,
+      "evidence": 1.0,
+      "score": 0.8041951701673231
+    }
+  ],
+  "statuses": {
+    "conflicting evidence": 90,
+    "mentioned": 780,
+    "missing evidence": 5730
+  }
+}

@@ -1,5 +1,12 @@
 # EvidenceGuard changelog
 
+## Validation and resilience
+
+- Added two 18,000-pair local comparisons with domain-separated weight selection, tie-aware metrics, blind packets and writing-style probes.
+- Added optional local PDF OCR, multi-file code citations and candidate clarification in comparisons.
+- Added rules v3, capped opt-in provider retries, local role gates, retention controls and aggregate counters.
+- Published [measurements and unresolved risks](docs/VALIDATION.md), including the 432-scenario onboarding replay and local concurrency exercise.
+
 ## Shared workspaces and research replay
 
 - Connected the 60-role catalog and preference planner to clarified résumé findings. Added a reproducible 108-scenario replay.

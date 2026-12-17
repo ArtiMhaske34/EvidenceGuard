@@ -8,7 +8,7 @@ from beyondmatch.core.onboarding import question_plan
 import re
 
 from beyondmatch.core.matching import relevance
-from evidenceguard import evidence_profile, match_requirement, requirements
+from evidenceguard import DEMONSTRATION, evidence_profile, match_requirement, requirements
 
 DEFAULT_EVIDENCE_WEIGHT = .65
 DEMO_JOB = "Required:\nAWS\nPreferred:\nPython"
@@ -34,16 +34,25 @@ class Profile:
     artifacts: dict = field(default_factory=dict)
 
 
-def score_findings(findings):
+def score_findings(findings, mention=.25):
     weighted, total = 0., 0
     for finding in findings:
         if finding["kind"] != "technical":
             continue
         weight = 1 if finding["priority"] == "preferred" else 2
-        value = {"documented": 1., "mentioned": .25}.get(finding["status"], 0.)
+        value = {"documented": 1., "mentioned": mention}.get(finding["status"], 0.)
         weighted += weight * value
         total += weight
     return weighted / total if total else None
+
+
+def retrieval_text(sources):
+    categories = {"project", "academic-project", "personal-project", "industry-project",
+                  "employment", "internship", "self-reported", "learning"}
+    return re.sub(r"[.!?](?=\s|$)", "", " ".join(
+        re.sub(r"^I\s+", "", source.quote, flags=re.I) if DEMONSTRATION.search(source.quote)
+        else source.quote for source in sources if source.category in categories
+    ))
 
 
 def rank_profiles(job, profiles, method="evidence", evidence_weight=DEFAULT_EVIDENCE_WEIGHT, qualification="", alternative=""):
@@ -57,12 +66,7 @@ def rank_profiles(job, profiles, method="evidence", evidence_weight=DEFAULT_EVID
         sources = evidence_profile(candidate.resume, candidate.confirmed, candidate.references)
         matches = [match_requirement(req, sources) for req in reqs]
         findings.append(matches)
-        # Leave contact, education, and unclassified sections out of the retrieval corpus.
-        safe_categories = {"project", "academic-project", "personal-project", "industry-project",
-                           "employment", "internship", "self-reported", "learning"}
-        documents.append(re.sub(r"[.!?](?=\s|$)", "", " ".join(
-            source.quote for source in sources if source.category in safe_categories
-        )))
+        documents.append(retrieval_text(sources))
     query = " ".join(req["target"] for req in reqs if req["kind"] == "technical")
     keyword, semantic = relevance(query, documents, cache=False, semantic=method != "lexical")
     rows = []
@@ -81,6 +85,8 @@ def rank_profiles(job, profiles, method="evidence", evidence_weight=DEFAULT_EVID
         rows.append({"id": candidate.id, "score": score, "lexical": keyword[index],
                      "semantic": dense, "evidence": evidence, "review_required": unresolved,
                      "requirements": matches,
+                     "clarify": [m["text"] for m in matches if m["kind"] == "technical"
+                                 and m["status"] != "documented"],
                      "graph": artifact_links(reqs, matches, candidate.artifacts),
                      "qualification": qualification_check(candidate, qualification, alternative)})
     actual = method
