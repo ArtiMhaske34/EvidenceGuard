@@ -4,6 +4,8 @@ EvidenceGuard is an independent research prototype for AI-assisted application r
 
 **Measured reliability improvement.** On a 30-case synthetic regression benchmark, unsupported-claim misses fell from 13 to 5 with rules v2. Unsafe approvals stayed at 0 of 22 unsupported cases. [Evaluation results and methodology](docs/RELIABILITY_EVALUATION.md)
 
+**Live Gemini pilot.** Three of ten synthetic cases returned validated replies, including one correctly flagged contradiction. The other seven requests returned HTTP 503 or timed out. [Case results and limitations](docs/GEMINI_PILOT.md)
+
 ## Related project
 
 [BeyondMatch](beyondmatch/README.md) is a companion Streamlit prototype for recruitment matching, evidence review, and adaptive onboarding. Its [benchmark report](beyondmatch/docs/local_improvements.md) summarizes the synthetic evaluation and local setup.
