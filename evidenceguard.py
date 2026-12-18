@@ -293,11 +293,36 @@ def configured_model():
     return os.getenv("EVIDENCEGUARD_MODEL", "").strip() or DEFAULT_GEMINI_MODEL
 
 
+class MissingGeminiKey(ValueError):
+    pass
+
+
+def review_error(error):
+    if isinstance(error, MissingGeminiKey):
+        return "Gemini key missing. Restart the Windows server with start-gemini.ps1 or set GEMINI_API_KEY before startup."
+    if isinstance(error, HTTPError):
+        details = {
+            400: "Check the API key, model and request settings.",
+            401: "Check the API key.",
+            403: "Check API key permissions and model access.",
+            404: "Check the configured model name.",
+            429: "Rate or quota limit reached. Check your quota before retrying.",
+        }
+        message = details.get(error.code, "Service unavailable. Try again later." if error.code >= 500
+                              else "Request rejected. Check the server configuration.")
+        return f"Gemini HTTP {error.code}. {message}"
+    if isinstance(error, TimeoutError):
+        return "Gemini timed out. Try again later."
+    if isinstance(error, OSError):
+        return "Could not reach Gemini. Check the server's internet connection."
+    return "Gemini response failed format, claim or citation validation. Review the draft and source."
+
+
 def gemini_json(system, data, schema, *, model=None):
     key = os.getenv("GEMINI_API_KEY")
     model = model or configured_model()
-    if not key:
-        raise ValueError("Gemini credentials are required.")
+    if not key or not key.strip():
+        raise MissingGeminiKey("Gemini credentials are required.")
     body = dict(systemInstruction={"parts": [{"text": system}]},
                 contents=[{"parts": [{"text": json.dumps(data)}]}],
                 generationConfig={"temperature": 0, "responseMimeType": "application/json",
@@ -455,8 +480,8 @@ def verify(draft, evidence, source_id, allow_model=False, provider=gemini_claims
             reason = ("Review the model's claim findings. Semantic approval is experimental."
                       if all(claim["verdict"] == "SUPPORTED" for claim in claims)
                       else "Review the highlighted claim findings.")
-        except (ValueError, TypeError, KeyError, IndexError, OSError, URLError):
-            verdict, reason = "UNCERTAIN", "Semantic review was unavailable or returned invalid citations or claims."
+        except (ValueError, TypeError, KeyError, IndexError, OSError) as error:
+            verdict, reason = "UNCERTAIN", review_error(error)
     else:
         verdict, reason = "UNCERTAIN", "This wording changes meaning outside the reviewed local rules."
     if not claims:

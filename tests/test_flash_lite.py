@@ -72,3 +72,28 @@ def test_published_comparison_matches_reference():
         measured = metrics(rows)
         assert measured["counts"] == summary["counts"]
         assert measured["exact_verdict"] == summary["exact_verdict"]
+
+
+@pytest.mark.parametrize(("error", "message"), [
+    (HTTPError("test", 429, "private", {}, None), "quota"),
+    (HTTPError("test", 503, "private", {}, None), "503"),
+    (TimeoutError("private"), "timed out"),
+    (ValueError("private"), "validation"),
+])
+def test_review_failure_explains_cause_without_leaking_data(error, message):
+    def fail(*args):
+        raise error
+
+    evidence = eg.evidence_profile("Projects\nExplored prompt evaluation.")
+    result = eg.verify("Designed an evaluation framework.", evidence, evidence[0].id, True, fail)
+    assert result["verdict"] == "UNCERTAIN"
+    assert message in result["reason"]
+    assert "private" not in str(result)
+
+
+def test_missing_key_gives_startup_guidance(monkeypatch):
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    evidence = eg.evidence_profile("Projects\nExplored prompt evaluation.")
+    result = eg.verify("Designed an evaluation framework.", evidence, evidence[0].id, True)
+    assert result["verdict"] == "UNCERTAIN"
+    assert "start-gemini.ps1" in result["reason"]
