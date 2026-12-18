@@ -44,19 +44,42 @@ Start the app and open [Recruiter Studio](http://127.0.0.1:8765/recruiter). Load
 
 ## Run
 
-Python 3.12 is the tested runtime. From the repository root in PowerShell:
+### First-time setup
+
+Use Python 3.12 and open PowerShell in the repository root.
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+Choose one startup command below. If the server is already running, press **Ctrl+C** in its terminal before switching modes.
+
+### Start with Gemini on Windows
+
+```powershell
+.\start-gemini.ps1
+```
+
+The [launcher](start-gemini.ps1) uses `GEMINI_API_KEY` if supplied. Otherwise it reads the encrypted key at `%LOCALAPPDATA%\EvidenceGuard\gemini-key.dpapi` under the Windows account that saved it. It restores the previous environment on exit. Keep credentials out of the repository.
+
+Open [EvidenceGuard](http://127.0.0.1:8765), select a source, tick the Gemini checkbox and click **Verify rewrite**. Local rules run first. If they cannot decide, the app sends the draft and selected source to `gemini-3.5-flash-lite` for that request. The result shows which path ran. Try synthetic text first.
+
+The launcher retries once for HTTP 502, 503 or 504. To disable retries, run `$env:EVIDENCEGUARD_RETRIES = "0"` before startup. Set `EVIDENCEGUARD_MODEL` only to override the default model.
+
+### Start locally without a Gemini key
+
+```powershell
 .\.venv\Scripts\python.exe -m uvicorn server:app --host 127.0.0.1 --port 8765 --no-access-log
 ```
+
+Leave the Gemini checkbox unchecked for local verification. Use a single loopback worker and keep the server off shared networks.
+
+### Try the app
 
 Open [the local application](http://127.0.0.1:8765). Use **Load example**, or paste the [synthetic resume](fixtures/resume.txt) and [job description](fixtures/job.txt). Put one job requirement on each line and use **Required:** and **Preferred:** headings where appropriate. Check the extracted text before analyzing a PDF or DOCX. Editing extracted text switches its references to line numbers.
 
 Open the [Engineering Lab](http://127.0.0.1:8765/lab) to inspect the published synthetic runs. Select an experiment, compare both arms, and filter the case explorer. Export the measured report as JSON. The lab reports offline runs separately from pending live and participant experiments.
-
-The default workflow runs locally. For experimental semantic review, set `GEMINI_API_KEY` in the server environment before startup. Gemini defaults to `gemini-3.5-flash-lite`. Set `EVIDENCEGUARD_MODEL` only to override it. The checkbox authorizes sending the draft and selected source text to Gemini for that verification request. Test with synthetic text first. Use a single loopback worker. Keep that server off shared networks.
 
 Optional feedback is saved in `feedback.sqlite3`, configurable with `EVIDENCEGUARD_DB`. The browser stores the pseudonymous ID used to delete that browser's records. Use **Delete my saved feedback** before clearing site storage. The database includes any comments explicitly submitted. Leave personal details out of comments. Uploaded content, job text, and drafts are held for the request and current browser session. The app does not write them to the feedback database.
 

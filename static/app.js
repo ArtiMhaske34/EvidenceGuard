@@ -426,6 +426,11 @@ el("verify").onclick = async () => {
     el("verdict").replaceChildren();
     el("verdict").dataset.result = result.verdict;
     add(el("verdict"), "h3", result.state);
+    if (request.allow_model) {
+      add(el("verdict"), "p", result.mode === "model"
+        ? "Gemini review requested · " + result.model_version
+        : "Local rules handled this check. No draft was sent to Gemini.");
+    }
     add(el("verdict"), "p", result.reason);
     showWordingChanges(el("verdict"), el("original").textContent, request.draft);
     const ordered = [...result.claims].sort((a, b) => Number(a.verdict === "SUPPORTED") - Number(b.verdict === "SUPPORTED"));
