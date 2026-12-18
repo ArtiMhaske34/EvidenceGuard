@@ -4,16 +4,19 @@ import hashlib
 import json
 import os
 from pathlib import Path
-from time import perf_counter
+from datetime import datetime, timezone
+from time import perf_counter, sleep
 
 from evaluate import ROOT, metrics, run
-from evidenceguard import (PROMPT_VERSION, VERIFIER_VERSION, evidence_profile,
+from evidenceguard import (PROMPT_VERSION, configured_model, VERIFIER_VERSION, evidence_profile,
                            gemini_claim_response, validate_claims, verify)
 
 
-def compare(cases, model, provider=gemini_claim_response):
+def compare(cases, model, provider=gemini_claim_response, *, interval=0, checkpoint=None):
     arms = {"local": [], "gemini": [], "guarded": []}
-    for case in cases:
+    for index, case in enumerate(cases):
+        if index and interval:
+            sleep(interval)
         draft = case["draft"]
         profile = evidence_profile("Projects\n" + case["source"])
         source = profile[0]
@@ -36,6 +39,8 @@ def compare(cases, model, provider=gemini_claim_response):
             provider_result.update(status="validated", claims=claims)
         except (ValueError, OSError, TypeError, IndexError, KeyError) as error:
             provider_result["error"] = type(error).__name__
+            if getattr(error, "code", None):
+                provider_result["http_status"] = error.code
         model_ms = (perf_counter() - started)*1000
         started = perf_counter()
         guarded_result = verify(draft, profile, source.id, allow_model=True,
@@ -47,6 +52,8 @@ def compare(cases, model, provider=gemini_claim_response):
         arms["gemini"].append(dict(row, actual=model_verdict, latency_ms=model_ms, provider=provider_result))
         arms["guarded"].append(dict(row, actual=guarded_result["verdict"], latency_ms=guarded_ms,
                                    provider_required=use_model))
+        if checkpoint:
+            checkpoint({name: arm[-1] for name, arm in arms.items()})
     summaries = {}
     calls = [row["provider"] for row in arms["gemini"]]
     for name, rows in arms.items():
@@ -65,13 +72,27 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--split", choices=("development", "heldout"), default="heldout")
     parser.add_argument("--limit", type=int, choices=range(1,31), default=30, metavar="1-30")
+    parser.add_argument("--interval", type=int, default=5, choices=range(61), metavar="0-60")
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
-    model = os.getenv("EVIDENCEGUARD_MODEL")
-    if not os.getenv("GEMINI_API_KEY") or not model:
-        parser.error("Configure GEMINI_API_KEY and EVIDENCEGUARD_MODEL in the process environment.")
-    with args.output.open("x", encoding="utf-8") as output:
-        result = compare(run(args.split)["cases"][:args.limit], model)
+    model = configured_model()
+    if args.output.suffix.lower() != ".json":
+        parser.error("Choose a new .json output file. The matching .jsonl stores each completed case.")
+    if args.output.with_suffix(".jsonl").exists():
+        parser.error("A checkpoint already exists. Choose a new output name.")
+    if not os.getenv("GEMINI_API_KEY"):
+        parser.error("Configure GEMINI_API_KEY in the process environment.")
+    os.environ["EVIDENCEGUARD_RETRIES"] = "0"
+    started = datetime.now(timezone.utc).isoformat()
+    with args.output.open("x", encoding="utf-8") as output, \
+            args.output.with_suffix(".jsonl").open("x", encoding="utf-8") as log:
+        def save(row):
+            print(json.dumps(row), file=log, flush=True)
+            print(row["gemini"]["id"], row["gemini"]["provider"]["status"], flush=True)
+
+        result = compare(run(args.split)["cases"][:args.limit], model, interval=args.interval, checkpoint=save)
+        result.update(started_utc=started, finished_utc=datetime.now(timezone.utc).isoformat(),
+                      interval_seconds=args.interval, retries=0)
         result.update(split=args.split, data_sha256=hashlib.sha256((ROOT/f"{args.split}.tsv").read_bytes()).hexdigest(),
                       labels="author-labelled synthetic")
         json.dump(result, output, indent=2)

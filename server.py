@@ -19,7 +19,7 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, ConfigDict, Field
 
 from documents import MAX_FILE, MAX_TEXT, extract
-from evidenceguard import analyze, evidence_profile, verify
+from evidenceguard import configured_model, analyze, evidence_profile, verify
 from recruitment import DEFAULT_EVIDENCE_WEIGHT, DEMO, DEMO_JOB, Profile, rank_profiles, synthetic_opportunities
 
 
@@ -380,7 +380,7 @@ def feedback_db():
 def add_feedback(item: Feedback):
     from evidenceguard import PROMPT_VERSION
 
-    model = (os.getenv("EVIDENCEGUARD_MODEL") or "unconfigured") if item.mode == "model" else "local"
+    model = configured_model() if item.mode == "model" else "local"
     with closing(feedback_db()) as db, db:
         db.execute("""INSERT INTO feedback
             (session,suggestion,useful,reason,comment,verdict,correction,prompt,model)

@@ -1,4 +1,6 @@
-# EvidenceGuard evaluation snapshot
+# Historical Gemini pilot
+
+For the current model, see the [30-case Gemini 3.5 Flash-Lite comparison](GEMINI_FLASH_LITE.md).
 
 ## Measured reliability improvement
 

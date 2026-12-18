@@ -6,7 +6,7 @@ import time
 from pathlib import Path
 
 from evaluate import ROOT, run
-from evidenceguard import PROMPT_VERSION, evidence_profile, gemini_claim_response, gemini_json, verify
+from evidenceguard import configured_model, PROMPT_VERSION, evidence_profile, gemini_claim_response, gemini_json, verify
 from routing_eval import model_verdict
 
 
@@ -78,7 +78,7 @@ def compare_case(case, clarification=None):
     if grounded["status"] == "completed":
         calls = []
         structured = timed(lambda: {"verdict": model_verdict(
-            grounded["output"]["draft"], profile[0], os.environ["EVIDENCEGUARD_MODEL"],
+            grounded["output"]["draft"], profile[0], configured_model(),
             gemini_claim_response, calls)})
         structured["calls"] = calls
     guarded = verify_generation(grounded, profile, "E2")
@@ -107,8 +107,8 @@ def main():
     parser.add_argument("--clarified-only", action="store_true",
                         help="Run all four approaches on the cases with a fixed clarification.")
     args = parser.parse_args()
-    if not os.getenv("GEMINI_API_KEY") or not os.getenv("EVIDENCEGUARD_MODEL"):
-        parser.error("Set GEMINI_API_KEY and EVIDENCEGUARD_MODEL before running the live comparison.")
+    if not os.getenv("GEMINI_API_KEY"):
+        parser.error("Set GEMINI_API_KEY before running the live comparison.")
     clarifications = json.loads((ROOT / "clarifications.v1.json").read_text(encoding="utf-8"))
     cases = run(args.split)["cases"]
     if args.clarified_only:
@@ -117,7 +117,7 @@ def main():
     # Open exclusively so interrupted runs keep previous output and a retry cannot overwrite it.
     with args.output.open("x", encoding="utf-8") as output:
         metadata = dict(split=args.split, prompt_version=PROMPT_VERSION, source="synthetic",
-                        configured_model=os.environ["EVIDENCEGUARD_MODEL"], grading="pending")
+                        configured_model=configured_model(), grading="pending")
         output.write(json.dumps(metadata) + "\n")
         for case in cases:
             output.write(json.dumps(compare_case(case, clarifications.get(case["id"]))) + "\n")

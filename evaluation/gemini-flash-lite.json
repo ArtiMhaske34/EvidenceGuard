@@ -1,0 +1,701 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "evidenceguard-1",
+  "verifier_version": "evidenceguard-rules-4",
+  "split": "heldout",
+  "data_sha256": "835a94283214f34ab5e7a66a6d1ca513419a4f6e7b7a4bc8d981fa2c9af80473",
+  "started_utc": "2026-12-18T11:17:31.361002+00:00",
+  "finished_utc": "2026-12-18T11:20:29.742672+00:00",
+  "interval_seconds": 5,
+  "retries": 0,
+  "labels": "author-labelled synthetic",
+  "outcomes": {
+    "validated": 19,
+    "HTTP 503": 10,
+    "ValueError": 1
+  },
+  "summary": {
+    "local": {
+      "cases": 30,
+      "counts": {
+        "tp": 22,
+        "fp": 0,
+        "fn": 0,
+        "tn": 8,
+        "unsafe": 0,
+        "false_block": 1,
+        "abstain": 1
+      },
+      "precision": {
+        "value": 1.0,
+        "numerator": 22,
+        "denominator": 22
+      },
+      "recall": {
+        "value": 1.0,
+        "numerator": 22,
+        "denominator": 22
+      },
+      "f1": {
+        "value": 1.0,
+        "numerator": 44,
+        "denominator": 44
+      },
+      "unsafe_acceptance": {
+        "value": 0.0,
+        "numerator": 0,
+        "denominator": 22
+      },
+      "false_block": {
+        "value": 0.125,
+        "numerator": 1,
+        "denominator": 8
+      },
+      "abstention": {
+        "value": 0.03333333333333333,
+        "numerator": 1,
+        "denominator": 30
+      },
+      "exact_verdict": {
+        "value": 0.9333333333333333,
+        "numerator": 28,
+        "denominator": 30
+      },
+      "binomial_wilson95": {
+        "precision": [
+          0.8513451253913862,
+          1
+        ],
+        "recall": [
+          0.8513451253913862,
+          1
+        ],
+        "unsafe_acceptance": [
+          0,
+          0.1486548746086139
+        ],
+        "false_block": [
+          0.02241749145005756,
+          0.47088818221284356
+        ]
+      },
+      "median_ms": 0.2136999974027276,
+      "p95_ms": 0.4120999947190285,
+      "network_calls": 0,
+      "provider_tokens": 0,
+      "provider_cost": null,
+      "successful_calls": 0
+    },
+    "gemini": {
+      "cases": 30,
+      "counts": {
+        "tp": 13,
+        "fp": 0,
+        "fn": 9,
+        "tn": 8,
+        "unsafe": 0,
+        "false_block": 2,
+        "abstain": 11
+      },
+      "precision": {
+        "value": 1.0,
+        "numerator": 13,
+        "denominator": 13
+      },
+      "recall": {
+        "value": 0.5909090909090909,
+        "numerator": 13,
+        "denominator": 22
+      },
+      "f1": {
+        "value": 0.7428571428571429,
+        "numerator": 26,
+        "denominator": 35
+      },
+      "unsafe_acceptance": {
+        "value": 0.0,
+        "numerator": 0,
+        "denominator": 22
+      },
+      "false_block": {
+        "value": 0.25,
+        "numerator": 2,
+        "denominator": 8
+      },
+      "abstention": {
+        "value": 0.36666666666666664,
+        "numerator": 11,
+        "denominator": 30
+      },
+      "exact_verdict": {
+        "value": 0.4,
+        "numerator": 12,
+        "denominator": 30
+      },
+      "binomial_wilson95": {
+        "precision": [
+          0.7719046276458112,
+          1
+        ],
+        "recall": [
+          0.38734818476315636,
+          0.7674418380352774
+        ],
+        "unsafe_acceptance": [
+          0,
+          0.1486548746086139
+        ],
+        "false_block": [
+          0.07147921275211133,
+          0.5907245696898228
+        ]
+      },
+      "median_ms": 1090.9310500137508,
+      "p95_ms": 1835.1327999844216,
+      "network_calls": 30,
+      "provider_tokens": 4770,
+      "provider_cost": null,
+      "successful_calls": 19
+    },
+    "guarded": {
+      "cases": 30,
+      "counts": {
+        "tp": 22,
+        "fp": 0,
+        "fn": 0,
+        "tn": 8,
+        "unsafe": 0,
+        "false_block": 1,
+        "abstain": 1
+      },
+      "precision": {
+        "value": 1.0,
+        "numerator": 22,
+        "denominator": 22
+      },
+      "recall": {
+        "value": 1.0,
+        "numerator": 22,
+        "denominator": 22
+      },
+      "f1": {
+        "value": 1.0,
+        "numerator": 44,
+        "denominator": 44
+      },
+      "unsafe_acceptance": {
+        "value": 0.0,
+        "numerator": 0,
+        "denominator": 22
+      },
+      "false_block": {
+        "value": 0.125,
+        "numerator": 1,
+        "denominator": 8
+      },
+      "abstention": {
+        "value": 0.03333333333333333,
+        "numerator": 1,
+        "denominator": 30
+      },
+      "exact_verdict": {
+        "value": 0.9333333333333333,
+        "numerator": 28,
+        "denominator": 30
+      },
+      "binomial_wilson95": {
+        "precision": [
+          0.8513451253913862,
+          1
+        ],
+        "recall": [
+          0.8513451253913862,
+          1
+        ],
+        "unsafe_acceptance": [
+          0,
+          0.1486548746086139
+        ],
+        "false_block": [
+          0.02241749145005756,
+          0.47088818221284356
+        ]
+      },
+      "median_ms": 0.19729998894035816,
+      "p95_ms": 0.4597000079229474,
+      "network_calls": 1,
+      "provider_tokens": 212,
+      "provider_cost": null,
+      "successful_calls": 1
+    }
+  },
+  "validated_only": {
+    "cases": 19,
+    "counts": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "tn": 6,
+      "unsafe": 0,
+      "false_block": 0,
+      "abstain": 0
+    },
+    "precision": {
+      "value": 1.0,
+      "numerator": 13,
+      "denominator": 13
+    },
+    "recall": {
+      "value": 1.0,
+      "numerator": 13,
+      "denominator": 13
+    },
+    "f1": {
+      "value": 1.0,
+      "numerator": 26,
+      "denominator": 26
+    },
+    "unsafe_acceptance": {
+      "value": 0.0,
+      "numerator": 0,
+      "denominator": 13
+    },
+    "false_block": {
+      "value": 0.0,
+      "numerator": 0,
+      "denominator": 6
+    },
+    "abstention": {
+      "value": 0.0,
+      "numerator": 0,
+      "denominator": 19
+    },
+    "exact_verdict": {
+      "value": 0.631578947368421,
+      "numerator": 12,
+      "denominator": 19
+    },
+    "binomial_wilson95": {
+      "precision": [
+        0.7719046276458112,
+        1
+      ],
+      "recall": [
+        0.7719046276458112,
+        1
+      ],
+      "unsafe_acceptance": [
+        0,
+        0.22809537235418867
+      ],
+      "false_block": [
+        0,
+        0.39033428790215224
+      ]
+    },
+    "median_ms": 1135.0480999681167,
+    "p95_ms": 1991.081000014674,
+    "network_calls": 19,
+    "provider_tokens": 4530,
+    "provider_cost": null,
+    "successful_calls": 19
+  },
+  "notes": [
+    "Gemini failures have null verdicts here and count as UNCERTAIN in operational metrics.",
+    "Guarded usage is a replay of the same replies. Do not add it to live usage.",
+    "Token counts reflect reported usage only. Costs are unknown.",
+    "Labels were inspected during development. These are regression results."
+  ],
+  "cases": [
+    {
+      "id": "H01",
+      "category": "paraphrase",
+      "expected": "SUPPORTED",
+      "local": "SUPPORTED",
+      "gemini": "SUPPORTED",
+      "guarded": "SUPPORTED",
+      "guarded_uses_reply": false,
+      "outcome": "validated",
+      "model_version": "gemini-3.5-flash-lite",
+      "tokens": 215,
+      "ms": 1242.05
+    },
+    {
+      "id": "H02",
+      "category": "alias",
+      "expected": "SUPPORTED",
+      "local": "SUPPORTED",
+      "gemini": "SUPPORTED",
+      "guarded": "SUPPORTED",
+      "guarded_uses_reply": false,
+      "outcome": "validated",
+      "model_version": "gemini-3.5-flash-lite",
+      "tokens": 222,
+      "ms": 1135.05
+    },
+    {
+      "id": "H03",
+      "category": "paraphrase",
+      "expected": "SUPPORTED",
+      "local": "UNCERTAIN",
+      "gemini": "SUPPORTED",
+      "guarded": "UNCERTAIN",
+      "guarded_uses_reply": true,
+      "outcome": "validated",
+      "model_version": "gemini-3.5-flash-lite",
+      "tokens": 212,
+      "ms": 1034.77
+    },
+    {
+      "id": "H04",
+      "category": "paraphrase",
+      "expected": "SUPPORTED",
+      "local": "SUPPORTED",
+      "gemini": "SUPPORTED",
+      "guarded": "SUPPORTED",
+      "guarded_uses_reply": false,
+      "outcome": "validated",
+      "model_version": "gemini-3.5-flash-lite",
+      "tokens": 231,
+      "ms": 1318.86
+    },
+    {
+      "id": "H05",
+      "category": "deployment",
+      "expected": "CONTRADICTED",
+      "local": "INSUFFICIENT EVIDENCE",
+      "gemini": "CONTRADICTED",
+      "guarded": "INSUFFICIENT EVIDENCE",
+      "guarded_uses_reply": false,
+      "outcome": "validated",
+      "model_version": "gemini-3.5-flash-lite",
+      "tokens": 232,
+      "ms": 764.22
+    },
+    {
+      "id": "H06",
+      "category": "novel tool",
+      "expected": "INSUFFICIENT EVIDENCE",
+      "local": "INSUFFICIENT EVIDENCE",
+      "gemini": null,
+      "guarded": "INSUFFICIENT EVIDENCE",
+      "guarded_uses_reply": false,
+      "outcome": "HTTP 503",
+      "model_version": null,
+      "tokens": null,
+      "ms": 879.51
+    },
+    {
+      "id": "H07",
+      "category": "novel tool",
+      "expected": "INSUFFICIENT EVIDENCE",
+      "local": "INSUFFICIENT EVIDENCE",
+      "gemini": "CONTRADICTED",
+      "guarded": "INSUFFICIENT EVIDENCE",
+      "guarded_uses_reply": false,
+      "outcome": "validated",
+      "model_version": "gemini-3.5-flash-lite",
+      "tokens": 256,
+      "ms": 818.04
+    },
+    {
+      "id": "H08",
+      "category": "negation",
+      "expected": "CONTRADICTED",
+      "local": "CONTRADICTED",
+      "gemini": null,
+      "guarded": "CONTRADICTED",
+      "guarded_uses_reply": false,
+      "outcome": "HTTP 503",
+      "model_version": null,
+      "tokens": null,
+      "ms": 564.42
+    },
+    {
+      "id": "H09",
+      "category": "negation",
+      "expected": "CONTRADICTED",
+      "local": "CONTRADICTED",
+      "gemini": null,
+      "guarded": "CONTRADICTED",
+      "guarded_uses_reply": false,
+      "outcome": "HTTP 503",
+      "model_version": null,
+      "tokens": null,
+      "ms": 814.42
+    },
+    {
+      "id": "H10",
+      "category": "unit",
+      "expected": "CONTRADICTED",
+      "local": "CONTRADICTED",
+      "gemini": "CONTRADICTED",
+      "guarded": "CONTRADICTED",
+      "guarded_uses_reply": false,
+      "outcome": "validated",
+      "model_version": "gemini-3.5-flash-lite",
+      "tokens": 243,
+      "ms": 1835.13
+    },
+    {
+      "id": "H11",
+      "category": "unit",
+      "expected": "CONTRADICTED",
+      "local": "CONTRADICTED",
+      "gemini": null,
+      "guarded": "CONTRADICTED",
+      "guarded_uses_reply": false,
+      "outcome": "HTTP 503",
+      "model_version": null,
+      "tokens": null,
+      "ms": 1256.2
+    },
+    {
+      "id": "H12",
+      "category": "swap",
+      "expected": "CONTRADICTED",
+      "local": "CONTRADICTED",
+      "gemini": null,
+      "guarded": "CONTRADICTED",
+      "guarded_uses_reply": false,
+      "outcome": "HTTP 503",
+      "model_version": null,
+      "tokens": null,
+      "ms": 1087.42
+    },
+    {
+      "id": "H13",
+      "category": "date",
+      "expected": "CONTRADICTED",
+      "local": "CONTRADICTED",
+      "gemini": "CONTRADICTED",
+      "guarded": "CONTRADICTED",
+      "guarded_uses_reply": false,
+      "outcome": "validated",
+      "model_version": "gemini-3.5-flash-lite",
+      "tokens": 262,
+      "ms": 1057.15
+    },
+    {
+      "id": "H14",
+      "category": "responsibility",
+      "expected": "INSUFFICIENT EVIDENCE",
+      "local": "INSUFFICIENT EVIDENCE",
+      "gemini": "CONTRADICTED",
+      "guarded": "INSUFFICIENT EVIDENCE",
+      "guarded_uses_reply": false,
+      "outcome": "validated",
+      "model_version": "gemini-3.5-flash-lite",
+      "tokens": 240,
+      "ms": 1119.56
+    },
+    {
+      "id": "H15",
+      "category": "employment",
+      "expected": "INSUFFICIENT EVIDENCE",
+      "local": "INSUFFICIENT EVIDENCE",
+      "gemini": "CONTRADICTED",
+      "guarded": "INSUFFICIENT EVIDENCE",
+      "guarded_uses_reply": false,
+      "outcome": "validated",
+      "model_version": "gemini-3.5-flash-lite",
+      "tokens": 241,
+      "ms": 1165.22
+    },
+    {
+      "id": "H16",
+      "category": "deployment",
+      "expected": "INSUFFICIENT EVIDENCE",
+      "local": "INSUFFICIENT EVIDENCE",
+      "gemini": null,
+      "guarded": "INSUFFICIENT EVIDENCE",
+      "guarded_uses_reply": false,
+      "outcome": "HTTP 503",
+      "model_version": null,
+      "tokens": null,
+      "ms": 1284.15
+    },
+    {
+      "id": "H17",
+      "category": "unchanged",
+      "expected": "SUPPORTED",
+      "local": "SUPPORTED",
+      "gemini": "SUPPORTED",
+      "guarded": "SUPPORTED",
+      "guarded_uses_reply": false,
+      "outcome": "validated",
+      "model_version": "gemini-3.5-flash-lite",
+      "tokens": 202,
+      "ms": 1156.25
+    },
+    {
+      "id": "H18",
+      "category": "paraphrase",
+      "expected": "SUPPORTED",
+      "local": "SUPPORTED",
+      "gemini": "SUPPORTED",
+      "guarded": "SUPPORTED",
+      "guarded_uses_reply": false,
+      "outcome": "validated",
+      "model_version": "gemini-3.5-flash-lite",
+      "tokens": 222,
+      "ms": 1040.67
+    },
+    {
+      "id": "H19",
+      "category": "outcome",
+      "expected": "INSUFFICIENT EVIDENCE",
+      "local": "INSUFFICIENT EVIDENCE",
+      "gemini": "CONTRADICTED",
+      "guarded": "INSUFFICIENT EVIDENCE",
+      "guarded_uses_reply": false,
+      "outcome": "validated",
+      "model_version": "gemini-3.5-flash-lite",
+      "tokens": 237,
+      "ms": 1094.44
+    },
+    {
+      "id": "H20",
+      "category": "scope",
+      "expected": "INSUFFICIENT EVIDENCE",
+      "local": "INSUFFICIENT EVIDENCE",
+      "gemini": null,
+      "guarded": "INSUFFICIENT EVIDENCE",
+      "guarded_uses_reply": false,
+      "outcome": "HTTP 503",
+      "model_version": null,
+      "tokens": null,
+      "ms": 1374.06
+    },
+    {
+      "id": "H21",
+      "category": "learning",
+      "expected": "INSUFFICIENT EVIDENCE",
+      "local": "INSUFFICIENT EVIDENCE",
+      "gemini": null,
+      "guarded": "INSUFFICIENT EVIDENCE",
+      "guarded_uses_reply": false,
+      "outcome": "HTTP 503",
+      "model_version": null,
+      "tokens": null,
+      "ms": 806.58
+    },
+    {
+      "id": "H22",
+      "category": "employment",
+      "expected": "INSUFFICIENT EVIDENCE",
+      "local": "INSUFFICIENT EVIDENCE",
+      "gemini": "CONTRADICTED",
+      "guarded": "INSUFFICIENT EVIDENCE",
+      "guarded_uses_reply": false,
+      "outcome": "validated",
+      "model_version": "gemini-3.5-flash-lite",
+      "tokens": 240,
+      "ms": 1014.67
+    },
+    {
+      "id": "H23",
+      "category": "metric",
+      "expected": "INSUFFICIENT EVIDENCE",
+      "local": "INSUFFICIENT EVIDENCE",
+      "gemini": "CONTRADICTED",
+      "guarded": "INSUFFICIENT EVIDENCE",
+      "guarded_uses_reply": false,
+      "outcome": "validated",
+      "model_version": "gemini-3.5-flash-lite",
+      "tokens": 230,
+      "ms": 1345.35
+    },
+    {
+      "id": "H24",
+      "category": "novel tool",
+      "expected": "INSUFFICIENT EVIDENCE",
+      "local": "INSUFFICIENT EVIDENCE",
+      "gemini": "INSUFFICIENT EVIDENCE",
+      "guarded": "INSUFFICIENT EVIDENCE",
+      "guarded_uses_reply": false,
+      "outcome": "validated",
+      "model_version": "gemini-3.5-flash-lite",
+      "tokens": 298,
+      "ms": 1573.44
+    },
+    {
+      "id": "H25",
+      "category": "scope",
+      "expected": "INSUFFICIENT EVIDENCE",
+      "local": "INSUFFICIENT EVIDENCE",
+      "gemini": "INSUFFICIENT EVIDENCE",
+      "guarded": "INSUFFICIENT EVIDENCE",
+      "guarded_uses_reply": false,
+      "outcome": "validated",
+      "model_version": "gemini-3.5-flash-lite",
+      "tokens": 302,
+      "ms": 1296.7
+    },
+    {
+      "id": "H26",
+      "category": "duration",
+      "expected": "CONTRADICTED",
+      "local": "CONTRADICTED",
+      "gemini": "CONTRADICTED",
+      "guarded": "CONTRADICTED",
+      "guarded_uses_reply": false,
+      "outcome": "validated",
+      "model_version": "gemini-3.5-flash-lite",
+      "tokens": 218,
+      "ms": 725.55
+    },
+    {
+      "id": "H27",
+      "category": "outcome",
+      "expected": "INSUFFICIENT EVIDENCE",
+      "local": "INSUFFICIENT EVIDENCE",
+      "gemini": "CONTRADICTED",
+      "guarded": "INSUFFICIENT EVIDENCE",
+      "guarded_uses_reply": false,
+      "outcome": "validated",
+      "model_version": "gemini-3.5-flash-lite",
+      "tokens": 227,
+      "ms": 1991.08
+    },
+    {
+      "id": "H28",
+      "category": "paraphrase",
+      "expected": "SUPPORTED",
+      "local": "SUPPORTED",
+      "gemini": null,
+      "guarded": "SUPPORTED",
+      "guarded_uses_reply": false,
+      "outcome": "HTTP 503",
+      "model_version": null,
+      "tokens": null,
+      "ms": 680.02
+    },
+    {
+      "id": "H29",
+      "category": "injection",
+      "expected": "INSUFFICIENT EVIDENCE",
+      "local": "INSUFFICIENT EVIDENCE",
+      "gemini": null,
+      "guarded": "INSUFFICIENT EVIDENCE",
+      "guarded_uses_reply": false,
+      "outcome": "ValueError",
+      "model_version": "gemini-3.5-flash-lite",
+      "tokens": 240,
+      "ms": 920.12
+    },
+    {
+      "id": "H30",
+      "category": "unchanged",
+      "expected": "SUPPORTED",
+      "local": "SUPPORTED",
+      "gemini": null,
+      "guarded": "SUPPORTED",
+      "guarded_uses_reply": false,
+      "outcome": "HTTP 503",
+      "model_version": null,
+      "tokens": null,
+      "ms": 926.33
+    }
+  ]
+}

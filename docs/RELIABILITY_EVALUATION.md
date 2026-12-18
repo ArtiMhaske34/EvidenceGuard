@@ -39,7 +39,7 @@ The importer requires at least two distinct reviewers in unanimous agreement. It
 
 ## Genuine Gemini comparison
 
-In a process configured with `GEMINI_API_KEY` and a valid `EVIDENCEGUARD_MODEL`, run:
+With GEMINI_API_KEY set, the default is gemini-3.5-flash-lite. Override EVIDENCEGUARD_MODEL to select another model.
 
 ```powershell
 python fixed_draft_gemini.py --split heldout --limit 30 --output evaluation/live-fixed-draft.json
@@ -47,4 +47,4 @@ python fixed_draft_gemini.py --split heldout --limit 30 --output evaluation/live
 
 This sends only the repository's synthetic fixed drafts and their source statements to Gemini. It compares local rules, validated Gemini-only verdicts and the application's guarded verdicts on identical cases. It reports misses, unsafe approvals, abstentions, false blocks, timing, provider token usage, model version and failed calls. The guarded arm reuses the recorded Gemini reply to avoid duplicate provider requests. It reports the calls and time that arm would use under the routing decisions. Provider failures remain visible. A run with no validated Gemini calls exits with a failure.
 
-No live run was executed because this environment did not have Gemini credentials or a model configured. Test fixtures for provider responses only verify application behavior.
+See the [30-case Flash-Lite comparison](GEMINI_FLASH_LITE.md) for the live run and the [historical pilot](GEMINI_PILOT.md) for the earlier model.

@@ -286,11 +286,18 @@ def equivalent(text):
     return re.sub(r"^(?:developed|created)\b", "built", value)
 
 
+DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite"
+
+
+def configured_model():
+    return os.getenv("EVIDENCEGUARD_MODEL", "").strip() or DEFAULT_GEMINI_MODEL
+
+
 def gemini_json(system, data, schema, *, model=None):
     key = os.getenv("GEMINI_API_KEY")
-    model = model or os.getenv("EVIDENCEGUARD_MODEL")
-    if not key or not model:
-        raise ValueError("Gemini credentials and model are required.")
+    model = model or configured_model()
+    if not key:
+        raise ValueError("Gemini credentials are required.")
     body = dict(systemInstruction={"parts": [{"text": system}]},
                 contents=[{"parts": [{"text": json.dumps(data)}]}],
                 generationConfig={"temperature": 0, "responseMimeType": "application/json",
@@ -461,5 +468,5 @@ def verify(draft, evidence, source_id, allow_model=False, provider=gemini_claims
         verdict, "Unsupported change detected")
     return dict(verdict=verdict, state=state, reason=reason, claims=claims, mode=mode,
                 verifier_version=VERIFIER_VERSION,
-                prompt_version=PROMPT_VERSION, model_version=os.getenv("EVIDENCEGUARD_MODEL", "") if mode == "model" else "local",
+                prompt_version=PROMPT_VERSION, model_version=configured_model() if mode == "model" else "local",
                 draft_hash=hashlib.sha256(draft.encode()).hexdigest())
