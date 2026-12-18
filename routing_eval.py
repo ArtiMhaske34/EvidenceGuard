@@ -10,7 +10,7 @@ from typing import Literal
 from pydantic import BaseModel, ConfigDict, TypeAdapter
 
 from evaluate import ROOT, metrics, run
-from evidenceguard import (PROMPT_VERSION, evidence_profile, gemini_claim_response,
+from evidenceguard import (PROMPT_VERSION, configured_model, evidence_profile, gemini_claim_response,
                            validate_claims, verify)
 
 
@@ -88,7 +88,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--split", required=True, choices=("development", "heldout"))
     parser.add_argument("--light", default=os.getenv("EVIDENCEGUARD_LIGHT_MODEL"))
-    parser.add_argument("--strong", default=os.getenv("EVIDENCEGUARD_MODEL"))
+    parser.add_argument("--strong", default=configured_model())
     parser.add_argument("--limit", type=int, default=8)
     parser.add_argument("--rates", type=Path, help="USD per million input/output tokens, indexed by requested model.")
     parser.add_argument("--output", type=Path, required=True)

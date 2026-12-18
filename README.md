@@ -16,7 +16,9 @@ EvidenceGuard is an independent research prototype for evidence-first applicatio
 
 The ranking experiment uses provisional scenario grades. A high technical score can coexist with poor eligibility alignment. [Methods, negative results and remaining risks](docs/VALIDATION.md) · [Validation screenshot](screenshots/validation.png) · [Historical verifier study](docs/RELIABILITY_EVALUATION.md)
 
-**Live Gemini pilot.** Three of ten synthetic cases returned validated replies, including one correctly flagged contradiction. The other seven requests returned HTTP 503 or timed out. A later [bounded recheck](evaluation/provider-recheck.json) stopped after two timeouts. [Case results and limitations](docs/GEMINI_PILOT.md)
+**Gemini 3.5 Flash-Lite · 30 synthetic drafts.** Local rules and guarded review each flagged **22/22 unsupported drafts** with **zero unsafe approvals** and matched **28/30 exact labels**. Guarded review consulted Gemini on one case and left it for human review.
+
+Gemini alone returned **19/30 validated verdicts**. It flagged all 13 unsupported drafts in those replies, but seven confused missing evidence with contradiction. Exact matches were **12/19** among validated replies and **12/30** overall. Ten requests returned HTTP 503 and one reply failed validation. These are developer-reviewed regression cases. [Full comparison](docs/GEMINI_FLASH_LITE.md) · [Case data](evaluation/gemini-flash-lite.json) · [Earlier pilot](docs/GEMINI_PILOT.md)
 
 ## Shared recruitment engine
 
@@ -54,7 +56,7 @@ Open [the local application](http://127.0.0.1:8765). Use **Load example**, or pa
 
 Open the [Engineering Lab](http://127.0.0.1:8765/lab) to inspect the published synthetic runs. Select an experiment, compare both arms, and filter the case explorer. Export the measured report as JSON. The lab reports offline runs separately from pending live and participant experiments.
 
-The default workflow runs locally. For experimental semantic review, set `GEMINI_API_KEY` and `EVIDENCEGUARD_MODEL` in the server environment before startup. The checkbox authorizes sending the draft and selected source text to Gemini for that verification request. Test with synthetic text first. Use a single loopback worker. Keep that server off shared networks.
+The default workflow runs locally. For experimental semantic review, set `GEMINI_API_KEY` in the server environment before startup. Gemini defaults to `gemini-3.5-flash-lite`. Set `EVIDENCEGUARD_MODEL` only to override it. The checkbox authorizes sending the draft and selected source text to Gemini for that verification request. Test with synthetic text first. Use a single loopback worker. Keep that server off shared networks.
 
 Optional feedback is saved in `feedback.sqlite3`, configurable with `EVIDENCEGUARD_DB`. The browser stores the pseudonymous ID used to delete that browser's records. Use **Delete my saved feedback** before clearing site storage. The database includes any comments explicitly submitted. Leave personal details out of comments. Uploaded content, job text, and drafts are held for the request and current browser session. The app does not write them to the feedback database.
 

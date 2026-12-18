@@ -5,7 +5,7 @@ from pathlib import Path
 from time import sleep
 from urllib.error import HTTPError
 from evaluate import run
-from evidenceguard import gemini_claim_response
+from evidenceguard import configured_model, gemini_claim_response
 from fixed_draft_gemini import compare
 
 PENDING = ("H03","H05","H06","H08","H19","H22","H29")
@@ -45,6 +45,6 @@ if __name__ == "__main__":
     if not os.getenv("GEMINI_API_KEY"):
         raise SystemExit("Set credentials for this optional live run.")
     os.environ["EVIDENCEGUARD_RETRIES"]="0"
-    report = recheck(os.environ["EVIDENCEGUARD_MODEL"])
+    report = recheck(configured_model())
     Path("evaluation/live-recheck.json").write_text(json.dumps(report,indent=2),encoding="utf8")
     print([(row["id"],row["status"],row["error"]) for row in report["trials"]])
