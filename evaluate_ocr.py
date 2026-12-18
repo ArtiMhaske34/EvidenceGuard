@@ -13,4 +13,6 @@ if __name__ == "__main__":
         print(key,arm["metrics"]["Fact recall"])
     if not any("used OCR" in row["reason"] for row in report["ocr"]["scans"]):
         raise RuntimeError("OCR did not process any scans")
-    (ROOT/("scan-tesseract.json" if report["backend"] == "Tesseract" else "scan-results.json")).write_text(json.dumps(report,indent=2)+"\n",encoding="utf8")
+    from report_paths import rerun
+    destination = rerun((ROOT/("scan-tesseract.json" if report["backend"] == "Tesseract" else "scan-results.json")))
+    destination.write_text(json.dumps(report,indent=2)+"\n",encoding="utf8")

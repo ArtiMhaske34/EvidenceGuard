@@ -32,7 +32,14 @@ def pdf_rows(data, warnings, ocr=False):
         aligned = sum(len(parts) == 2 for _, parts in rows)
         if aligned >= 2:
             warnings.append(f"Page {number} may contain columns or a table. Verify the reading order.")
-            left = [(parts[0], dict(page=number, layout_line=i, column=1), True) for i, parts in rows]
+            # Recover right-only continuation lines from the observed column starts.
+            starts = [lines[i-1].rfind(parts[1]) for i, parts in rows if len(parts) == 2]
+            edge = sorted(starts)[len(starts)//2]
+            rows = [(i, ["", parts[0]] if len(parts) == 1 and
+                     len(lines[i-1]) - len(lines[i-1].lstrip()) >= edge - 2 else parts)
+                    for i, parts in rows]
+            left = [(parts[0], dict(page=number, layout_line=i, column=1), True)
+                    for i, parts in rows if parts[0]]
             right = [(parts[1], dict(page=number, layout_line=i, column=2), True)
                      for i, parts in rows if len(parts) == 2]
             page_rows.extend(left + right)

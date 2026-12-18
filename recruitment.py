@@ -52,7 +52,7 @@ def retrieval_text(sources):
                   "employment", "internship", "self-reported", "learning"}
     return re.sub(r"[.!?](?=\s|$)", "", " ".join(
         re.sub(r"^I\s+", "", source.quote, flags=re.I) if DEMONSTRATION.search(source.quote)
-        else source.quote for source in sources if source.category in categories
+        else source.quote for source in sources if source.category in categories and not source.reference.get('ocr_line')
     ))
 
 
@@ -140,8 +140,11 @@ def rank_profiles(job, profiles, method="evidence", evidence_weight=DEFAULT_EVID
         matches = [match_requirement(req, sources) for req in reqs]
         findings.append(matches)
         factors.append(context_factor(sources) if context else 1.)
-        documents.append(retrieval_text(sources))
-        projects.append(contextual_document(sources) if context else '')
+        # Exact duplicated lines should not gain TF-IDF weight through repetition.
+        unique = {(" ".join(s.quote.casefold().split()), s.category): s for s in sources
+                  if not s.reference.get("ocr_line")}
+        documents.append(retrieval_text(unique.values()))
+        projects.append(contextual_document(list(unique.values())) if context else '')
     query = " ".join(req["target"] for req in reqs if req["kind"] == "technical")
     keyword, semantic = relevance(query, documents, cache=False, semantic=method != "lexical" and not context)
     if context and method != "lexical":

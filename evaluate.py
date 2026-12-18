@@ -73,5 +73,7 @@ if __name__ == "__main__":
     parser.add_argument("--split", choices=("development", "heldout"), required=True)
     args = parser.parse_args()
     report = run(args.split)
-    (ROOT / f"{args.split}.results.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+    from report_paths import rerun
+    destination = rerun((ROOT / f"{args.split}.results.json"))
+    destination.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(report["metrics"], indent=2))

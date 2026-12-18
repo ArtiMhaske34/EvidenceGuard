@@ -10,3 +10,6 @@ evaluation/live*.json
 node_modules/
 *.traineddata
 review-private/
+
+.nli/
+evaluation/reruns/

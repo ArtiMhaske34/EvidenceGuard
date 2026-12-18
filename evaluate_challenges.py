@@ -41,6 +41,8 @@ def stress():
 if __name__ == "__main__":
     result = evaluate()
     result["stress"] = stress()
-    (ROOT/("verifier-stress-"+result["version"][-1]+".json")).write_text(json.dumps(result,indent=2)+"\n",encoding="utf8")
+    from report_paths import rerun
+    destination = rerun((ROOT/("verifier-stress-"+result["version"][-1]+".json")))
+    destination.write_text(json.dumps(result,indent=2)+"\n",encoding="utf8")
     for key in ("development","regression","challenge","stress"):
         print(key,result[key]["metrics"]["counts"])

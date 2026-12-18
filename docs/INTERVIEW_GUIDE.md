@@ -1,5 +1,16 @@
 # EvidenceGuard interview guide
 
+## V5 interview walkthrough
+
+Start with the [Overview](http://127.0.0.1:8765/overview). Show the source, the rewritten responsibility and the approval boundary. In the [Failure Explorer](http://127.0.0.1:8765/lab#failures), choose frozen data, NLI and F17. Explain how attending a meeting became chairing it. Standalone NLI accepted it. The hybrid withheld approval but missed the explicit flag. Copy it into the sandbox and test a new sentence.
+
+**Why use a local model?** It compares unfamiliar wording with evidence without a provider request. It can still misjudge responsibility, so support scores cannot sign an export.
+
+**Did Gemini help?** In the frozen replay it flagged two additional unsupported claims, both with the wrong subtype. Exact accuracy stayed at 17/30. Seven 503s and two timeouts affected Gemini alone.
+
+**Can this judge candidates?** No. It compares statements and identifies review questions. The labels are synthetic, the sample is small and the eligibility rules overlap with the grading logic. An independent blind review is still needed. [Methods and failure analysis](V5.md)
+
+
 ## Chapter 1 — The first impression
 
 **What did you build?** EvidenceGuard reviews the evidence behind résumé claims and uses that evidence to rank synthetic candidates against a job. If two people mention AWS, a recruiter can see whether it appears in a skills list, in a project statement, or as something they are learning.

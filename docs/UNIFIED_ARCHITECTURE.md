@@ -1,5 +1,10 @@
 # Unified EvidenceGuard architecture
 
+## V5 verification path
+
+The existing verification endpoint now calls hybrid.py. It retains the signed evidence and approval boundary, runs deterministic checks first, and uses local_nli.py for unresolved language. Remote review requires consent. The read-only research dashboard loads allowlisted snapshots. The sandbox calls local verification and never writes benchmark results. [Routing diagram, model contract and failure modes](V5.md#architecture)
+
+
 ## Recruiter review
 
 The first impression should answer three questions. Can I try it quickly? Why did this candidate rank first? What could the system get wrong? Recruiter Studio opens with a synthetic example, selectable ranking methods and source references on every matched requirement. Open the case before interpreting the score.

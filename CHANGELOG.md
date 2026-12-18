@@ -1,5 +1,12 @@
 # EvidenceGuard changelog
 
+## V5 · Hybrid review branch
+
+- V1 normalized wording. V2 added focused factual checks. V3 expanded contextual checks. V4 targeted ownership, instruments and tools. The Lab compares these archived outputs on matching inputs.
+- V5 adds quantized NLI, clause review, explicit deferral, guarded remote routing, OCR scaling, PDF column recovery and retrieval deduplication.
+- Added the seven-section Lab, a local sandbox, V1–V5 comparisons, immutable historical checksums and a frozen five-arm evaluation. [Results and limitations](docs/V5.md)
+
+
 ## Context and constraint review
 
 - Added opt-in constraint ordering and role-context retrieval with a transparent score adjustment. Evaluated a trained logistic baseline alongside component comparisons.

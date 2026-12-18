@@ -50,5 +50,7 @@ def run():
 
 if __name__ == "__main__":
     output = json.dumps(run(), indent=2)+"\n"
-    Path(__file__).with_name("evaluation").joinpath("unified-ranking.json").write_text(output,encoding="utf-8")
+    from report_paths import rerun
+    destination = rerun(Path(__file__).with_name("evaluation").joinpath("unified-ranking.json"))
+    destination.write_text(output,encoding="utf-8")
     print(output)

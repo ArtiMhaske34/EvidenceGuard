@@ -6,27 +6,39 @@
   <title>EvidenceGuard · Overview</title>
   <link rel="stylesheet" href="/static/style.css">
 
+  <link rel="stylesheet" href="/static/research.css">
+  <script src="/static/research.js" defer></script>
 </head>
 <body>
   <header><a class="brand" href="/">evidenceguard<span>.</span></a><nav aria-label="Primary"><a aria-current="page" class="current-page" href="/overview">Overview</a><a href="/">Candidate Studio</a><a href="/recruiter">Recruiter Studio</a><a href="/lab">Engineering Lab</a></nav></header>
-  <main>
-    <section class="hero">
-      <div><h1>What supports a skill claim?</h1>
-        <p>Listing AWS, learning it and deploying a project with it can look alike to a keyword search. EvidenceGuard shows the source behind each match.</p>
-        <a class="button" href="/recruiter">Try the recruiter example →</a>
+  <main class="story">
+    <section class="cover">
+      <div><span class="eyebrow">EvidenceGuard / Recruitment intelligence</span>
+      <h1>What supports<br>the <em>claim?</em></h1>
+      <p>A résumé can mention a skill without showing how it was used. Trace a rewrite or a candidate match back to the words that support it.</p>
+      <a class="button" href="/">Review a résumé →</a></div>
+      <div class="example">
+        <span class="eyebrow">A rewrite under review</span>
+        <blockquote>“I <mark>shadowed</mark> the team during a migration.”</blockquote>
+        <blockquote>“I <del>led</del> the migration.”</blockquote>
+        <p><strong>Ownership needs evidence</strong><br>Ask what the candidate did before describing their role as leadership.</p>
       </div>
-      <ol><li>Extract a résumé and preserve its sources.</li><li>Match each requirement to the candidate’s words.</li><li>Compare retrieval methods and review uncertainty.</li></ol>
     </section>
-    <div class="columns">
-      <section class="panel"><h2>Candidate Studio</h2><p>Clarify a gap or check a proposed rewrite before using it.</p><a href="/">Review a résumé</a> · <a href="/#opportunities">Explore 60 synthetic roles</a></section>
-      <section class="panel"><h2>Recruiter Studio</h2><p>Compare candidates, inspect code signals and test an alternative qualification.</p><a href="/recruiter">Open EvidenceGraph in a comparison</a></section>
-    </div>
-    <section class="panel"><h2>What the experiments show</h2>
-      <p>Across three rules versions, detection misses fell from 13 to 5 to 0 on 22 previously seen unsupported claims. No unsafe approvals occurred on that regression set.</p>
-      <p>On 20 previously inspected synthetic jobs, eligible NDCG@5 rose from 0.277 to 0.909 using role context and explicit conflict review. The review rules overlap with the evaluation criteria.</p>
-      <p>These controlled examples cannot establish hiring accuracy. Human review is required.</p>
-      <a href="/lab">Explore the Engineering Lab →</a>
+    <section class="pathways"><div><span class="eyebrow">For candidates</span><h2>Write what you can support.</h2>
+      <p>Compare a résumé with a job, select a source line and check a rewrite. Resolve unclear wording before approving an export.</p>
+      <a href="/">Candidate Studio →</a> · <a href="/#opportunities">Explore roles</a></div>
+      <div><span class="eyebrow">For recruiters</span><h2>Look beyond a keyword.</h2>
+      <p>Compare job requirements with documented work, inspect code evidence in EvidenceGraph and review eligibility questions separately.</p>
+      <a href="/recruiter">Recruiter Studio →</a></div></section>
+    <section class="process"><span class="eyebrow">How verification works</span>
+      <ol><li><strong>01 · Read</strong>Extract text locally and check OCR against the original.</li>
+      <li><strong>02 · Compare</strong>Rules check facts. Local NLI estimates whether the source supports the wording.</li>
+      <li><strong>03 · Clarify</strong>Optional Gemini review can flag gaps. Model confidence alone never enables export.</li>
+      <li><strong>04 · Decide</strong>A person reviews the evidence and approves a supported draft.</li></ol>
     </section>
+    <section class="takeaway"><span class="eyebrow">What we learned</span><h2>Fewer misses can still mean more work.</h2>
+      <p id="finding">See how often each method caught unsupported changes and how often it blocked a valid rewrite.</p>
+      <p>On 20 previously inspected synthetic jobs, context and conflict checks raised eligible NDCG@5 from 0.277 to 0.909. The grading criteria overlap with the rules. These results cannot establish hiring accuracy.</p>
+      <a href="/lab">Explore the Engineering Lab →</a></section>
   </main>
-</body>
-</html>
+</body></html>

@@ -19,7 +19,8 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, ConfigDict, Field
 
 from documents import MAX_FILE, MAX_TEXT, extract
-from evidenceguard import configured_model, analyze, evidence_profile, verify
+from evidenceguard import configured_model, analyze, evidence_profile
+from hybrid import hybrid as verify
 from recruitment import DEFAULT_EVIDENCE_WEIGHT, DEMO, DEMO_JOB, Profile, rank_profiles, synthetic_opportunities
 
 
@@ -222,7 +223,8 @@ def recruitment_report(report: Literal["catalog", "onnx", "workflow"]):
 
 
 @app.get("/api/lab/validation/{name}")
-def validation_report(name: Literal["context-ranking", "verifier-stress-4", "image-ocr", "scale", "scale-augmented", "scan-results", "scan-tesseract",
+def validation_report(name: Literal["v5", "ocr-v5", "ranking-v5", "heldout.baseline.v1", "heldout.results",
+                                    "verifier-stress-3", "gemini-flash-lite", "context-ranking", "verifier-stress-4", "image-ocr", "scale", "scale-augmented", "scan-results", "scan-tesseract",
                                     "reliability-v3", "preference-stress", "load-local"]):
     return FileResponse(ROOT / "evaluation" / (name + ".json"), media_type="application/json")
 

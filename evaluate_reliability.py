@@ -33,5 +33,7 @@ def evaluate():
 
 if __name__ == "__main__":
     report = evaluate()
-    (ROOT/("reliability-v"+VERIFIER_VERSION.split("-")[-1]+".json")).write_text(json.dumps(report,indent=2)+"\n",encoding="utf8")
+    from report_paths import rerun
+    destination = rerun((ROOT/("reliability-v"+VERIFIER_VERSION.split("-")[-1]+".json")))
+    destination.write_text(json.dumps(report,indent=2)+"\n",encoding="utf8")
     print(report["challenge"]["metrics"]["counts"])

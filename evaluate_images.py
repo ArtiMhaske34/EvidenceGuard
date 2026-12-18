@@ -39,5 +39,7 @@ def run():
 
 if __name__ == "__main__":
     report = run()
-    Path("evaluation/image-ocr.json").write_text(json.dumps(report,indent=2)+"\n",encoding="utf8")
+    from report_paths import rerun
+    destination = rerun(Path("evaluation/image-ocr.json"))
+    destination.write_text(json.dumps(report,indent=2)+"\n",encoding="utf8")
     print(report["exact"],report["checks"])

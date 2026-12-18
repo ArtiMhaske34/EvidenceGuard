@@ -274,7 +274,9 @@ def build():
     context = json.loads((ROOT / "context.v2.json").read_text(encoding="utf-8"))
     with (ROOT / "understanding.v1.csv").open(encoding="utf-8", newline="") as stream:
         cases = list(csv.DictReader(stream))
-    forms = ROOT / "form.results.json"
+    forms = ROOT / "reruns" / "form.results.json"
+    if not forms.exists():
+        forms = ROOT / "form.results.json"
     return {"input_version": VERSION, "model": "Offline deterministic", "experiments": [
         dict(id="a", name="Resume stability", description="Compare the same authored facts across layouts. Lower error rates are better.",
              arms=[layout_arm(layouts, aware) for aware in (False, True)]),
@@ -300,5 +302,7 @@ def build():
 
 
 if __name__ == "__main__":
-    RESULTS.write_text(json.dumps(build(), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(RESULTS)
+    from report_paths import rerun
+    destination = rerun(RESULTS)
+    destination.write_text(json.dumps(build(), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(destination)

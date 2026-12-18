@@ -143,7 +143,9 @@ if __name__ == "__main__":
     import sys
     augmented = "--augmented" in sys.argv
     result = run(augmented)
-    (OUT/("scale-augmented.json" if augmented else "scale.json")).write_text(json.dumps(result,indent=2)+"\n",encoding="utf8")
+    from report_paths import rerun
+    destination = rerun((OUT/("scale-augmented.json" if augmented else "scale.json")))
+    destination.write_text(json.dumps(result,indent=2)+"\n",encoding="utf8")
     print(result["selected"],result["statuses"])
     for key in ("heldout","pooled"):
         print(key,{k:(v["technical"],v["eligible"]) for k,v in result[key].items()})

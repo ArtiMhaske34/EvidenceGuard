@@ -118,7 +118,17 @@ function renderExperiment() {
   const experiment = selected();
   matrixFilter = undefined;
   $("matrix-selection").hidden = true;
-  $("description").textContent = experiment.description;
+  const limits = {
+    a: "Reading order and missing scans can hide facts. Compare the same rendered profile across formats. Real layouts remain unverified.",
+    b: "A skill mention can resemble experience. Check false matches and missed evidence against synthetic support labels. Employer interpretation remains untested.",
+    c: "Compare each rewrite to its original evidence. Deferring valid claims adds review effort. Independent ratings remain unavailable.",
+    e: "Regression examples track earlier mistakes. Passing a known example cannot establish performance on unseen wording.",
+    meta: "Meaning-preserving edits should retain the verdict. Small template changes do not cover open-ended language.",
+    forms: "Inspect field-level predictions for unsafe fills. These tests use local forms and synthetic profiles. External websites remain untested.",
+    routing: "This archived two-model protocol has no paired measurements. The V5 study tests a different routing design.",
+    d: "Question counts cannot establish user satisfaction. Participant outcomes remain unmeasured."
+  };
+  $("description").textContent = experiment.description + " " + (limits[experiment.id.split("-")[0]] || "");
   for (const id of ["measures", "latency", "matrices"]) $(id).replaceChildren();
   const measured = experiment.arms.length > 0;
   $("latency-panel").hidden = $("explorer").hidden = !measured;

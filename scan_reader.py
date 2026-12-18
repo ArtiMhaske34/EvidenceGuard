@@ -49,6 +49,12 @@ def recognize(image,number):
     if not box:
         return []
     cropped = image.crop(box)
+    # Increase sampling resolution on small scans without inventing text.
+    if max(cropped.size) < 700:
+        from PIL import ImageOps
+        scale = min(3, 1100 / max(cropped.size))
+        cropped = ImageOps.autocontrast(cropped.resize(
+            tuple(round(n * scale) for n in cropped.size), Image.Resampling.LANCZOS))
     padded = Image.new("RGB", (cropped.width+48, cropped.height+48), "white")
     padded.paste(cropped, (24,24))
     if os.environ.get("EVIDENCEGUARD_TESSDATA"):

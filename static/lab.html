@@ -6,39 +6,111 @@
   <title>EvidenceGuard · Engineering Lab</title>
   <link rel="stylesheet" href="/static/style.css">
   <script src="/static/lab.js" defer></script>
+  <link rel="stylesheet" href="/static/research.css">
+  <script src="/static/research.js" defer></script>
 </head>
 <body>
   <header><a class="brand" href="/">evidenceguard<span>.</span></a><nav aria-label="Primary"><a href="/overview">Overview</a><a href="/">Candidate workspace</a><a aria-current="page" class="current-page" href="/lab">Engineering Lab</a><a href="/developer">Feedback</a><a href="/recruiter">Recruiter Studio</a></nav></header>
   <main>
-    <div class="intro lab-intro">
-      <div><h1>Engineering Lab</h1><p>Compare methods on the same synthetic cases, then inspect the evidence behind each result.</p></div>
+    <section class="lab-head">
+      <div><span class="eyebrow">EvidenceGuard / Research</span><h1>Engineering Lab</h1></div>
       <a id="export" class="secondary button" href="/api/lab/results" download="evidenceguard-lab.json" hidden>Export results</a>
-    </div>
-    <details class="panel" id="validation">
-      <summary>Validation · ranking, scan recovery and reliability</summary>
+    </section>
+    <div class="research">
+      <nav class="rail" aria-label="Research sections">
+        <a href="#summary">Research Summary</a><a href="#evolution">System Evolution</a>
+        <a href="#verification">Verification Research</a><a href="#failures">Failure Explorer</a>
+        <a href="#documents">Document Intelligence and OCR</a><a href="#ranking">Recruitment and Ranking Research</a>
+        <a href="#library">Evaluation Library</a>
+      </nav>
+      <div class="notebook">
+      <p id="research-status" role="status">Reading saved reports…</p>
+      <section id="summary" class="chapter">
+        <span class="eyebrow">01 / Research Summary</span><h2>Can a rewrite change the facts?</h2>
+        <p>We tested five ways to check the same 30 new drafts. Each method received the original evidence and a proposed rewrite.</p>
+        <div id="headline"></div>
+        <div class="paper"><h3>Unsupported claims detected</h3><div id="snapshot"></div>
+        <p>Higher is better. A deferred claim counts as a miss. <a href="#verification">Check false blocks and latency →</a></p></div>
+        <p>All examples are synthetic. The author supplied the labels. No independent panel has verified them.</p>
+        <a href="#failures">Inspect failures or test your own wording →</a>
+      </section>
+      <section id="evolution" class="chapter" hidden>
+        <span class="eyebrow">02 / System Evolution</span><h2>Five versions, different tests</h2>
+        <div class="timeline" id="timeline"></div><div id="release" class="paper"></div>
+        <label for="cohort">Compare on the same inputs</label>
+        <select id="cohort"><option value="regression">30 regression drafts · V1–V5</option><option value="stress">72 stress variants · V3–V5</option><option value="development">30 development drafts · V3–V5</option></select>
+        <p>V5 uses offline rules and NLI here. These cases informed development. No live provider calls are included.</p>
+        <label for="measure">Plot</label><select id="measure"><option value="tp">Detected</option><option value="fn">Missed</option><option value="unsafe">Unsafe approvals</option><option value="false_block">False blocks</option></select>
+        <div id="history"></div>
+        <label for="compare-id">Before and after</label><select id="compare-id"></select><div id="difference"></div>
+      </section>
+      <section id="verification" class="chapter" hidden>
+        <span class="eyebrow">03 / Verification Research</span><h2>When does a model help?</h2>
+        <p>Each arm uses the same frozen evidence and draft pairs. The hybrid replays the original Gemini response only when routed. Provider failures count as abstentions.</p>
+        <div id="five"></div>
+        <details open><summary>Reading the results</summary>
+        <p>Precision measures how many warnings were justified. Recall measures how many unsupported claims were flagged. F1 balances both. Exact accuracy distinguishes missing evidence from contradiction.</p>
+        <p>A miss includes an abstention on an unsupported claim. Unsafe means an unsupported draft was labeled supported. A false block includes deferring a supported draft. Only deterministic support can unlock human approval in the app.</p>
+        <p>Latency includes failed requests and excludes model startup and pacing. Hybrid timing adds recorded request time when routed. Tokens reflect reported usage. Counts for the hybrid reuse Gemini calls.</p></details>
+        <a href="/api/lab/validation/v5">Open all V5 measurements →</a>
+      </section>
+      <section id="failures" class="chapter" hidden>
+        <span class="eyebrow">04 / Failure Explorer</span><h2>Trace a decision</h2>
+        <div class="columns"><div><label for="fail-set">Dataset</label><select id="fail-set"></select></div>
+        <div><label for="fail-arm">Version or method</label><select id="fail-arm"></select></div></div>
+        <label for="failed">Mismatched verdicts</label><select id="failed"></select>
+        <div id="trace"></div>
+        <form id="sandbox" class="paper">
+          <h3>Live sandbox</h3><p>Try one source line and a rewrite. Local checks only. This never edits the benchmark.</p>
+          <label for="premise">Original evidence</label><input id="premise" maxlength="800" required value="Assisted with the inventory audit.">
+          <label for="hypothesis">Proposed claim</label><input id="hypothesis" maxlength="800" required value="Directed the inventory audit.">
+          <button>Test wording</button><div role="status" id="trial"></div>
+        </form>
+      </section>
+      <section id="documents" class="chapter" hidden><span class="eyebrow">05 / Document Intelligence and OCR</span>
+        <h2>What survives extraction?</h2><p>We rendered the same four lines as clean, compressed, small and tilted images. V5 scales up small crops before local recognition. Exact line matches include punctuation.</p>
+        <div id="scan-bars" class="paper"></div>
+        <p>The earlier small scan changed a period to a comma. Four variants of one page cannot establish accuracy on real scans. Confirm extracted facts before reuse.</p>
+        <a href="/api/lab/validation/ocr-v5">Image results</a> · <a href="/api/lab/validation/image-ocr">Previous run</a>
+        <p>Separate layout experiments measure fact recovery across PDFs, scans and DOCX. Column detection can still misread tables.</p>
+        <details><summary>Earlier scan comparisons</summary>
+      <h3>What changed with OCR?</h3>
+      <p>The separate <a href="/api/lab/validation/image-ocr">PNG and JPEG test</a> recovered 15 of 16 normalized lines from four versions of one sample.</p>
+      <p>Exact fact recovery across 12 synthetic layouts went from 27/36 to 28/36 with <a href="/api/lab/validation/scan-results">RapidOCR</a> and 32/36 with <a href="/api/lab/validation/scan-tesseract">Tesseract</a>. Review scanned text before use.</p>
+        </details>
+        <button data-experiment="a-v2">Explore document layouts</button>
+      </section>
+      <section id="ranking" class="chapter" hidden><span class="eyebrow">06 / Recruitment and Ranking Research</span>
+        <h2>Relevant and eligible?</h2><p>Technical similarity and explicit job constraints answer different questions. NDCG rewards placing highly graded candidates near the top. Unknown conditions need review.</p>
+        <div id="rank-note"></div>
+            <details class="panel" id="recruitment-lab">
+      <summary>Recruitment research · ranking, eligibility and adaptive questions</summary>
+      <p>These experiments use synthetic profiles. The labels are provisional. The catalog benchmark and the four controlled résumé cases use different data and scoring methods.</p>
+      <p><a href="/api/recruiter/experiment" download="offline.json">Offline ranking</a> · <a href="/api/lab/recruitment/onnx" download="onnx.json">MiniLM ranking</a> · <a href="/api/lab/recruitment/catalog" download="catalog.json">BeyondMatch benchmark</a> · <a href="/api/lab/recruitment/workflow" download="workflow.json">Integrated workflow</a></p>
+      <div id="recruitment-data" aria-live="polite"></div>
+    </details>
+
+            <details class="panel" id="validation">
+      <summary>Earlier ranking and verification findings</summary>
       <h3>Does ranking transfer to different roles?</h3>
       <p>On two reserved job families, evidence-aware ranking reached 0.850 technical NDCG@5 and 0.277 eligible NDCG@5. The synthetic grades and repeated templates limit generalization. Passive phrasing still changed rankings. Explicit line continuations now retain both citations.</p>
       <p><a href="/api/lab/validation/scale">18,000 pairs and writing-style tests</a> · <a href="/api/lab/validation/scale-augmented">Synthetic project variant</a></p>
       <h3>What changed with constraint review?</h3>
       <p>On the same 20 jobs, moving known conflicts last raised eligible NDCG@5 to 0.880. Adding role context and evidence checks reached 0.909. These rules overlap with how synthetic eligibility is graded. Raw contextual embeddings scored just 0.099 on technical relevance.</p>
       <p><a href="/api/lab/validation/context-ranking">View component comparisons and the trained classifier</a></p>
-      <h3>What changed with OCR?</h3>
-      <p>The separate <a href="/api/lab/validation/image-ocr">PNG and JPEG test</a> recovered 15 of 16 normalized lines from four versions of one sample.</p>
-      <p>Exact fact recovery across 12 synthetic layouts went from 27/36 to 28/36 with <a href="/api/lab/validation/scan-results">RapidOCR</a> and 32/36 with <a href="/api/lab/validation/scan-tesseract">Tesseract</a>. Review scanned text before use.</p>
       <h3>Where does the system still fail?</h3>
       <p><a href="/api/lab/validation/verifier-stress-4">Rules v4</a> flagged 48 of 48 unsupported template variations after tuning. Six supported variations were deferred. These are regression checks.</p>
       <p>Rules v3 flagged all 22 unsupported regression drafts after those cases informed development. One supported draft still needed review. The wider preference replay showed no question savings over fixed order.</p>
       <p><a href="/api/lab/validation/reliability-v3">Verifier cases</a> · <a href="/api/lab/validation/preference-stress">432 preference scenarios</a> · <a href="/api/lab/validation/load-local">Local load test</a></p>
     </details>
-    <details class="panel" id="recruitment-lab">
-      <summary>Recruitment research · ranking, eligibility and adaptive questions</summary>
-      <p>These experiments use synthetic profiles. The labels are provisional. The catalog benchmark and the four controlled résumé cases use different data and scoring methods.</p>
-      <p><a href="/api/recruiter/experiment" download="offline.json">Offline ranking</a> · <a href="/api/lab/recruitment/onnx" download="onnx.json">MiniLM ranking</a> · <a href="/api/lab/recruitment/catalog" download="catalog.json">BeyondMatch benchmark</a> · <a href="/api/lab/recruitment/workflow" download="workflow.json">Integrated workflow</a></p>
-      <div id="recruitment-data" aria-live="polite"></div>
-    </details>
-    <p id="lab-status" role="status">Loading results…</p>
+
+      </section>
+      <section id="library" class="chapter" hidden>
+        <span class="eyebrow">07 / Evaluation Library</span><h2>Browse the original experiments</h2>
+        <p>These are archived experiments. The original prompt and routing studies remain separate from the <a href="#verification">V5 comparison</a>.</p>
+        <details><summary>Download original reports</summary><div id="sources"></div></details>
+            <p id="lab-status" role="status">Loading results…</p>
     <div id="lab-workspace" hidden>
-      <nav class="lab-nav" aria-label="Lab sections"><a href="#overview">Overview</a><a href="#experiments">Experiments</a><a href="#explorer">Case Explorer</a><a href="#discoveries">Discoveries</a><a href="#datasets">Datasets &amp; versions</a><a href="#experiments" data-experiment="routing">Model Routing</a><a href="#experiments" data-experiment="forms-heldout">Form Intelligence</a><a href="#reports">Reports</a></nav>
       <section class="panel" id="overview"><h2>Overview</h2><p id="overview-copy"></p></section>
       <section class="panel lab-controls" id="experiments">
         <div><label for="experiment">Experiment</label><select id="experiment"></select></div>
@@ -68,6 +140,9 @@
       <section class="panel" id="datasets"><h2>Datasets &amp; versions</h2><p id="dataset-version"></p><p>Development and held-out files use authored synthetic labels. Browser field instances and metamorphic pairs are reported as separate units. The live prompt arms and human study have no measured scores yet.</p></section>
       <section class="panel" id="reports"><h2>Reports</h2><p>Download the same measured results and case outputs used by this Lab.</p><a class="secondary button" href="/api/lab/results" download="evidenceguard-lab.json">Download evaluation JSON</a> <a href="/static/project-guide.html">Documentation</a></section>
     </div>
+
+      </section>
+      </div>
+    </div>
   </main>
-</body>
-</html>
+</body></html>
