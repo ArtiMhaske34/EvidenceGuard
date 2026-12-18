@@ -101,6 +101,8 @@ def run():
 
 if __name__ == "__main__":
     result = run()
-    (OUT/"context-ranking.json").write_text(json.dumps(result,indent=2)+"\n",encoding="utf8")
+    from report_paths import rerun
+    destination = rerun((OUT/"context-ranking.json"))
+    destination.write_text(json.dumps(result,indent=2)+"\n",encoding="utf8")
     for name,row in result["reserved"].items():
         print(name, row["technical"], row["eligible"],row["conflicts"])

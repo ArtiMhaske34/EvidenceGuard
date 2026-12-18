@@ -1,6 +1,7 @@
 """Playwright smoke test and screenshots against a running local server."""
 import argparse
 import io
+import json
 import re
 from pathlib import Path
 
@@ -21,8 +22,9 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--channel", default="msedge")
     parser.add_argument("--url", default="http://127.0.0.1:8765")
+    parser.add_argument("--screenshots", type=Path)
     args = parser.parse_args()
-    screenshots = Path(__file__).resolve().parents[1] / "screenshots"
+    screenshots = args.screenshots or Path(__file__).resolve().parents[1] / "screenshots"
     screenshots.mkdir(exist_ok=True)
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(channel=args.channel)
@@ -65,6 +67,10 @@ def main():
         assert Path(download.value.path()).read_text().startswith("Developed a retrieval-augmented")
         page.get_by_label("Editable rewrite").fill("Deployed a production RAG assistant.")
         expect(page.get_by_role("button", name="Approve and export")).to_be_disabled()
+        page.get_by_role("button", name="Verify rewrite").click()
+        page.get_by_role("button", name="Use source wording").click()
+        expect(page.locator("#draft")).to_have_value(page.locator("#original").inner_text())
+        expect(page.locator("#approve")).to_be_disabled()
         page.get_by_role("button", name="Restore suggestion").click()
         expect(page.get_by_label("Editable rewrite")).to_have_value("Developed a retrieval-augmented generation assistant using Python and FAISS.")
         page.get_by_label("Editable rewrite").fill("Deployed a production RAG assistant.")
@@ -93,9 +99,14 @@ def main():
         expect(page.get_by_role("heading", name="Eligibility")).to_be_hidden()
         page.get_by_role("link", name="Engineering Lab", exact=True).click()
         expect(page.get_by_role("heading", name="Engineering Lab")).to_be_visible()
-        expect(page.get_by_text("9/22", exact=False)).to_be_visible()
-        page.get_by_role("button", name="Local verification FN · 13 cases").click()
-        expect(page.locator("#case-picker option")).to_have_count(13)
+        page.get_by_role("link", name="Evaluation Library").click()
+        saved = json.loads((Path(__file__).resolve().parents[1] / "evaluation/lab.results.json").read_text(encoding="utf8"))
+        experiment = next(item for item in saved["experiments"] if item["id"] == "c-heldout")
+        matrix = experiment["arms"][1]["matrix"]
+        tp, fn = matrix["tp"], matrix["fn"]
+        expect(page.locator("#measures")).to_contain_text(f"{tp}/{tp + fn}")
+        page.get_by_role("button", name=f"Local verification FN · {fn} cases").click()
+        expect(page.locator("#case-picker option")).to_have_count(fn)
         page.get_by_role("button", name="Clear matrix filter").click()
         page.evaluate("window.scrollTo(0, 0)")
         page.screenshot(path=screenshots / "engineering-lab-desktop.png")

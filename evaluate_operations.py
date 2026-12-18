@@ -85,4 +85,6 @@ if __name__ == "__main__":
     for name, fn in [("load-local",load), ("preference-stress",preferences)]:
         report = fn()
         print(name,report.get("summary",report))
-        (OUT/(name+".json")).write_text(json.dumps(report,indent=2)+"\n",encoding="utf8")
+        from report_paths import rerun
+        destination = rerun((OUT/(name+".json")))
+        destination.write_text(json.dumps(report,indent=2)+"\n",encoding="utf8")

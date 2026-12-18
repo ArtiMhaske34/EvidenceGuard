@@ -426,10 +426,18 @@ el("verify").onclick = async () => {
     el("verdict").replaceChildren();
     el("verdict").dataset.result = result.verdict;
     add(el("verdict"), "h3", result.state);
-    if (request.allow_model) {
-      add(el("verdict"), "p", result.mode === "model"
-        ? "Gemini review requested · " + result.model_version
-        : "Local rules handled this check. No draft was sent to Gemini.");
+    add(el("verdict"), "p", result.route + (result.mode === "model"
+      ? " · " + result.model_version : " · Stayed on this device"));
+    if (result.clarification) add(el("verdict"), "p", result.clarification);
+    if (result.nli?.length) {
+      const details = add(el("verdict"), "details", "");
+      add(details, "summary", "Local meaning check · sentence and clauses");
+      for (const row of result.nli) {
+        add(details, "p", row.text + " — " + row.label);
+        add(details, "small", Object.entries(row.scores).map(([key, value]) =>
+          key + " " + Math.round(value * 100) + "%").join(" · "));
+      }
+      add(details, "p", "Model scores are estimates. They cannot authorize export.");
     }
     add(el("verdict"), "p", result.reason);
     showWordingChanges(el("verdict"), el("original").textContent, request.draft);
@@ -441,6 +449,24 @@ el("verify").onclick = async () => {
       add(detail, "p", item.text + " — " + item.reason);
       if (item.quote) add(detail, "blockquote", item.evidence_id + " · " + item.quote);
       if (item.correction && item.verdict !== "SUPPORTED") add(detail, "p", "Source wording: " + item.correction);
+    }
+    if (!result.approval_token) {
+      const actions = add(el("verdict"), "div", "");
+      actions.className = "actions";
+      function action(label, run) {
+        const button = add(actions, "button", label);
+        button.type = "button";
+        button.className = "secondary";
+        button.onclick = run;
+      }
+      action("Check another source", () => el("source").focus());
+      action("Revise the claim", () => el("draft").focus());
+      action("Use source wording", () => {
+        el("draft").value = el("original").textContent;
+        invalidateReview();
+        el("draft").focus();
+      });
+      add(el("verdict"), "small", "Check your evidence and verify the edited draft again.");
     }
     el("approve").disabled = !result.approval_token;
     el("reject").disabled = false;

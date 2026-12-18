@@ -1,0 +1,65 @@
+.eyebrow { font-size:.74rem; letter-spacing:.12em; font-weight:750; text-transform:uppercase; color:#675444 }
+.cover, .pathways { display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(2rem,5vw,6rem);align-items:center;padding:3.5rem 0 }
+.cover h1 {margin:1rem 0 1.4rem;font-size:clamp(3.4rem,6.4vw,6.6rem)}
+.cover em {color:#a8402a}
+.cover p, .pathways p {font-size:1.08rem;max-width:46ch;margin-bottom:1.6rem}
+.example {background:var(--lime);border-radius:1.6rem;padding:clamp(1.5rem,4vw,3.2rem);position:relative}
+.example blockquote {background:none;border:0;font:1.75rem/1.25 Georgia,serif;margin:1.4rem 0;padding:0}
+.example p {border-top:1px solid #263c3540;padding-top:1.25rem;margin-bottom:0;font-size:.98rem}
+mark,del {color:inherit;background:var(--lime);padding:0 .09rem}
+.example mark {background:#fffdf5}
+del {background:#ffd4c5;text-decoration-color:#ab442f}
+.pathways {border-top:1px solid var(--line);align-items:start}
+.story h2 {margin-top:.75rem}
+.story a:not(.button),.chapter a {font-weight:650}
+.process {background:var(--ink);color:var(--paper);padding:2rem;border-radius:1rem}
+.process .eyebrow {color:var(--lime)}
+.process ol {display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem;list-style:none;padding:0;line-height:1.55}
+.process strong {display:block;color:var(--lime);margin-bottom:.6rem}
+.takeaway {max-width:72ch;padding:4rem 0}
+.lab-head {display:flex;align-items:center;justify-content:space-between;gap:1rem;margin:1rem 0 2rem;flex-wrap:wrap}
+.lab-head h1 {font-size:clamp(2.6rem,5vw,4.3rem);margin-top:.6rem}
+.research {display:grid;grid-template-columns:14rem minmax(0,1fr);gap:clamp(1.25rem,4.5vw,4.5rem);align-items:start}
+.rail {display:grid;gap:.23rem;position:sticky;top:1rem}
+.rail a {font-weight:600;font-size:.94rem;text-decoration:none;line-height:1.4;border-radius:.55rem;padding:.82rem 1rem}
+.rail a:hover {background:#eae8dd}
+.rail a[aria-current] {background:var(--ink);color:var(--white)}
+.chapter {min-width:0;scroll-margin-top:2rem;overflow-wrap:anywhere}
+.chapter>h2 {font-size:clamp(2rem,3vw,2.65rem);margin-top:.5rem}
+.chapter>p {max-width:73ch;line-height:1.65}
+.chapter details {margin:1rem 0}
+.chapter summary {font-weight:650}
+.paper,#headline {padding:clamp(1rem,2.4vw,1.8rem);border-radius:1rem;margin:1.3rem 0;background:white;border:1px solid var(--line)}
+.paper h3 {margin-top:0;font-size:1.15rem}
+#headline {background:var(--lime);font:1.48rem/1.4 Georgia,serif;letter-spacing:-.02em;border:0}
+#history {margin:1.4rem 0}
+.plot {display:grid;grid-template-columns:7rem minmax(0,1fr) 3.75rem;align-items:center;gap:.8rem;padding:.5rem 0;font-size:.94rem}
+.plot strong {text-align:right;font-variant-numeric:tabular-nums}
+.plot progress {accent-color:#41634f;width:100%;height:1.15rem}
+.plot:last-child progress {accent-color:#bd5537}
+.timeline {display:flex;gap:.45rem;margin-top:1.5rem}
+.timeline button {flex:1;min-width:0;background:transparent;color:var(--ink);border-color:var(--line);padding:.65rem .25rem}
+.timeline button[aria-pressed=true] {background:var(--lime);border-color:var(--ink)}
+.scrollbox {overflow:auto;margin:1rem 0 1.5rem;max-width:100%;border:1px solid var(--line);border-radius:.75rem;background:white}
+.scrollbox table {white-space:nowrap;font-variant-numeric:tabular-nums}
+.scrollbox th,.scrollbox td {padding:.8rem .68rem;text-align:right;border-bottom:1px solid #ecece2}
+.scrollbox thead {background:#efece1}
+.scrollbox th:first-child {text-align:left}
+.scrollbox tbody tr:hover {background:#f5f9e6}
+#sources a {display:block;margin:.6rem 0}
+#sandbox button {margin-top:1rem}
+.notebook,.research select,.research input,.research .columns>* {min-width:0;max-width:100%}
+.research select {text-overflow:ellipsis}
+#library .measure-grid {grid-template-columns:repeat(auto-fit,minmax(min(215px,100%),1fr))}
+@media(max-width:860px){
+ .research,.cover,.pathways {grid-template-columns:1fr}
+ .process ol {grid-template-columns:1fr 1fr}
+ .rail {position:static;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .rail a {padding:.5rem;font-size:.85rem}
+ .cover,.pathways {padding:1.6rem 0}
+ .chapter .columns {grid-template-columns:minmax(0,1fr)}
+ .plot {gap:.4rem;grid-template-columns:5.7rem minmax(0,1fr) 3.2rem;font-size:.82rem}
+ .chapter table {font-size:.84rem}
+ .chapter .panel {overflow:auto}
+}
+@media(max-width:520px){.process ol {grid-template-columns:1fr}.process {padding:1.2rem}.example blockquote {font-size:1.5rem}}

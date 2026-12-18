@@ -209,8 +209,10 @@ def main():
             arms=[run_arm(page, reproduction, True, clean) for clean in (False, True)],
         ))
         browser.close()
-    REPORT.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
-    print(REPORT)
+    from report_paths import rerun
+    destination = rerun(REPORT)
+    destination.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
+    print(destination)
 
 
 if __name__ == "__main__":

@@ -2,7 +2,27 @@
 
 EvidenceGuard is an independent research prototype for evidence-first application review and candidate comparison. It connects EvidenceGuard's source-linked résumé findings with BeyondMatch retrieval so a reviewer can distinguish a skill-list mention from documented work. The prototype has no affiliation with Rezifi or Elip.
 
-**What changed in validation**
+## V5 · Hybrid verification
+
+[Overview](http://127.0.0.1:8765/overview) · [System Evolution](http://127.0.0.1:8765/lab#evolution) · [Failure Explorer and sandbox](http://127.0.0.1:8765/lab#failures) · [Architecture, limitations and reproduction](docs/V5.md)
+
+V5 adds CPU-based natural language inference (NLI) to the existing verifier. Rules check factual changes, local MiniLM compares the claim with its evidence, and optional Gemini review handles selected unresolved cases. Only deterministic support can enable a human to approve an export.
+
+**30 new synthetic drafts, 20 unsupported and 10 supported.** Hybrid detection increased from 5/20 with the original rules to 17/20. Both approaches blocked six valid drafts. NLI alone matched more exact labels but accepted an unsupported leadership claim. The cases are author-generated and have no independent human validation.
+
+| Method | Flagged | Missed | Unsafe | False blocks | Exact |
+|---|---:|---:|---:|---:|---:|
+| Rules | 5 | 15 | 0 | 6 | 9/30 |
+| NLI | 16 | 4 | 1 | 2 | 21/30 |
+| Gemini | 14 | 6 | 0 | 3 | 14/30 |
+| Rules + NLI | 15 | 5 | 0 | 6 | 17/30 |
+| Hybrid | 17 | 3 | 0 | 6 | 17/30 |
+
+Gemini returned 21 validated replies, seven HTTP 503 responses and two timeouts. The hybrid replay used three of those attempts. Its two extra detections were misclassified as contradictions. On the older regression set V5 deferred an injection that V4 had flagged. [Case data and latency](evaluation/v5.json) · [Failure analysis](docs/V5.md#failure-analysis)
+
+![Engineering Lab results](screenshots/lab-v5.png)
+
+## Earlier validation
 
 | Check | Measured result | Scope |
 |---|---|---|
@@ -12,11 +32,11 @@ EvidenceGuard is an independent research prototype for evidence-first applicatio
 | [Rewrite verification](evaluation/verifier-stress-4.json) | Rules v4 flagged 8/8 earlier challenges and 48/48 unsupported template variations | Inspected regression cases. Three development misses remain. Six supported variations required review. |
 | [Image OCR](evaluation/image-ocr.json) | 15/16 normalized lines | Four versions of one synthetic example |
 
-[Latest methods, classifier results and limitations](docs/CONTEXT_REVIEW.md) · [Recruiter view](screenshots/constraint-review.png)
+[Earlier methods, classifier results and limitations](docs/CONTEXT_REVIEW.md) · [Recruiter view](screenshots/constraint-review.png)
 
 The ranking experiment uses provisional scenario grades. A high technical score can coexist with poor eligibility alignment. [Methods, negative results and remaining risks](docs/VALIDATION.md) · [Validation screenshot](screenshots/validation.png) · [Historical verifier study](docs/RELIABILITY_EVALUATION.md)
 
-**Gemini 3.5 Flash-Lite · 30 synthetic drafts.** Local rules and guarded review each flagged **22/22 unsupported drafts** with **zero unsafe approvals** and matched **28/30 exact labels**. Guarded review consulted Gemini on one case and left it for human review.
+**Earlier V4 Gemini comparison · 30 regression drafts.** Local rules and guarded review each flagged **22/22 unsupported drafts** with **zero unsafe approvals** and matched **28/30 exact labels**. Guarded review consulted Gemini on one case and left it for human review.
 
 Gemini alone returned **19/30 validated verdicts**. It flagged all 13 unsupported drafts in those replies, but seven confused missing evidence with contradiction. Exact matches were **12/19** among validated replies and **12/30** overall. Ten requests returned HTTP 503 and one reply failed validation. These are developer-reviewed regression cases. [Full comparison](docs/GEMINI_FLASH_LITE.md) · [Case data](evaluation/gemini-flash-lite.json) · [Earlier pilot](docs/GEMINI_PILOT.md)
 
@@ -52,6 +72,17 @@ Use Python 3.12 and open PowerShell in the repository root.
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
+
+### Enable local NLI for V5
+
+Run once after installing the base dependencies. This downloads a pinned quantized model and tokenizer into the ignored `.nli` directory. Use an x86-64 CPU with AVX2. Runtime inference stays local.
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements-nli.txt
+.\.venv\Scripts\python.exe local_nli.py
+```
+
+Both startup commands below use the model when installed. Missing weights leave the original checks available. See [V5 experiments and reproduction](docs/V5.md#reproduction) for the optional live evaluation.
 
 Choose one startup command below. If the server is already running, press **Ctrl+C** in its terminal before switching modes.
 
@@ -89,7 +120,7 @@ Optional feedback is saved in `feedback.sqlite3`, configurable with `EVIDENCEGUA
 
 ## Reproduce
 
-Run `python evaluate_reliability.py` and `python evaluate_operations.py` for the latest local checks. [Ranking, blind review and OCR instructions](docs/VALIDATION.md) cover the optional dependencies. The older commands below regenerate historical filenames using the current code. Use a separate checkout to keep their archived contents unchanged.
+Run `python evaluate_reliability.py` and `python evaluate_operations.py` for the latest local checks. [Ranking, blind review and OCR instructions](docs/VALIDATION.md) cover the optional dependencies. Historical benchmark commands now write to the ignored `evaluation/reruns/` directory. Published reports stay unchanged.
 
 ```powershell
 .\.venv\Scripts\python.exe -m pytest -q tests
@@ -100,7 +131,7 @@ Run `python evaluate_reliability.py` and `python evaluate_operations.py` for the
 .\.venv\Scripts\python.exe quality_gate.py --baseline evaluation/heldout.baseline.v1.json --output quality-gate.json
 ```
 
-Install `playwright==1.66.0` to rerun the local form benchmark with `python form_benchmark.py --channel chrome`. Then rerun `python research_lab.py` to publish the results in the Lab. Test the optional Node client with `node --test integration/client.test.mts` on Node 24.
+Install `playwright==1.66.0` to rerun the local form benchmark with `python form_benchmark.py --channel chrome`. Then rerun `python research_lab.py` to build a separate local report. The Lab continues to show the archived experiments. Test the optional Node client with `node --test integration/client.test.mts` on Node 24.
 
 With explicit Gemini configuration, run `python routing_eval.py --split development --output routing-development.json` and `python live_compare.py --split development --output evaluation/live-development.jsonl`. Use `--clarified-only` to compare all five arms on paired clarification cases. These commands can incur provider charges. See the [upgrade methods and limitations](docs/ENGINEERING_UPGRADE.md).
 

@@ -61,6 +61,8 @@ def run():
 
 if __name__ == "__main__":
     report = run()
-    Path(__file__).with_name("evaluation").joinpath("workflow.json").write_text(
+    from report_paths import rerun
+    destination = rerun(Path(__file__).with_name("evaluation").joinpath("workflow.json"))
+    destination.write_text(
         json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     print(report["strategies"])
